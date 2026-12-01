@@ -11,6 +11,8 @@ process.on('unhandledRejection', (reason, promise) => {
 });
 
 const app = express();
+app.use(express.json({ limit: '1gb' }));
+app.use(express.urlencoded({ limit: '1gb', extended: true }));
 
 const PORT = process.env.PORT || 3000;
 const isSocket = typeof PORT === 'string' && (PORT.includes('/') || PORT.includes('\\') || isNaN(Number(PORT)));
@@ -60,16 +62,47 @@ app.get('/sitemap.xsl', (req, res) => {
   }
 });
 
+// Serve uploaded PDF documents from dist/documents, public/documents, or root documents
+const possibleDocumentsDirs = [
+  path.resolve(__dirname, 'dist', 'documents'),
+  path.resolve(__dirname, 'public', 'documents'),
+  path.resolve(__dirname, 'documents'),
+  path.resolve(process.cwd(), 'dist', 'documents'),
+  path.resolve(process.cwd(), 'public', 'documents'),
+  path.resolve(process.cwd(), 'documents'),
+];
+
+for (const docsDir of possibleDocumentsDirs) {
+  if (fs.existsSync(docsDir)) {
+    app.use(
+      '/documents',
+      express.static(docsDir, {
+        acceptRanges: true,
+        setHeaders: (res, filePathHeader) => {
+          if (filePathHeader.endsWith('.pdf')) {
+            res.setHeader('Content-Type', 'application/pdf');
+            res.setHeader('Cache-Control', 'public, max-age=3600, must-revalidate');
+          }
+        },
+      })
+    );
+  }
+}
+
 const primaryDist = possibleDistDirs.find((d) => fs.existsSync(d) && fs.existsSync(path.join(d, 'index.html'))) || possibleDistDirs[0];
 
 app.use(
   express.static(primaryDist, {
     maxAge: '1y',
     immutable: true,
+    acceptRanges: true,
     index: 'index.html',
     setHeaders: (res, pathHeader) => {
       if (pathHeader.endsWith('.html')) {
         res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+      } else if (pathHeader.endsWith('.pdf')) {
+        res.setHeader('Content-Type', 'application/pdf');
+        res.setHeader('Cache-Control', 'public, max-age=3600, must-revalidate');
       }
     },
   })
@@ -99,15 +132,22 @@ app.get('*', (req, res) => {
   );
 });
 
+let server;
 if (isSocket) {
-  app.listen(PORT, () => {
+  server = app.listen(PORT, () => {
     console.log(`[ESS Server CJS] Phusion Passenger socket listening at: ${PORT}`);
     console.log(`[ESS Server CJS] Serving static files from: ${primaryDist}`);
   });
 } else {
   const numPort = Number(PORT);
-  app.listen(numPort, '0.0.0.0', () => {
+  server = app.listen(numPort, '0.0.0.0', () => {
     console.log(`[ESS Server CJS] Running on http://0.0.0.0:${numPort}`);
     console.log(`[ESS Server CJS] Serving static files from: ${primaryDist}`);
   });
+}
+
+// Allow large PDF downloads/transfers without premature timeout
+if (server) {
+  server.requestTimeout = 0;
+  server.headersTimeout = 0;
 }

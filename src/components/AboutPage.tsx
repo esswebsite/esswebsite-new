@@ -27,6 +27,7 @@ import {
   ExternalLink,
   Globe,
   FileBadge,
+  Download,
 } from 'lucide-react';
 import { Language } from '../types';
 import { COMPANY_PROFILE } from '../data/translations';
@@ -49,6 +50,9 @@ import haniEbrahimImg from '../assets/images/hani ebrahim.jpg';
 import { GoogleReviewsSection } from './GoogleReviewsSection';
 import { TrustBadges } from './TrustBadges';
 import { getWhatsAppUrl, OFFICIAL_PHONE, OFFICIAL_PHONE_TEL } from '../utils/whatsapp';
+
+const COMPANY_PROFILE_PDF_URL = '/documents/company-profile.pdf';
+const COMPANY_PROFILE_DOWNLOAD_NAME = 'Karama-Business-Center-Company-Profile.pdf';
 
 interface AboutPageProps {
   language: Language;
@@ -280,6 +284,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                 >
                   <span>{isAr ? 'موقع المركز' : 'Location & Hours'}</span>
                 </button>
+                <a
+                  href={COMPANY_PROFILE_PDF_URL}
+                  download={COMPANY_PROFILE_DOWNLOAD_NAME}
+                  className="px-5 py-3 rounded-lg bg-[#128B94] hover:bg-[#0e747c] text-white border border-teal-300/60 font-bold text-sm shadow-md transition-all flex items-center gap-2"
+                >
+                  <Download className="w-4 h-4 text-teal-100 shrink-0" />
+                  <span>{isAr ? 'تحميل الملف التعريفي (PDF)' : 'Download Company Profile (PDF)'}</span>
+                </a>
               </div>
             </div>
 
@@ -775,6 +787,70 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                   </p>
                 </div>
               ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Official Company Profile PDF Download Section */}
+      <section className="py-12 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="relative overflow-hidden rounded-2xl bg-white shadow-md border border-teal-200/80">
+            <div className="h-1.5 w-full bg-gradient-to-r from-[#01403F] via-[#0a6b6e] to-[#128B94]" />
+            <div className="p-6 sm:p-8 lg:p-10 grid lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-8 space-y-4">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-teal-50 border border-teal-200 text-xs font-bold uppercase tracking-wider text-[#01403F]">
+                  <FileText className="w-3.5 h-3.5 text-[#128B94]" />
+                  <span>{isAr ? 'الملف التعريفي الرسمي · PDF (34 صفحة)' : 'Official Corporate Brochure · PDF (34 Pages)'}</span>
+                </div>
+
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-[#01403F] leading-tight">
+                  {isAr
+                    ? 'تحميل الملف التعريفي الرسمي لمركز الكرامة للأعمال'
+                    : 'Download Our Official Company Profile'}
+                </h2>
+
+                <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
+                  {isAr
+                    ? 'احصل على النسخة الكاملة من الملف التعريفي الرسمي لشركة الإمارات لخدمات رجال الأعمال ومركز الكرامة للأعمال (مركز الكرامة للياقة الطبية)، ويتضمن الرؤية والرسالة، كلمة الإدارة، مجلس الإدارة، كافة الأقسام والخدمات الحكومية والطبية، الشهادات والاعتمادات، والشركاء.'
+                    : 'Access the complete 34-page official profile for Emirates Secretarial Services & Karama Business Center (Al Karama Medical Fitness Center), featuring our executive overview, leadership, board of directors, full government and medical departments, accreditations, awards, and partners.'}
+                </p>
+
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-semibold text-slate-700">
+                  <span className="inline-flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#128B94]" />
+                    {isAr ? 'نبذة تنفيذية ومجلس الإدارة' : 'Executive Overview & Leadership'}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#128B94]" />
+                    {isAr ? 'دليل الأقسام الحكومية والطبية' : 'Government & Medical Services Directory'}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#128B94]" />
+                    {isAr ? 'الاعتمادات والجوائز والشركاء' : 'Awards, ISO / JCI & Partners'}
+                  </span>
+                </div>
+              </div>
+
+              <div className="lg:col-span-4 flex flex-col gap-3">
+                <a
+                  href={COMPANY_PROFILE_PDF_URL}
+                  download={COMPANY_PROFILE_DOWNLOAD_NAME}
+                  className="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-[#01403F] to-[#128B94] hover:from-[#013332] hover:to-[#0e747c] text-white font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2.5"
+                >
+                  <Download className="w-4 h-4 text-teal-100 shrink-0" />
+                  <span>{isAr ? 'تحميل الملف التعريفي (PDF)' : 'Download Company Profile (PDF)'}</span>
+                </a>
+                <a
+                  href={COMPANY_PROFILE_PDF_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-3.5 px-6 rounded-xl bg-teal-50 hover:bg-teal-100 text-[#01403F] border border-[#128B94]/35 font-bold text-sm transition-all flex items-center justify-center gap-2.5"
+                >
+                  <ExternalLink className="w-4 h-4 text-[#128B94] shrink-0" />
+                  <span>{isAr ? 'عرض الملف مباشرة في المتصفح' : 'View Profile Online'}</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>

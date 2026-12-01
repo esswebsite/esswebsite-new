@@ -128,7 +128,14 @@ export const MANAGING_DIRECTOR_INFO = {
     { titleEn: '2013 - 2026 Leadership', titleAr: 'قيادة رائدة منذ 2013', descEn: 'Over 13 years of institutional growth and ministerial partnerships', descAr: 'أكثر من 13 عاماً من التطور المؤسسي والشراكات الوزارية المعتمدة' },
     { titleEn: 'One-Stop Philosophy', titleAr: 'فلسفة المحطة الواحدة', descEn: 'Unifying 14 government departments under one single roof in Al Karama', descAr: 'توحيد 14 دائرة ووزارة حكومية تحت سقف واحد في الكرامة' },
     { titleEn: '5-Star Happiness Standard', titleAr: 'معيار السعادة 5 نجوم', descEn: 'Delivering zero-queue VIP Majlis and doorstep mobile government units', descAr: 'تقديم مجلس كبار الشخصيات الفاخر وحافلة المعاملات المتنقلة' },
-  ]
+  ],
+  website: 'https://haniebrahim.ai/',
+  socialLinks: {
+    facebook: 'https://www.facebook.com/HaniEbrahim101',
+    instagram: 'https://www.instagram.com/haniebrahim01/',
+    linkedin: 'https://www.linkedin.com/in/hani-ebrahim-420340188/',
+    x: 'https://x.com/HaniEbrahim101',
+  },
 };
 
 // -------------------------------------------------------------

@@ -7,3 +7,8 @@ coverage/
 .env*
 !.env.example
 *.zip
+# Large PDF files (e.g. >100MB company profile) are uploaded directly to the server's /documents/ folder
+public/documents/*.pdf
+dist/documents/*.pdf
+public/assets/aistudio/*.pdf
+dist/assets/aistudio/*.pdf

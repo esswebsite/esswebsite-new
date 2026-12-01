@@ -1152,6 +1152,56 @@ export function getSchemaForRoute(
     };
   }
 
+  // 6b. CEO Profile Page (/ceo) with Mr. Hani Ebrahim Person & sameAs links
+  if (cleanRoute === '/ceo') {
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://ess.ae/ceo#breadcrumb',
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: 'https://ess.ae',
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'CEO Message & Vision',
+              item: 'https://ess.ae/ceo',
+            },
+          ],
+        },
+        {
+          '@type': 'ProfilePage',
+          '@id': 'https://ess.ae/ceo#webpage',
+          url: 'https://ess.ae/ceo',
+          name: 'Mr. Hani Ebrahim Hasan Mohammed - CEO & Managing Director',
+          mainEntity: {
+            '@type': 'Person',
+            '@id': 'https://haniebrahim.ai/#person',
+            name: 'Hani Ebrahim Hasan Mohammed',
+            jobTitle: 'CEO & Managing Director',
+            url: 'https://haniebrahim.ai/',
+            worksFor: {
+              '@id': 'https://ess.ae/#organization',
+            },
+            sameAs: [
+              'https://haniebrahim.ai/',
+              'https://www.facebook.com/HaniEbrahim101',
+              'https://www.instagram.com/haniebrahim01/',
+              'https://www.linkedin.com/in/hani-ebrahim-420340188/',
+              'https://x.com/HaniEbrahim101',
+            ],
+          },
+        },
+      ],
+    };
+  }
+
   // 7. Department Pages (e.g. /amer-center-karama, /det-center-karama, etc.)
   if (options?.deptId) {
     if (options.deptId === 'amer') {
