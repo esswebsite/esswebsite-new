@@ -10,8 +10,8 @@ import { ServiceRichDetails } from './amerServicesExtendedData';
 const ICP_DM_GALLERY: GalleryImage[] = [
   {
     url: smartDeskImage,
-    titleEn: 'Authorized ICP Emirates ID & Biometric Typing Desk at Karama Business Center',
-    titleAr: 'منصة الهوية الإماراتية والبصمة البيومترية في مركز الكرامة للأعمال',
+    titleEn: 'Authorized ICP Emirates ID & Biometric Typing Desk at Emirates Business Center',
+    titleAr: 'منصة الهوية الإماراتية والبصمة البيومترية في مركز الإمارات للأعمال',
     captionEn: 'Direct Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) smart e-channel terminals co-located with Karama Medical Center.',
     captionAr: 'محطات معتمدة للهيئة الاتحادية للهوية والجنسية (ICP) مدمجة مع مركز الكرامة للياقة الطبية تحت سقف واحد.',
   },
@@ -45,12 +45,12 @@ export const ICP_DM_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   'icp-emirates-id-new': {
     detailedOverviewEn: `The **UAE Emirates ID Card (بطاقة الهوية الإماراتية)** issued by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) is the mandatory national identity credential for all UAE citizens, GCC nationals, and expatriate residents. Equipped with an encrypted smart chip storing 10-finger biometric data, digital iris parameters, and UAE Pass cryptographic keys, no resident in Dubai can open a bank account, register a mobile SIM card, sign an Ejari tenancy lease, or pass through Dubai Airport Smart Gates without an active Emirates ID.
 
-At Karama Business Center (KBC), our ICP Smart E-Channel desk is co-located directly inside the same building as the **Karama Medical Fitness Express Service Center (KMFC — known across Dubai as Karama Medical Center)** and our Authorized Amer (GDRFA) Center. This means a newly arrived employee, investor, or family dependent can complete their DHA Medical Fitness blood test and X-ray, type their New Emirates ID application, and book or complete their biometric fingerprinting in one seamless visit next to Karama Post Office.
+At Emirates Business Center, our ICP Smart E-Channel desk is co-located directly inside the same building as the **Karama Medical Fitness Express Service Center (KMFC — known across Dubai as Karama Medical Center)** and our Authorized Amer (GDRFA) Center. This means a newly arrived employee, investor, or family dependent can complete their DHA Medical Fitness blood test and X-ray, type their New Emirates ID application, and book or complete their biometric fingerprinting in one seamless visit next to Karama Post Office.
 
 For 2026, official ICP government issuance for a New Emirates ID is aligned with your residency visa validity (1-Year, 2-Year Employment or Family Visa, or 10-Year Golden Visa), inclusive of smart card issuance, federal e-channel registration, and Zajel courier delivery.`,
     detailedOverviewAr: `تُعد **بطاقة الهوية الإماراتية** الصادرة عن الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP) الوثيقة الرسمية الإلزامية لإثبات الهوية لكافة المواطنين والمقيمين في دولة الإمارات. وتحتوي البطاقة على شريحة ذكية مشفرة تضم البصمات العشرية وبصمة العين والتوقيع الرقمي المعتمد، ولا يمكن لأي مقيم في دبي فتح حساب بنكي، توثيق عقد إيجاري، تفعيل شريحة هاتف، أو استخدام البوابات الذكية في مطارات دبي بدونها.
 
-يمتاز مركز الكرامة للأعمال (KBC) بضم مكتب خدمات الهوية الاتحادية (ICP)، و**مركز الكرامة للياقة الطبية السريعة (KMFC - المعروف بمركز الكرامة الطبي)**، ومركز "آمر" لإقامة دبي في مبنى واحد بجوار بريد الكرامة. يتيح هذا التكامل للمقيم الجديد إجراء الفحص الطبي للدم والأشعة، وطباعة استمارة الهوية الإماراتية الجديدة، وتنسيق البصمة البيومترية في زيارة واحدة منسقة دون عناء التنقل.
+يمتاز مركز الإمارات للأعمال بضم مكتب خدمات الهوية الاتحادية (ICP)، و**مركز الكرامة للياقة الطبية السريعة (KMFC - المعروف بمركز الكرامة الطبي)**، ومركز "آمر" لإقامة دبي في مبنى واحد بجوار بريد الكرامة. يتيح هذا التكامل للمقيم الجديد إجراء الفحص الطبي للدم والأشعة، وطباعة استمارة الهوية الإماراتية الجديدة، وتنسيق البصمة البيومترية في زيارة واحدة منسقة دون عناء التنقل.
 
 تُطبق المعايير الحكومية الرسمية المقررة بحسب مدة الإقامة (سنة واحدة، سنتين للعمل أو الأسرة، أو 10 سنوات للإقامة الذهبية) شاملة إجراءات الإصدار والتسجيل الاتحادي والتوصيل المعتمد.`,
     legalFrameworkEn: `UAE Federal Law No. 9 of 2006 on the Population Register and Identity Card System and ICP Executive Smart Services Regulations.`,
@@ -71,7 +71,7 @@ For 2026, official ICP government issuance for a New Emirates ID is aligned with
     processSteps: [
       {
         stepNumber: 1,
-        titleEn: 'Combined Medical & Emirates ID Typing at KBC',
+        titleEn: 'Combined Medical & Emirates ID Typing at Emirates Business Center',
         titleAr: 'طباعة استمارة الهوية والفحص الطبي في مركز الكرامة',
         descEn: 'Generating your official ICP Emirates ID Registration Form with barcode alongside your DHA Medical Fitness application.',
         descAr: 'طباعة استمارة طلب الهوية الإماراتية المزودة بالباركود بالتزامن مع استمارة الفحص الطبي في مركزنا.',
@@ -129,8 +129,8 @@ For 2026, official ICP government issuance for a New Emirates ID is aligned with
         companyAr: 'ميرسر للتقنيات الطبية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Completed my DHA medical test at Karama Medical Center and my new Emirates ID typing and biometrics right there at Karama Business Center. Everything was smooth and well-organized.',
-        commentAr: 'أنهيت الفحص الطبي في مركز الكرامة الطبي وطباعة الهوية الإماراتية الجديدة والبصمة في مركز الكرامة للأعمال بنفس الزيارة. تنظيم رائع وسرعة فائقة.',
+        commentEn: 'Completed my DHA medical test at Karama Medical Center and my new Emirates ID typing and biometrics right there at Emirates Business Center. Everything was smooth and well-organized.',
+        commentAr: 'أنهيت الفحص الطبي في مركز الكرامة الطبي وطباعة الهوية الإماراتية الجديدة والبصمة في مركز الإمارات للأعمال بنفس الزيارة. تنظيم رائع وسرعة فائقة.',
       },
     ],
     targetKeywords: {
@@ -145,12 +145,12 @@ For 2026, official ICP government issuance for a New Emirates ID is aligned with
   'icp-emirates-id-renewal': {
     detailedOverviewEn: `Every UAE resident must renew their **Emirates ID Card (تجديد بطاقة الهوية الإماراتية)** simultaneously with their residency visa renewal (or every 5/10 years for UAE & GCC Nationals and Golden Visa holders). Under Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) regulations, delaying Emirates ID renewal beyond 30 days from the card's expiry date triggers an automatic federal late fine of **AED 20 per day** (up to a maximum of AED 1,000).
 
-At Karama Business Center (KBC), we make Emirates ID Renewal effortless by combining your **DHA Medical Fitness Test (at our on-site Karama Medical Center — KMFC)**, **ICP Emirates ID Renewal Typing**, and **GDRFA (Amer) Residency Visa Renewal** in one unified counter visit. Because existing residents (aged 15+) already have their biometrics stored in the ICP population registry, you do NOT need to repeat fingerprinting during renewal (unless you turned 15 since your last card was issued).
+At Emirates Business Center, we make Emirates ID Renewal effortless by combining your **DHA Medical Fitness Test (at our on-site Karama Medical Center — KMFC)**, **ICP Emirates ID Renewal Typing**, and **GDRFA (Amer) Residency Visa Renewal** in one unified counter visit. Because existing residents (aged 15+) already have their biometrics stored in the ICP population registry, you do NOT need to repeat fingerprinting during renewal (unless you turned 15 since your last card was issued).
 
 Our ICP typing officers also capture a fresh high-resolution ICAO-compliant studio photograph and update your registered UAE mobile number and postal delivery details so your new smart card is dispatched without delay.`,
     detailedOverviewAr: `يتوجب على كل مقيم في دولة الإمارات **تجديد بطاقة الهوية الإماراتية** بالتزامن مع تجديد تأشيرة الإقامة (أو كل 5 إلى 10 سنوات للمواطنين ومواطني دول مجلس التعاون وحاملي الإقامة الذهبية). وبموجب لوائح الهيئة الاتحادية للهوية والجنسية (ICP)، فإن التأخر في تجديد بطاقة الهوية لأكثر من 30 يوماً من تاريخ انتهائها يرتب غرامة تأخير اتحادية قدرها **20 درهماً عن كل يوم تأخير** (بحد أقصى 1,000 درهم).
 
-في مركز الكرامة للأعمال (KBC)، نُنجز دورة التجديد الكاملة في زيارة واحدة سريعة؛ حيث تجري فحص اللياقة الطبية في **مركز الكرامة الطبي (KMFC)** بنفس المبنى، مع طباعة استمارة تجديد الهوية الإماراتية وتجديد الإقامة لدى قسم "آمر" المجاور فوراً. وبما أن بصمات المقيمين المسجلين مسبقاً محفوظة في النظام الاتحادي، فلا يُطلب إعادة التبصيم عند التجديد (إلا لمن بلغ سن 15 عاماً حديثاً).
+في مركز الإمارات للأعمال، نُنجز دورة التجديد الكاملة في زيارة واحدة سريعة؛ حيث تجري فحص اللياقة الطبية في **مركز الكرامة الطبي (KMFC)** بنفس المبنى، مع طباعة استمارة تجديد الهوية الإماراتية وتجديد الإقامة لدى قسم "آمر" المجاور فوراً. وبما أن بصمات المقيمين المسجلين مسبقاً محفوظة في النظام الاتحادي، فلا يُطلب إعادة التبصيم عند التجديد (إلا لمن بلغ سن 15 عاماً حديثاً).
 
 كما يقوم موظفونا بتحديث صورتك الشخصية ورقم هاتفك المسجل وعنوان التوصيل لضمان استلام بطاقتك الجديدة عبر "زاجل" في أسرع وقت.`,
     legalFrameworkEn: `UAE Cabinet Resolution No. 25 of 2014 and ICP Federal Tariff & Late Renewal Exemption Directives.`,
@@ -220,8 +220,8 @@ Our ICP typing officers also capture a fresh high-resolution ICAO-compliant stud
         companyAr: 'مجموعة الإمارات للتجزئة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed my Emirates ID and residency visa at Karama Business Center right after my medical test at KMFC. Everything was done in 25 minutes and my new card arrived via Zajel 2 days later.',
-        commentAr: 'جددت بطاقة الهوية الإماراتية والإقامة في مركز الكرامة للأعمال فور انتهاء الفحص الطبي في KMFC خلال 25 دقيقة، ووصلت البطاقة الجديدة عبر زاجل بعد يومين فقط.',
+        commentEn: 'Renewed my Emirates ID and residency visa at Emirates Business Center right after my medical test at KMFC. Everything was done in 25 minutes and my new card arrived via Zajel 2 days later.',
+        commentAr: 'جددت بطاقة الهوية الإماراتية والإقامة في مركز الإمارات للأعمال فور انتهاء الفحص الطبي في KMFC خلال 25 دقيقة، ووصلت البطاقة الجديدة عبر زاجل بعد يومين فقط.',
       },
     ],
     targetKeywords: {
@@ -236,12 +236,12 @@ Our ICP typing officers also capture a fresh high-resolution ICAO-compliant stud
   'icp-emirates-id-replacement': {
     detailedOverviewEn: `If your physical UAE Emirates ID card has been lost, stolen, or physically damaged (such as a cracked card body or an unreadable electronic chip), or if you have legally changed your name, nationality, or job title/employer and need the printed face of your smart card updated before its normal expiry date, you must apply for an official **ICP Emirates ID Replacement / Data Update (إصدار بدل فاقد أو تالف أو تحديث بيانات الهوية)** through the Federal Authority for Identity, Citizenship, Customs and Port Security.
 
-At Karama Business Center (KBC), our authorized ICP typing counter immediately deactivates the lost or stolen card’s old serial number in the federal registry (preventing any unauthorized identity misuse) and submits your replacement card printing order on the spot.
+At Emirates Business Center, our authorized ICP typing counter immediately deactivates the lost or stolen card’s old serial number in the federal registry (preventing any unauthorized identity misuse) and submits your replacement card printing order on the spot.
 
 For urgent travelers, banking signatories, or property buyers who cannot wait 3–4 business days for standard printing, we also process **Fawri Urgent 24-Hour Emirates ID Replacement (خدمة فوري المستعجلة خلال 24 ساعة)** with expedited printing and courier dispatch.`,
     detailedOverviewAr: `في حال فقدان بطاقة الهوية الإماراتية أو سرقتها أو تعرضها للتلف (مثل كسر البطاقة أو تعطل الشريحة الذكية)، أو عند الحاجة لتحديث البيانات المطبوعة على البطاقة (مثل تغيير الاسم أو الجنسية أو المسمى الوظيفي)، يتوجب التقديم فوراً على معاملة **إصدار بدل فاقد أو تالف لبطاقة الهوية الإماراتية** لدى الهيئة الاتحادية للهوية والجنسية (ICP).
 
-في مركز الكرامة للأعمال (KBC)، يقوم موظفو الهوية المعتمدون بإيقاف الرقم التسلسلي للبطاقة المفقودة فوراً في النظام الاتحادي (لحمايتك من أي استغلال غير قانوني للهوية)، ورفع طلب طباعة البطاقة البديلة بنفس مدة الصلاحية المتبقية في إقامتك.
+في مركز الإمارات للأعمال، يقوم موظفو الهوية المعتمدون بإيقاف الرقم التسلسلي للبطاقة المفقودة فوراً في النظام الاتحادي (لحمايتك من أي استغلال غير قانوني للهوية)، ورفع طلب طباعة البطاقة البديلة بنفس مدة الصلاحية المتبقية في إقامتك.
 
 كما نوفر للمتعاملين المستعجلين خيار **خدمة "فوري" (Fawri)** لاستلام البطاقة البديلة المطبوعة خلال 24 ساعة فقط مع التوصيل السريع.`,
     legalFrameworkEn: `UAE Federal Law No. 9 of 2006 and ICP Smart Identity Card Replacement & Data Modification Directives.`,
@@ -305,8 +305,8 @@ For urgent travelers, banking signatories, or property buyers who cannot wait 3�
         companyAr: 'الغرير كابيتال بارتنرز',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Lost my wallet before a business trip. KBC submitted my Fawri urgent Emirates ID replacement in 10 minutes and I had my new physical ID card the next afternoon.',
-        commentAr: 'فقدت محفظتي قبل رحلة عمل عاجلة. قدم لي مركز الكرامة للأعمال طلب بدل فاقد بخدمة "فوري" خلال 10 دقائق واستلمت البطاقة الجديدة عصر اليوم التالي.',
+        commentEn: 'Lost my wallet before a business trip. Emirates Business Center submitted my Fawri urgent Emirates ID replacement in 10 minutes and I had my new physical ID card the next afternoon.',
+        commentAr: 'فقدت محفظتي قبل رحلة عمل عاجلة. قدم لي مركز الإمارات للأعمال طلب بدل فاقد بخدمة "فوري" خلال 10 دقائق واستلمت البطاقة الجديدة عصر اليوم التالي.',
       },
     ],
     targetKeywords: {
@@ -321,13 +321,13 @@ For urgent travelers, banking signatories, or property buyers who cannot wait 3�
   'icp-urgent-biometric-appointment': {
     detailedOverviewEn: `During peak residency seasons in Dubai, standard ICP Customer Happiness Center biometric fingerprint appointment slots (at Al Barsha, Al Rashidiya, Al Karama, Al Ghazal, or Al Nahda) can sometimes show wait times of 1 to 3 weeks. Because GDRFA residency visa stamping cannot be finalized until the applicant's 10-finger biometric scan is transmitted by ICP into the federal database, a delayed biometric appointment stalls your entire residency visa, Emirates ID, bank account, and travel schedule.
 
-At Karama Business Center (KBC), our ICP Biometric Scheduling & VIP Coordination Desk resolves appointment bottlenecks immediately:
+At Emirates Business Center, our ICP Biometric Scheduling & VIP Coordination Desk resolves appointment bottlenecks immediately:
 1. **Priority Biometric Slot Booking & Rescheduling**: Monitoring live ICP center capacity across all Dubai stations to lock in the earliest available appointment slot (often within 24–48 hours at Karama Central Post Office / Al Ghazal / Al Barsha ICP centers).
 2. **Simultaneous KMFC Medical & ICP Biometric Coordination**: Scheduling your DHA Medical Fitness Test at our on-site Karama Medical Center (KMFC) alongside your ICP biometric scan so both prerequisites clear in parallel.
 3. **Mobile Biometric & VIP Fast-Track Assistance**: Arranging priority lanes for Golden Visa investors, senior citizens, People of Determination, and corporate executives.`,
     detailedOverviewAr: `خلال فترات الذروة في دبي، قد تمتد مواعيد البصمة البيومترية العادية في مراكز سعادة المتعاملين التابعة للهيئة الاتحادية للهوية والجنسية (في البرشاء، الراشدية، الكرامة، الغزال، أو النهدة) لعدة أسابيع. ونظراً لعدم إمكانية تثبيت تأشيرة الإقامة النهائية قبل إتمام البصمة العشرية للمتقدمين الجدد، فإن تأخر موعد البصمة يعطل إصدار الإقامة والهوية والحساب البنكي وخطط السفر.
 
-في مركز الكرامة للأعمال (KBC)، يوفر مكتب تنسيق مواعيد البصمة والمسار السريع حلولاً فورية:
+في مركز الإمارات للأعمال، يوفر مكتب تنسيق مواعيد البصمة والمسار السريع حلولاً فورية:
 1. **حجز وتقديم مواعيد البصمة المستعجلة**: رصد المواعيد المتاحة لحظياً في كافة مراكز الهوية بدبي (بما فيها مركز بريد الكرامة المركزي المجاور لنا، الغزال، والبرشاء) لتأمين أقرب موعد متاح خلال 24 إلى 48 ساعة.
 2. **التنسيق المتزامن للفحص الطبي (KMFC) والبصمة**: إجراء الفحص الطبي السريع في مركز الكرامة الطبي بمقرنا بالتوازي مع موعد البصمة لاختصار الوقت إلى الحد الأدنى.
 3. **مسارات الأولوية لكبار الشخصيات وحاملي الإقامة الذهبية وكبار السن**: تنسيق إجراءات البصمة السريعة دون انتظار.`,
@@ -360,7 +360,7 @@ At Karama Business Center (KBC), our ICP Biometric Scheduling & VIP Coordination
         stepNumber: 2,
         titleEn: 'Priority Slot Confirmation & Location Selection',
         titleAr: 'تأكيد حجز الموعد المبكر وإصدار تذكرة الموعد',
-        descEn: 'Locking in the earliest biometric slot at Karama Post Office ICP Center (right next to KBC) or your preferred branch.',
+        descEn: 'Locking in the earliest biometric slot at Karama Post Office ICP Center (right next to Emirates Business Center) or your preferred branch.',
         descAr: 'تثبيت أقرب موعد متاح في مركز هوية بريد الكرامة (المجاور لمركزنا مباشرة) أو المركز الأقرب إليك وطباعة إشعار الموعد.',
         durationEn: '10 Mins',
         durationAr: '10 دقائق',
@@ -377,10 +377,10 @@ At Karama Business Center (KBC), our ICP Biometric Scheduling & VIP Coordination
     ],
     faqs: [
       {
-        questionEn: 'Where is the closest ICP biometric fingerprinting center to Karama Business Center?',
-        questionAr: 'أين يقع أقرب مركز بصمة تابع للهيئة الاتحادية من مركز الكرامة للأعمال؟',
-        answerEn: 'The ICP Karama Biometric Center inside the **Karama Central Post Office** is located literally right next door to Karama Business Center! You can complete your DHA Medical Fitness Test at our Karama Medical Center (KMFC), have our desk book your biometric slot, and walk next door to complete your fingerprinting.',
-        answerAr: 'يقع مركز بصمة الهوية التابع للهيئة الاتحادية داخل مبنى **بريد الكرامة المركزي** الملاصق تماماً لمركز الكرامة للأعمال! يمكنك إجراء الفحص الطبي في مركز الكرامة الطبي (KMFC) لدينا، وحجز موعد البصمة عبر مكتبنا، والانتقال سيراً على الأقدام خلال دقيقة واحدة لإتمام البصمة.',
+        questionEn: 'Where is the closest ICP biometric fingerprinting center to Emirates Business Center?',
+        questionAr: 'أين يقع أقرب مركز بصمة تابع للهيئة الاتحادية من مركز الإمارات للأعمال؟',
+        answerEn: 'The ICP Karama Biometric Center inside the **Karama Central Post Office** is located literally right next door to Emirates Business Center! You can complete your DHA Medical Fitness Test at our Karama Medical Center (KMFC), have our desk book your biometric slot, and walk next door to complete your fingerprinting.',
+        answerAr: 'يقع مركز بصمة الهوية التابع للهيئة الاتحادية داخل مبنى **بريد الكرامة المركزي** الملاصق تماماً لمركز الإمارات للأعمال! يمكنك إجراء الفحص الطبي في مركز الكرامة الطبي (KMFC) لدينا، وحجز موعد البصمة عبر مكتبنا، والانتقال سيراً على الأقدام خلال دقيقة واحدة لإتمام البصمة.',
       },
       {
         questionEn: 'What if I already typed my Emirates ID somewhere else and got a biometric appointment 3 weeks away?',
@@ -398,8 +398,8 @@ At Karama Business Center (KBC), our ICP Biometric Scheduling & VIP Coordination
         companyAr: 'فيرتكس للحلول الرقمية ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Our new software developer had a biometric appointment 18 days out. KBC rescheduled his slot to the next morning at Karama Post Office right next door and stamped his visa the same afternoon!',
-        commentAr: 'كان موعد بصمة الموظف الجديد بعد 18 يوماً. قام مركز الكرامة للأعمال بتقديم الموعد لصباح اليوم التالي في بريد الكرامة المجاور لهم وتم تثبيت إقامته عصر نفس اليوم!',
+        commentEn: 'Our new software developer had a biometric appointment 18 days out. Emirates Business Center rescheduled his slot to the next morning at Karama Post Office right next door and stamped his visa the same afternoon!',
+        commentAr: 'كان موعد بصمة الموظف الجديد بعد 18 يوماً. قام مركز الإمارات للأعمال بتقديم الموعد لصباح اليوم التالي في بريد الكرامة المجاور لهم وتم تثبيت إقامته عصر نفس اليوم!',
       },
     ],
     targetKeywords: {
@@ -414,13 +414,13 @@ At Karama Business Center (KBC), our ICP Biometric Scheduling & VIP Coordination
   'icp-smart-services-data-update': {
     detailedOverviewEn: `Your Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) profile is the master identity record that powers **UAE Pass**, bank KYC verification, telecom registration, and digital government access across all seven Emirates. Whenever your personal details change—such as getting a new UAE mobile number, renewing your passport at your embassy, updating your residency address, or needing an official **Entry & Exit Travel History Report (كشف حركة الدخول والخروج)**—your ICP Smart Services record must be updated immediately.
 
-At Karama Business Center (KBC), our authorized ICP Smart Services desk resolves all federal identity data modifications within 15 to 30 minutes:
+At Emirates Business Center, our authorized ICP Smart Services desk resolves all federal identity data modifications within 15 to 30 minutes:
 1. **ICP Mobile Number & Email Update (تحديث رقم الهاتف والبريد الإلكتروني في الهيئة الاتحادية)**: Mandatory when you lose access to your old SIM card and cannot receive OTP verification codes for UAE Pass, bank apps, or Emirates ID tracking.
 2. **Passport Information Update in ICP System (تحديث بيانات جواز السفر الجديد)**: Linking your newly renewed passport number and expiry date to your active Emirates ID and Golden/Residency Visa so airline check-in systems and e-Gates recognize your new passport.
 3. **Official ICP Entry & Exit Travel Movement Certificate (شهادة خلاصة حركة الدخول والخروج)**: Issuing stamped federal travel history reports required for Golden Visa physical presence proof, tax residency certificates, court proceedings, or foreign citizenship/embassy renewals.`,
     detailedOverviewAr: `يُعد ملفك الشخصي لدى الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP) السجل السيادي الرئيسي الذي تعتمد عليه الهوية الرقمية (UAE Pass)، البنوك، شركات الاتصالات، وكافة البوابات الحكومية في الدولة. وعند حدوث أي تغيير في بياناتك — مثل تغيير رقم الهاتف المتحرك، تجديد جواز السفر لدى سفارتك، أو الحاجة لاستخراج **شهادة حركة الدخول والخروج الرسمية** — يجب تحديث ملفك في النظام الذكي للهيئة فوراً.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز كافة خدمات التحديث والشهادات الاتحادية خلال 15 إلى 30 دقيقة:
+في مركز الإمارات للأعمال، نُنجز كافة خدمات التحديث والشهادات الاتحادية خلال 15 إلى 30 دقيقة:
 1. **تحديث رقم الهاتف المتحرك في نظام الهوية (ICP)**: ضروري لاستعادة القدرة على استلام رموز التحقق (OTP) لتفعيل تطبيق UAE Pass ومتابعة الهوية والمعاملات البنكية.
 2. **تحديث ونقل بيانات جواز السفر الجديد**: ربط رقم وتاريخ صلاحية جواز سفرك المجدد بملف الهوية والإقامة السارية لتفادي أي تأخير في المطارات والبوابات الذكية.
 3. **إصدار تقرير/شهادة حركة الدخول والخروج (Travel History Report)**: استخراج الكشف الرسمي المعتمد لحركات السفر عبر منافذ الدولة (المطلوب لمعاملات الإقامة الذهبية، شهادات الموطن الضريبي، السفارات، والمحاكم).`,
@@ -472,8 +472,8 @@ At Karama Business Center (KBC), our authorized ICP Smart Services desk resolves
       {
         questionEn: 'What is the difference between updating my mobile number in Amer (GDRFA) vs. ICP?',
         questionAr: 'ما الفرق بين تحديث رقم الهاتف في "آمر" (إقامة دبي) وتحديثه في "الهيئة الاتحادية" (ICP)؟',
-        answerEn: 'If your residency visa is issued in Dubai, you have two records: (1) Your **GDRFA Dubai file** (used for Dubai visa OTPs and sponsoring family), and (2) Your **Federal ICP Emirates ID file** (used for Emirates ID delivery, UAE Pass activation, and federal services). At Karama Business Center, our officers can update your mobile number across BOTH GDRFA and ICP systems in one visit!',
-        answerAr: 'لحاملي إقامات دبي، يوجد سجلان: (1) **سجل إقامة دبي GDRFA** (الخاص بمعاملات التأشيرات وكفالة الأسرة)، و(2) **سجل الهيئة الاتحادية ICP** (الخاص ببطاقة الهوية الإماراتية وتفعيل تطبيق UAE Pass). في مركز الكرامة للأعمال، نقوم بتحديث رقم هاتفك في النظامين معاً في زيارة واحدة!',
+        answerEn: 'If your residency visa is issued in Dubai, you have two records: (1) Your **GDRFA Dubai file** (used for Dubai visa OTPs and sponsoring family), and (2) Your **Federal ICP Emirates ID file** (used for Emirates ID delivery, UAE Pass activation, and federal services). At Emirates Business Center, our officers can update your mobile number across BOTH GDRFA and ICP systems in one visit!',
+        answerAr: 'لحاملي إقامات دبي، يوجد سجلان: (1) **سجل إقامة دبي GDRFA** (الخاص بمعاملات التأشيرات وكفالة الأسرة)، و(2) **سجل الهيئة الاتحادية ICP** (الخاص ببطاقة الهوية الإماراتية وتفعيل تطبيق UAE Pass). في مركز الإمارات للأعمال، نقوم بتحديث رقم هاتفك في النظامين معاً في زيارة واحدة!',
       },
     ],
     reviews: [
@@ -485,8 +485,8 @@ At Karama Business Center (KBC), our authorized ICP Smart Services desk resolves
         companyAr: 'دار العمران للاستشارات الهندسية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Changed my mobile number and got locked out of UAE Pass and my bank KYC. KBC updated my phone number in both ICP and GDRFA in 20 minutes.',
-        commentAr: 'غيرت رقم هاتفي وتوقف تطبيق الهوية الرقمية وتحديث البنك. قام مركز الكرامة للأعمال بتحديث رقمي الجديد في كل من الهيئة الاتحادية وإقامة دبي خلال 20 دقيقة فقط.',
+        commentEn: 'Changed my mobile number and got locked out of UAE Pass and my bank KYC. Emirates Business Center updated my phone number in both ICP and GDRFA in 20 minutes.',
+        commentAr: 'غيرت رقم هاتفي وتوقف تطبيق الهوية الرقمية وتحديث البنك. قام مركز الإمارات للأعمال بتحديث رقمي الجديد في كل من الهيئة الاتحادية وإقامة دبي خلال 20 دقيقة فقط.',
       },
     ],
     targetKeywords: {
@@ -501,12 +501,12 @@ At Karama Business Center (KBC), our authorized ICP Smart Services desk resolves
   'icp-zajel-courier-delivery': {
     detailedOverviewEn: `Once your UAE Emirates ID smart card is printed by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP), or when original government certificates, Occupational Health Cards (OHC), and attested legal documents need secure hand-delivery across Dubai and the UAE, **Zajel Courier Services (زاجل لخدمات التوصيل السريع)** serves as the official authorized government logistics partner.
 
-At Karama Business Center (KBC), we operate an integrated **Zajel & Emirates ID Tracking / Delivery Coordination Desk**. If your printed Emirates ID is delayed in transit, returned due to an unreachable phone number, or needs to be rerouted from an old residential address to your corporate office or to our Karama branch for secure pick-up, our officers track the live ICP-Zajel airway bill (AWB) and schedule priority delivery.
+At Emirates Business Center, we operate an integrated **Zajel & Emirates ID Tracking / Delivery Coordination Desk**. If your printed Emirates ID is delayed in transit, returned due to an unreachable phone number, or needs to be rerouted from an old residential address to your corporate office or to our Karama branch for secure pick-up, our officers track the live ICP-Zajel airway bill (AWB) and schedule priority delivery.
 
 We also arrange VIP same-day and next-day Zajel courier collection and delivery for corporate PRO batches—picking up original passports, E-Signature cards, and legal contracts from your office and delivering completed Emirates IDs and stamped documents back to your desk.`,
     detailedOverviewAr: `فور انتهاء طباعة بطاقة الهوية الإماراتية الذكية من قِبل الهيئة الاتحادية للهوية والجنسية (ICP)، أو عند الحاجة لنقل وتوصيل الوثائق الحكومية الأصلية، بطاقات الصحة المهنية، والعقود المصدقة بأمان تام في دبي وكافة إمارات الدولة، تتولى شركة **زاجل لخدمات التوصيل (Zajel Courier)** مهمة النقل الرسمي المعتمد.
 
-في مركز الكرامة للأعمال (KBC)، نوفر مكتب **تنسيق وتتبع شحنات زاجل وبطاقات الهوية الإماراتية**. إذا تأخر استلام بطاقة هويتك المطبوعة، أو تعذر التواصل معك من قِبل المندوب، أو رغبت في تعديل عنوان التسليم من عنوانك القديم إلى مقر عملك أو استلامها عبر مركزنا في الكرامة، يقوم موظفونا بتتبع رقم بوليصة الشحن (AWB) وتحديث بيانات التوصيل الفوري.
+في مركز الإمارات للأعمال، نوفر مكتب **تنسيق وتتبع شحنات زاجل وبطاقات الهوية الإماراتية**. إذا تأخر استلام بطاقة هويتك المطبوعة، أو تعذر التواصل معك من قِبل المندوب، أو رغبت في تعديل عنوان التسليم من عنوانك القديم إلى مقر عملك أو استلامها عبر مركزنا في الكرامة، يقوم موظفونا بتتبع رقم بوليصة الشحن (AWB) وتحديث بيانات التوصيل الفوري.
 
 كما نوفر للشركات ورجال الأعمال خدمة المندوب السريع لاستلام وتسليم جوازات السفر وبطاقات الهوية المنجزة من وإلى مقر الشركة بأعلى معايير الأمان والسرعة.`,
     legalFrameworkEn: `ICP & GDRFA Authorized Government Document Logistics and Zajel Identity Verification Handover Protocols.`,
@@ -557,7 +557,7 @@ We also arrange VIP same-day and next-day Zajel courier collection and delivery 
       {
         questionEn: 'How can I track my Emirates ID delivery with Zajel after my visa is stamped?',
         questionAr: 'كيف يمكنني تتبع موعد توصيل بطاقة الهوية الإماراتية عبر زاجل بعد تثبيت الإقامة؟',
-        answerEn: 'Once your residency visa is stamped, ICP prints your physical card within 24–48 hours and assigns a Zajel Airway Bill (AWB) linked to your 21-digit ICP Application Number (starting with 800...). Our KBC desk tracks both the ICP printing stage and the live Zajel courier dispatch for you.',
+        answerEn: 'Once your residency visa is stamped, ICP prints your physical card within 24–48 hours and assigns a Zajel Airway Bill (AWB) linked to your 21-digit ICP Application Number (starting with 800...). Our Emirates Business Center desk tracks both the ICP printing stage and the live Zajel courier dispatch for you.',
         answerAr: 'بعد تثبيت الإقامة، تتم طباعة البطاقة خلال 24 إلى 48 ساعة وتصدر لها بوليصة شحن لدى زاجل مرتبطة برقم طلب الهوية المكون من 21 رقماً (والذي يبدأ بـ 800). يقوم مكتبنا في الكرامة بمتابعة حالة الطباعة والشحن وتنسيق التسليم السريع لك.',
       },
     ],
@@ -570,8 +570,8 @@ We also arrange VIP same-day and next-day Zajel courier collection and delivery 
         companyAr: 'مجموعة المزروعي للضيافة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Having all our staff Emirates IDs routed and tracked through Karama Business Center prevents lost cards and missed courier calls.',
-        commentAr: 'متابعة وتنسيق استلام بطاقات الهوية لموظفينا عبر مركز الكرامة للأعمال وفر علينا مشكلة ضياع الشحنات أو عدم الرد على المندوب.',
+        commentEn: 'Having all our staff Emirates IDs routed and tracked through Emirates Business Center prevents lost cards and missed courier calls.',
+        commentAr: 'متابعة وتنسيق استلام بطاقات الهوية لموظفينا عبر مركز الإمارات للأعمال وفر علينا مشكلة ضياع الشحنات أو عدم الرد على المندوب.',
       },
     ],
     targetKeywords: {
@@ -590,14 +590,14 @@ Without an active **Ejari Certificate**:
 - **Residents** cannot sponsor their spouse, children, or parents at GDRFA (Amer), cannot activate DEWA electricity and water connections, and cannot file rental protection cases.
 - **Businesses** cannot issue or renew their DET (DED) Trade License, cannot apply for or increase their MoHRE (Tasheel) employee visa quota, and cannot open corporate bank accounts.
 
-At Karama Business Center (KBC), our authorized Ejari Trustee Desk registers and renews both **Residential Ejari** and **Commercial / Industrial Ejari** contracts in under 15 minutes. For new tenants, the moment we issue your official Ejari Certificate, the system automatically triggers your **DEWA Welcome Pack & Account Activation link** via SMS and email—saving you a separate visit to DEWA!`,
+At Emirates Business Center, our authorized Ejari Trustee Desk registers and renews both **Residential Ejari** and **Commercial / Industrial Ejari** contracts in under 15 minutes. For new tenants, the moment we issue your official Ejari Certificate, the system automatically triggers your **DEWA Welcome Pack & Account Activation link** via SMS and email—saving you a separate visit to DEWA!`,
     detailedOverviewAr: `يُعد نظام **إيجاري (Ejari)** المنظومة الإلكترونية الإلزامية المعتمدة في إمارة دبي لتسجيل وتوثيق كافة عقود الإيجار السكنية والتجارية والصناعية بالتكامل بين دائرة الأراضي والأملاك (ريرا)، بلدية دبي، وهيئة كهرباء ومياه دبي (ديوا). وبموجب القانون رقم (26) لسنة 2007 بشأن تنظيم العلاقة بين مؤجري ومستأجري العقارات في إمارة دبي، لا يُعتد بأي عقد إيجار أمام الجهات الحكومية ما لم يكن مسجلاً وموثقاً في نظام "إيجاري".
 
 تُعد شهادة "إيجاري" شرطاً أساسياً لا غنى عنه في المعاملات التالية:
 - **للأفراد والعائلات**: كفالة الزوجة والأبناء والوالدين وتجديد إقاماتهم لدى إقامة دبي (آمر)، وتفعيل حساب الكهرباء والمياه (ديوا) فوراً.
 - **للشركات والمؤسسات**: إصدار وتجديد الرخص التجارية والمهنية لدى اقتصادية دبي (DET)، وطلب أو زيادة كوتا العمالة لدى وزارة الموارد البشرية (تسهيل).
 
-في مركز الكرامة للأعمال (KBC)، نُنجز تسجيل وتجديد عقود إيجاري السكنية والتجارية خلال 15 دقيقة فقط، وفور صدور شهادة إيجاري يتم تفعيل حساب "ديوا" تلقائياً وإرسال رابط سداد التأمين لهاتفك دون الحاجة لمراجعة هيئة الكهرباء والمياه!`,
+في مركز الإمارات للأعمال، نُنجز تسجيل وتجديد عقود إيجاري السكنية والتجارية خلال 15 دقيقة فقط، وفور صدور شهادة إيجاري يتم تفعيل حساب "ديوا" تلقائياً وإرسال رابط سداد التأمين لهاتفك دون الحاجة لمراجعة هيئة الكهرباء والمياه!`,
     legalFrameworkEn: `Dubai Law No. 26 of 2007 (as amended by Law No. 33 of 2008) Regulating the Relationship Between Landlords and Tenants in the Emirate of Dubai.`,
     legalFrameworkAr: `القانون رقم (26) لسنة 2007 وتعديلاته بالقانون رقم (33) لسنة 2008 بشأن تنظيم العلاقة بين مؤجري ومستأجري العقارات في إمارة دبي.`,
     eligibilityEn: [
@@ -657,14 +657,14 @@ At Karama Business Center (KBC), our authorized Ejari Trustee Desk registers and
       {
         questionEn: 'What if the previous tenant did not cancel their Ejari and the system says "Property Already Leased"?',
         questionAr: 'ماذا أفعل إذا ظهر في النظام أن العقار لا يزال مسجلاً باسم المستأجر السابق؟',
-        answerEn: 'This is very common when a previous tenant vacates without cancelling their old Ejari. At Karama Business Center, our Ejari counter can process an immediate **Previous Ejari Cancellation** on the spot alongside your new registration so your new Ejari certificate is issued without delay.',
-        answerAr: 'تحدث هذه الحالة كثيراً عند مغادرة المستأجر السابق دون إلغاء عقده. في مركز الكرامة للأعمال، يقوم مكتب إيجاري لدينا بإجراء **"إلغاء عقد إيجاري السابق"** فوراً في نفس اللحظة وتسجيل عقدك الجديد دون أي تأخير.',
+        answerEn: 'This is very common when a previous tenant vacates without cancelling their old Ejari. At Emirates Business Center, our Ejari counter can process an immediate **Previous Ejari Cancellation** on the spot alongside your new registration so your new Ejari certificate is issued without delay.',
+        answerAr: 'تحدث هذه الحالة كثيراً عند مغادرة المستأجر السابق دون إلغاء عقده. في مركز الإمارات للأعمال، يقوم مكتب إيجاري لدينا بإجراء **"إلغاء عقد إيجاري السابق"** فوراً في نفس اللحظة وتسجيل عقدك الجديد دون أي تأخير.',
       },
       {
-        questionEn: 'Can I register my Ejari, renew my DET Trade License, and apply for my Family Visa in the same visit at KBC?',
+        questionEn: 'Can I register my Ejari, renew my DET Trade License, and apply for my Family Visa in the same visit at Emirates Business Center?',
         questionAr: 'هل يمكنني توثيق إيجاري وتجديد الرخصة التجارية أو تقديم طلب إقامة الأسرة في نفس الزيارة؟',
-        answerEn: 'Yes! That is the exact advantage of Karama Business Center. Once our Ejari desk prints your certificate in 15 minutes, you simply step over to our DET desk (for commercial license renewal) or our Amer desk (for spouse/children residency sponsorship) in the same hall.',
-        answerAr: 'نعم بالتأكيد! هذه هي الميزة الفريدة لمركز الكرامة للأعمال؛ فبمجرد طباعة شهادة إيجاري خلال 15 دقيقة، تنتقل في نفس القاعة إلى كاونتر اقتصادية دبي لتجديد رخصتك التجارية، أو إلى كاونتر "آمر" لتقديم معاملة كفالة الأسرة.',
+        answerEn: 'Yes! That is the exact advantage of Emirates Business Center. Once our Ejari desk prints your certificate in 15 minutes, you simply step over to our DET desk (for commercial license renewal) or our Amer desk (for spouse/children residency sponsorship) in the same hall.',
+        answerAr: 'نعم بالتأكيد! هذه هي الميزة الفريدة لمركز الإمارات للأعمال؛ فبمجرد طباعة شهادة إيجاري خلال 15 دقيقة، تنتقل في نفس القاعة إلى كاونتر اقتصادية دبي لتجديد رخصتك التجارية، أو إلى كاونتر "آمر" لتقديم معاملة كفالة الأسرة.',
       },
     ],
     reviews: [
@@ -676,8 +676,8 @@ At Karama Business Center (KBC), our authorized Ejari Trustee Desk registers and
         companyAr: 'فينتك الشرق الأوسط',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Registered my apartment Ejari in 10 minutes at Karama Business Center and immediately used it at their Amer counter to apply for my wife and daughter’s residency visas!',
-        commentAr: 'وثقت عقد إيجاري لشقتي خلال 10 دقائق في مركز الكرامة للأعمال، واستخدمته فوراً لدى كاونتر آمر المجاور للتقديم على تأشيرة إقامة زوجتي وابنتي!',
+        commentEn: 'Registered my apartment Ejari in 10 minutes at Emirates Business Center and immediately used it at their Amer counter to apply for my wife and daughter’s residency visas!',
+        commentAr: 'وثقت عقد إيجاري لشقتي خلال 10 دقائق في مركز الإمارات للأعمال، واستخدمته فوراً لدى كاونتر آمر المجاور للتقديم على تأشيرة إقامة زوجتي وابنتي!',
       },
     ],
     targetKeywords: {
@@ -694,12 +694,12 @@ At Karama Business Center (KBC), our authorized Ejari Trustee Desk registers and
 
 Leaving an old Ejari uncancelled blocks the incoming tenant from registering their lease and activating DEWA, and for commercial companies, keeps municipal market fees and premise records tied to your trade license.
 
-At Karama Business Center (KBC), our authorized Ejari desk processes instant **Ejari Terminations & Historical Cancellations** in less than 10 minutes—clearing the property record immediately so a new residential or commercial lease can be registered on the spot.`,
+At Emirates Business Center, our authorized Ejari desk processes instant **Ejari Terminations & Historical Cancellations** in less than 10 minutes—clearing the property record immediately so a new residential or commercial lease can be registered on the spot.`,
     detailedOverviewAr: `عند إخلاء المستأجر للشقة أو الفيلا السكنية في دبي، أو عند انتقال الشركة إلى مكتب جديد أو إلغاء رخصتها التجارية، يُعد **إلغاء عقد إيجاري (Ejari Cancellation)** إجراءً ضرورياً؛ إذ لا يسمح النظام العقاري في دبي بتسجيل أكثر من عقد إيجاري واحد على نفس رقم العقار (DEWA Premise Number)، حتى وإن كان تاريخ العقد السابق قد انتهى بالفعل!
 
 إن عدم إلغاء عقد إيجاري السابق يمنع المستأجر الجديد من توثيق عقده وتفعيل الكهرباء والمياه، كما يبقي الوحدة العقارية مرتبطة بملف الرخصة التجارية القديمة.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز معاملة إلغاء عقد إيجاري (سواء لانتهاء المدة أو الفسخ المبكر باتفاق الطرفين) خلال أقل من 10 دقائق، لتحرير سجل العقار فوراً وإتاحة تسجيل العقد الجديد في نفس الزيارة.`,
+في مركز الإمارات للأعمال، نُنجز معاملة إلغاء عقد إيجاري (سواء لانتهاء المدة أو الفسخ المبكر باتفاق الطرفين) خلال أقل من 10 دقائق، لتحرير سجل العقار فوراً وإتاحة تسجيل العقد الجديد في نفس الزيارة.`,
     legalFrameworkEn: `Dubai Land Department (DLD / RERA) Ejari Registry Clearance & Early Termination Regulations.`,
     legalFrameworkAr: `لوائح دائرة الأراضي والأملاك ومؤسسة التنظيم العقاري (ريرا) بشأن إلغاء وشطب عقود الإيجار من السجل العقاري.`,
     eligibilityEn: [
@@ -755,7 +755,7 @@ At Karama Business Center (KBC), our authorized Ejari desk processes instant **E
       {
         questionEn: 'Does an Ejari contract automatically cancel itself when the 1-year lease date expires?',
         questionAr: 'هل يُلغى عقد إيجاري تلقائياً في النظام بمجرد انتهاء تاريخ السنة المكتوب في العقد؟',
-        answerEn: 'No! Even after the 1-year end date passes, the old Ejari remains locked on the property unit in the system until a formal Ejari Cancellation (or renewal by the same tenant) is processed at an authorized trustee center like KBC.',
+        answerEn: 'No! Even after the 1-year end date passes, the old Ejari remains locked on the property unit in the system until a formal Ejari Cancellation (or renewal by the same tenant) is processed at an authorized trustee center like Emirates Business Center.',
         answerAr: 'لا! حتى بعد مرور تاريخ الانتهاء المدون في العقد، يبقى عقد إيجاري القديم مقيداً على الوحدة العقارية في النظام ويمنع تسجيل أي مستأجر جديد لحين إجراء معاملة "إلغاء إيجاري" رسمية.',
       },
     ],
@@ -768,8 +768,8 @@ At Karama Business Center (KBC), our authorized Ejari desk processes instant **E
         companyAr: 'الكتبي لإدارة العقارات',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We manage 80+ apartments in Karama and Bur Dubai. KBC handles all our outgoing tenant Ejari cancellations and incoming tenant Ejari registrations in minutes.',
-        commentAr: 'ندير أكثر من 80 شقة في الكرامة وبر دبي. ينجز مركز الكرامة للأعمال كافة معاملات إلغاء إيجاري للمستأجرين المغادرين وتوثيق العقود الجديدة في دقائق.',
+        commentEn: 'We manage 80+ apartments in Karama and Bur Dubai. Emirates Business Center handles all our outgoing tenant Ejari cancellations and incoming tenant Ejari registrations in minutes.',
+        commentAr: 'ندير أكثر من 80 شقة في الكرامة وبر دبي. ينجز مركز الإمارات للأعمال كافة معاملات إلغاء إيجاري للمستأجرين المغادرين وتوثيق العقود الجديدة في دقائق.',
       },
     ],
     targetKeywords: {
@@ -786,7 +786,7 @@ At Karama Business Center (KBC), our authorized Ejari desk processes instant **E
 
 Attempting to clear an un-registered shipment through Dubai Customs or displaying unregistered cosmetics, skincare, oud/perfumes, or supplements in retail stores or e-commerce platforms (Amazon, Noon, Instagram) results in immediate shipment detention at the port and municipal confiscation fines.
 
-At Karama Business Center (KBC), our Dubai Municipality Regulatory Specialists manage your complete **Montaji Product Registration & Certificate of Free Sale** workflow:
+At Emirates Business Center, our Dubai Municipality Regulatory Specialists manage your complete **Montaji Product Registration & Certificate of Free Sale** workflow:
 1. **Company Linking & Montaji Account Setup**: Linking your DET General Trading, Cosmetics Trading, or Perfumes Trading license with the Dubai Municipality portal.
 2. **Ingredient / Formulation & Artwork Compliance Audit**: Reviewing your Certificate of Analysis (COA), Free Sale Certificate, GMP certificate, and bilingual packaging label artwork against UAE/GSO technical standards.
 3. **Montaji Registration Certificate Issuance**: Securing the 5-year valid Dubai Municipality Montaji Product Registration Certificate for smooth customs clearance and retail distribution.`,
@@ -794,7 +794,7 @@ At Karama Business Center (KBC), our Dubai Municipality Regulatory Specialists m
 
 إن شحن منتجات غير مسجلة في نظام "منتجي" يؤدي إلى احتجاز الشحنة فوراً في جمارك دبي وفرض غرامات بلدية ومصادرة البضائع غير المعتمدة من منافذ البيع.
 
-في مركز الكرامة للأعمال (KBC)، يتولى خبراء التراخيص البلدية إدارة ملف **تسجيل المنتجات في نظام منتجي وإصدار شهادات البيع الحر** بالكامل:
+في مركز الإمارات للأعمال، يتولى خبراء التراخيص البلدية إدارة ملف **تسجيل المنتجات في نظام منتجي وإصدار شهادات البيع الحر** بالكامل:
 1. **فتح وتفعيل حساب الشركة في بوابة بلدية دبي**: ربط رخصة التجارة العامة أو تجارة العطور ومستحضرات التجميل بنظام منتجي.
 2. **التدقيق الفني للمكونات والملصق التعريفي (Label)**: فحص قائمة المكونات المخبرية، شهادة التصنيع الجيد (GMP)، ومطابقة الملصق الخارجي للمواصفات القياسية الإماراتية والخليجية.
 3. **إصدار شهادة تسجيل المنتج في "منتجي" (صالحة لمدة 5 سنوات)**: لفسح الشحنات جمركياً وتوزيع المنتجات قانونياً في المولات والصيدليات ومنصات التجارة الإلكترونية.`,
@@ -859,8 +859,8 @@ At Karama Business Center (KBC), our Dubai Municipality Regulatory Specialists m
         companyAr: 'ميزون دي بوتي لتجارة التجميل ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Registered 45 French skincare and perfume SKUs on Dubai Municipality Montaji through Karama Business Center. Their team caught two label formatting issues beforehand so every single product passed on the first submission.',
-        commentAr: 'سجلنا 45 منتج عناية بالبشرة وعطور فرنسية في نظام منتجي عبر مركز الكرامة للأعمال. دقة فريقهم في مراجعة الملصقات مسبقاً ضمنت قبول جميع المنتجات من المرة الأولى.',
+        commentEn: 'Registered 45 French skincare and perfume SKUs on Dubai Municipality Montaji through Emirates Business Center. Their team caught two label formatting issues beforehand so every single product passed on the first submission.',
+        commentAr: 'سجلنا 45 منتج عناية بالبشرة وعطور فرنسية في نظام منتجي عبر مركز الإمارات للأعمال. دقة فريقهم في مراجعة الملصقات مسبقاً ضمنت قبول جميع المنتجات من المرة الأولى.',
       },
     ],
     targetKeywords: {
@@ -875,13 +875,13 @@ At Karama Business Center (KBC), our Dubai Municipality Regulatory Specialists m
   'dm-foodwatch-label-pest-control': {
     detailedOverviewEn: `Operating a restaurant, café, cloud kitchen, bakery, supermarket, or foodstuff trading company in Dubai requires strict compliance with the **Dubai Municipality Food Safety Department (إدارة سلامة الغذاء ببلدية دبي)**. At the core of Dubai's smart food safety ecosystem are two mandatory municipal systems: **Foodwatch (منصة فود ووتش الذكية)** and **FIRS (Food Import & Re-Export System — نظام استيراد وإعادة تصدير الأغذية)**.
 
-At Karama Business Center (KBC), our Dubai Municipality compliance desk handles all mandatory food and public health registrations:
+At Emirates Business Center, our Dubai Municipality compliance desk handles all mandatory food and public health registrations:
 1. **Dubai Municipality Foodwatch Establishment Registration**: Mandatory digital onboarding for all Dubai restaurants, cafés, catering firms, and food establishments—linking your trade license, Person In Charge (PIC) food safety certificates, temperature monitoring, and approved supplier contracts.
 2. **FIRS Food Item & Arabic Food Label Assessment (اعتماد البطاقة الغذائية وتسجيل الأغذية)**: Registering imported food barcodes and obtaining official DM Food Label Approval verifying Arabic nutritional facts, production/expiry dates, Halal declarations, and allergen warnings before shipment arrival.
 3. **Public Health Pest Control & Hygiene Contract Registration**: Linking your mandatory Dubai Municipality-approved pest control contract and employee **Occupational Health Cards (OHC — processed right inside our Karama Medical Center!)** into your Foodwatch profile.`,
     detailedOverviewAr: `يتطلب تشغيل المطاعم، المقاهي، المطابخ السحابية، المخابز، السوبرماركت، أو شركات تجارة المواد الغذائية في إمارة دبي الامتثال الكامل لاشتراطات **إدارة سلامة الغذاء في بلدية دبي**. وتعتمد المنظومة الرقابية الذكية للبلدية على منصتين رئيسيتين: **منصة "فود ووتش" (Foodwatch)** للمنشآت الغذائية، و**نظام استيراد وإعادة تصدير الأغذية (FIRS)** لتسجيل المنتجات والبطاقات الغذائية.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز كافة اعتمادات سلامة الغذاء والصحة العامة للمنشآت تحت سقف واحد:
+في مركز الإمارات للأعمال، نُنجز كافة اعتمادات سلامة الغذاء والصحة العامة للمنشآت تحت سقف واحد:
 1. **التسجيل والتفعيل في منصة "فود ووتش" (Foodwatch)**: تسجيل المطاعم والمقاهي والمنشآت الغذائية، وربط شهادات المشرف الصحي (PIC) وعقود الموردين المعتمدين.
 2. **تسجيل المواد الغذائية واعتماد البطاقة الغذائية (Food Label Approval)**: تسجيل أصناف الأغذية المستوردة وفحص الملصق الغذائي بالعربية (المكونات، القيم الغذائية، صلاحية الإنتاج والانتهاء، وشهادات الحلال) لضمان الفسح السريع في منافذ جمارك دبي.
 3. **توثيق عقود مكافحة الحشرات وربط بطاقات الصحة المهنية (OHC)**: ربط عقود مكافحة الآفات المعتمدة من البلدية، مع إصدار **بطاقات الصحة المهنية لمتداولي الأغذية (222.50 درهم)** مباشرة في مركزنا الطبي بنفس المبنى!`,
@@ -931,10 +931,10 @@ At Karama Business Center (KBC), our Dubai Municipality compliance desk handles 
     ],
     faqs: [
       {
-        questionEn: 'Can my restaurant staff get their Dubai Municipality / DHA Occupational Health Cards (OHC) at Karama Business Center?',
-        questionAr: 'هل يمكن لموظفي المطعم استخراج بطاقات الصحة المهنية (OHC) في مركز الكرامة للأعمال؟',
+        questionEn: 'Can my restaurant staff get their Dubai Municipality / DHA Occupational Health Cards (OHC) at Emirates Business Center?',
+        questionAr: 'هل يمكن لموظفي المطعم استخراج بطاقات الصحة المهنية (OHC) في مركز الإمارات للأعمال؟',
         answerEn: 'Yes! Our building houses both the Dubai Municipality typing desk and the accredited medical examination facility. We issue Food Handler Occupational Health Cards (OHC) for **AED 222.50 total** and link your staff records with Foodwatch.',
-        answerAr: 'نعم بالتأكيد! يضم مبنى مركز الكرامة للأعمال كلاً من مكتب خدمات بلدية دبي ومركز الفحص الطبي المعتمد، حيث نصدر بطاقة الصحة المهنية لمتداولي الأغذية بتكلفة إجمالية **222.50 درهم فقط** مع ربطها بملف المنشأة.',
+        answerAr: 'نعم بالتأكيد! يضم مبنى مركز الإمارات للأعمال كلاً من مكتب خدمات بلدية دبي ومركز الفحص الطبي المعتمد، حيث نصدر بطاقة الصحة المهنية لمتداولي الأغذية بتكلفة إجمالية **222.50 درهم فقط** مع ربطها بملف المنشأة.',
       },
     ],
     reviews: [
@@ -946,8 +946,8 @@ At Karama Business Center (KBC), our Dubai Municipality compliance desk handles 
         companyAr: 'مطعم أوستيريا نابولي ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'KBC set up our Dubai Municipality Foodwatch account, linked our pest control permit, and processed all 14 kitchen staff Occupational Health Cards in one place!',
-        commentAr: 'قام مركز الكرامة للأعمال بتفعيل حساب مطعمنا في منصة فود ووتش ببلدية دبي، وتوثيق عقد مكافحة الحشرات، وإصدار بطاقات الصحة المهنية لـ 14 موظفاً في مكان واحد!',
+        commentEn: 'Emirates Business Center set up our Dubai Municipality Foodwatch account, linked our pest control permit, and processed all 14 kitchen staff Occupational Health Cards in one place!',
+        commentAr: 'قام مركز الإمارات للأعمال بتفعيل حساب مطعمنا في منصة فود ووتش ببلدية دبي، وتوثيق عقد مكافحة الحشرات، وإصدار بطاقات الصحة المهنية لـ 14 موظفاً في مكان واحد!',
       },
     ],
     targetKeywords: {
@@ -962,13 +962,13 @@ At Karama Business Center (KBC), our Dubai Municipality compliance desk handles 
   'dm-fitout-permits-site-plans': {
     detailedOverviewEn: `Before commencing any interior decoration, partitioning, MEP modification, commercial kitchen installation, or salon/clinic layout build inside a Dubai mainland office, shop, or warehouse, obtaining an official **Dubai Municipality Interior Fit-Out & Modification Permit (تصريح الديكور والتعديلات الداخلية)** through the **Dubai Building Permit System (BPS)** is mandatory by law. Starting interior contractor work without an active DM Fit-Out Permit and Dubai Civil Defense (DCD) clearance results in immediate site closure and municipal fines up to AED 25,000.
 
-At Karama Business Center (KBC), our Dubai Municipality & Engineering Liaison Desk coordinates fast-track approvals for commercial tenants, landlords, and fit-out contractors:
+At Emirates Business Center, our Dubai Municipality & Engineering Liaison Desk coordinates fast-track approvals for commercial tenants, landlords, and fit-out contractors:
 1. **Interior Fit-Out & Partitioning Permits**: Architectural & MEP drawing submission via the Dubai BPS portal for office glass/gypsum partitions, retail shopfront modifications, and restaurant/clinic layouts.
 2. **Official DM Affection Plan / Site Plan Issuance (إصدار الخارطة المساحية ومخطط الموقع)**: Requesting updated Dubai Municipality / DLD Site Plans required for licensing, warehouse capacity verification, and industrial plots.
 3. **Completion Certificate & Final Inspection Booking**: Scheduling the final Dubai Municipality and Civil Defense inspection to issue the **Building Completion Certificate** and release contractor security deposits.`,
     detailedOverviewAr: `قبل البدء في أي أعمال ديكور داخلي، تقسيمات مكتبية (Partitions)، تعديلات كهروميكانيكية، أو تجهيز مطاعم وعيادات وصالونات داخل المكاتب أو المحلات التجارية في إمارة دبي، يلزم قانوناً استخراج **تصريح أعمال الديكور والتعديلات الداخلية** من بلدية دبي عبر نظام تراخيص البناء (Dubai BPS). إن مباشرة أعمال المقاولات الداخلية دون تصريح مسبق يعرض المكتب أو المحل للإغلاق الفوري وغرامات بلدية قد تصل إلى 25,000 درهم.
 
-في مركز الكرامة للأعمال (KBC)، يتولى مكتب التنسيق الهندسي والبلدي إنجاز كافة التصاريح والمخططات بسرعة فائقة:
+في مركز الإمارات للأعمال، يتولى مكتب التنسيق الهندسي والبلدي إنجاز كافة التصاريح والمخططات بسرعة فائقة:
 1. **تصاريح الديكور والتقسيمات الداخلية (Interior Fit-Out Permits)**: تقديم المخططات المعمارية والكهروميكانيكية لاعتماد القواطع المكتبية وتجهيزات المحلات والمطاعم والعيادات بالتنسيق مع الدفاع المدني.
 2. **إصدار وتجديد الخارطة المساحية ومخطط الموقع (Affection Plan / Site Plan)**: استخراج المخططات الهندسية المعتمدة من بلدية دبي ودائرة الأراضي للمباني والأراضي والمستودعات.
 3. **شهادة إنجاز الأعمال والتفتيش النهائي**: حجز موعد التفتيش الهندسي النهائي لإصدار شهادة الإنجاز واسترداد تأمين الأعمال.`,
@@ -1033,8 +1033,8 @@ At Karama Business Center (KBC), our Dubai Municipality & Engineering Liaison De
         companyAr: 'لينيا آرك للتصميم الداخلي والديكور',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'KBC assists our clients with all DM affection plans, salon health layout approvals, and commercial fit-out permits. Saves weeks of back-and-forth comments.',
-        commentAr: 'يساعدنا مركز الكرامة للأعمال في استخراج الخرائط المساحية وموافقات مخططات الصالونات والمطاعم وتصاريح الديكور من بلدية دبي بسرعة فائقة.',
+        commentEn: 'Emirates Business Center assists our clients with all DM affection plans, salon health layout approvals, and commercial fit-out permits. Saves weeks of back-and-forth comments.',
+        commentAr: 'يساعدنا مركز الإمارات للأعمال في استخراج الخرائط المساحية وموافقات مخططات الصالونات والمطاعم وتصاريح الديكور من بلدية دبي بسرعة فائقة.',
       },
     ],
     targetKeywords: {
@@ -1051,7 +1051,7 @@ At Karama Business Center (KBC), our Dubai Municipality & Engineering Liaison De
 
 Installing an unpermitted outdoor shop signboard or driving a commercial vehicle with unapproved company logos exposes the business to immediate municipal removal orders and traffic/commercial fines starting from AED 5,000.
 
-At Karama Business Center (KBC), our Signage & Advertising Permits Desk manages your complete visual branding compliance:
+At Emirates Business Center, our Signage & Advertising Permits Desk manages your complete visual branding compliance:
 1. **3D Storefront & Outdoor Building Signage Permits**: Securing Dubai Municipality structural safety, lighting, and urban planning approval alongside DET Mu'lin linguistic clearance (verifying that the Arabic trade name occupies at least 50% of the signboard area and matches the exact DET license name).
 2. **Commercial Vehicle Branding & Wrapping NOCs**: Coordinating DET, RTA, and Dubai Police color/logo approvals for delivery vans, food trucks, and corporate fleets.
 3. **Banner, Hoarding & Promotional Flyer Distribution Permits**: Obtaining official municipal stamps for construction site hoardings, street banners, and printed marketing brochures.`,
@@ -1059,7 +1059,7 @@ At Karama Business Center (KBC), our Signage & Advertising Permits Desk manages 
 
 إن تركيب لوحة محل خارجية أو قيادة مركبة تجارية تحمل شعارات إعلانية دون تصريح ساري المفعول يعرض المنشأة لقرارات الإزالة الفورية وغرامات تبدأ من 5,000 درهم.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز كافة تصاريح اللوحات والإعلانات التجارية بدقة وسرعة:
+في مركز الإمارات للأعمال، نُنجز كافة تصاريح اللوحات والإعلانات التجارية بدقة وسرعة:
 1. **تصاريح اللوحات التجارية الخارجية والواجهات المضيئة (3D Signboards)**: استخراج موافقة بلدية دبي الهندسية والتخطيطية وموافقة اقتصادية دبي اللغوية (التحقق من مطابقة الاسم التجاري وتخصيص 50% على الأقل للغة العربية).
 2. **تصاريح الإعلان والشعارات على المركبات التجارية (Vehicle Branding Permits)**: إصدار موافقات اقتصادية دبي وهيئة الطرق والشرطة لوضع شعارات الشركة على سيارات التوصيل والشاحنات.
 3. **تصاريح سياجات المشاريع (Hoardings) والمطبوعات الإعلانية**: ترخيص اللوحات المؤقتة للمشاريع وتوزيع البروشورات الترويجية.`,
@@ -1124,8 +1124,8 @@ At Karama Business Center (KBC), our Signage & Advertising Permits Desk manages 
         companyAr: 'سبيشالتي روسترز كافيه ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Got both our 3D outdoor café signboard permit and our 2 delivery van branding permits approved through Karama Business Center in 48 hours.',
-        commentAr: 'حصلنا على تصريح اللوحة الخارجية للمقهى وتصاريح الشعارات الإعلانية لسيارات التوصيل عبر مركز الكرامة للأعمال خلال 48 ساعة فقط.',
+        commentEn: 'Got both our 3D outdoor café signboard permit and our 2 delivery van branding permits approved through Emirates Business Center in 48 hours.',
+        commentAr: 'حصلنا على تصريح اللوحة الخارجية للمقهى وتصاريح الشعارات الإعلانية لسيارات التوصيل عبر مركز الإمارات للأعمال خلال 48 ساعة فقط.',
       },
     ],
     targetKeywords: {

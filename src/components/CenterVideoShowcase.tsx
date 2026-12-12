@@ -181,11 +181,11 @@ export const CenterVideoShowcase: React.FC<CenterVideoShowcaseProps> = ({
           <h2 className="text-2xl sm:text-4xl font-extrabold text-[#1E2528] tracking-tight">
             {isAr ? (
               <>
-                شاهد <span className="text-[#128B94]">مركز الكرامة للأعمال</span> وخدمات الإمارات في دبي
+                شاهد <span className="text-[#128B94]">مركز الإمارات للأعمال</span> وخدمات الإمارات في دبي
               </>
             ) : (
               <>
-                Experience <span className="text-[#128B94]">Karama Business Center</span> & ESS in Action
+                Experience <span className="text-[#128B94]">Emirates Business Center</span> & ESS in Action
               </>
             )}
           </h2>

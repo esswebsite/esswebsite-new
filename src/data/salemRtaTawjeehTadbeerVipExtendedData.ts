@@ -13,9 +13,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
   ohc: {
     heroImage: salemMedicalImg,
     aboutStoryEn:
-      'The Occupational Health Card (OHC) Department at Karama Business Center operates under the regulatory auspices of Dubai Municipality (Food Safety & Public Health Department) and Dubai Health Authority. It is the mandatory medical licensing gatekeeper for all personnel working in sectors directly affecting public health, food safety, consumer personal care, and community hygiene across the Emirate of Dubai. According to official Dubai municipal inspection mandates, working in food venues, salons, spas, fitness centers, childcare, or healthcare without an active OHC subjects both the individual employee and the corporate licensee to heavy penalties starting at AED 5,000 per violation. At our accredited facility, we provide on-site clinical physician physical examinations, certified communicable disease blood screening, and laboratory stool tests across all 20 statutory categories—from Food Handlers (AED 222.50) to Barbers & Beauticians (AED 592.50) and DHA Doctor Licenses (AED 822.50)—with automated digital sync into Dubai Municipality and Foodwatch inspection databases within 24 to 48 hours.',
+      'The Occupational Health Card (OHC) Department at Emirates Business Center operates under the regulatory auspices of Dubai Municipality (Food Safety & Public Health Department) and Dubai Health Authority. It is the mandatory medical licensing gatekeeper for all personnel working in sectors directly affecting public health, food safety, consumer personal care, and community hygiene across the Emirate of Dubai. According to official Dubai municipal inspection mandates, working in food venues, salons, spas, fitness centers, childcare, or healthcare without an active OHC subjects both the individual employee and the corporate licensee to heavy penalties starting at AED 5,000 per violation. At our accredited facility, we provide on-site clinical physician physical examinations, certified communicable disease blood screening, and laboratory stool tests across all 20 statutory categories—from Food Handlers (AED 222.50) to Barbers & Beauticians (AED 592.50) and DHA Doctor Licenses (AED 822.50)—with automated digital sync into Dubai Municipality and Foodwatch inspection databases within 24 to 48 hours.',
     aboutStoryAr:
-      'يُعد قسم بطاقات الصحة المهنية (OHC) في مركز الكرامة للأعمال الذراع الطبية والتنظيمية المعتمدة بالتنسيق مع إدارة سلامة الغذاء والصحة العامة ببلدية دبي وهيئة الصحة بدبي. وهو الجهة المسؤولة عن الترخيص والفحص الطبي الإلزامي لكافة العاملين في القطاعات التي تمس صحة المجتمع وسلامة الأغذية والعناية الشخصية في إمارة دبي. ووفقاً للوائح التفتيش البلدي، فإن مزاولة العمل في المطاعم أو الصالونات أو مراكز اللياقة أو المنشآت الصحية دون بطاقة صحة مهنية سارية يُعرض العامل والمنشأة لغرامات فورية تبدأ من 5,000 درهم وتصل لإغلاق المنشأة. ويوفر مركزنا الفحص السريري لطبيب معتمد، وسحب الدم وفحوصات المختبر لـ 20 فئة معتمدة—بدءاً من متداولي الأغذية (222.50 درهم) وصالونات التجميل (592.50 درهم) وتراخيص الأطباء (822.50 درهم)—مع ربط إلكتروني فوري بأنظمة البلدية ومنصة "فود ووتش" خلال 24 - 48 ساعة.',
+      'يُعد قسم بطاقات الصحة المهنية (OHC) في مركز الإمارات للأعمال الذراع الطبية والتنظيمية المعتمدة بالتنسيق مع إدارة سلامة الغذاء والصحة العامة ببلدية دبي وهيئة الصحة بدبي. وهو الجهة المسؤولة عن الترخيص والفحص الطبي الإلزامي لكافة العاملين في القطاعات التي تمس صحة المجتمع وسلامة الأغذية والعناية الشخصية في إمارة دبي. ووفقاً للوائح التفتيش البلدي، فإن مزاولة العمل في المطاعم أو الصالونات أو مراكز اللياقة أو المنشآت الصحية دون بطاقة صحة مهنية سارية يُعرض العامل والمنشأة لغرامات فورية تبدأ من 5,000 درهم وتصل لإغلاق المنشأة. ويوفر مركزنا الفحص السريري لطبيب معتمد، وسحب الدم وفحوصات المختبر لـ 20 فئة معتمدة—بدءاً من متداولي الأغذية (222.50 درهم) وصالونات التجميل (592.50 درهم) وتراخيص الأطباء (822.50 درهم)—مع ربط إلكتروني فوري بأنظمة البلدية ومنصة "فود ووتش" خلال 24 - 48 ساعة.',
     mandateEn:
       'Accredited on-site clinical examination, laboratory screening, and digital issuance/renewal of Occupational Health Cards (OHC) across 20 statutory Dubai Municipality and Dubai Health categories.',
     mandateAr:
@@ -83,12 +83,12 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
         companyAr: 'تراتوريا بيلا دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Processed Occupational Health Cards for our entire kitchen and waitstaff (24 employees) at Karama Business Center. Fast clinical exams, exact AED 222.50 tariff, and synced into Foodwatch in 24 hours!',
-        commentAr: 'أنجزنا بطاقات الصحة المهنية لكافة طاقم المطبخ والخدمة (24 موظفاً) في مركز الكرامة للأعمال. فحص سريع، رسوم معتمدة 222.50 درهم، وربط فوري في منصة فود ووتش خلال 24 ساعة!',
+        commentEn: 'Processed Occupational Health Cards for our entire kitchen and waitstaff (24 employees) at Emirates Business Center. Fast clinical exams, exact AED 222.50 tariff, and synced into Foodwatch in 24 hours!',
+        commentAr: 'أنجزنا بطاقات الصحة المهنية لكافة طاقم المطبخ والخدمة (24 موظفاً) في مركز الإمارات للأعمال. فحص سريع، رسوم معتمدة 222.50 درهم، وربط فوري في منصة فود ووتش خلال 24 ساعة!',
       },
     ],
-    contactDeskEn: 'Occupational Health (OHC) Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب بطاقات الصحة المهنية: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Occupational Health (OHC) Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب بطاقات الصحة المهنية: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   salem: {
@@ -204,9 +204,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
   rta: {
     heroImage: fastTrackConcourseImg,
     aboutStoryEn:
-      'The Roads & Transport Authority (RTA Dubai) Department at Karama Business Center is an authorized government service hub connecting motorists, commercial fleet owners, and expatriate residents with official transport and vehicle licensing systems. With direct electronic linkage to RTA licensing servers and the Federal Traffic System (Federal Police), our liaison desk handles instant Dubai Driving License renewals (coordinating certified on-site eye testing), official International Driving Permit (IDP) booklet issuances (valid across 150+ countries), annual vehicle registration (Mulkiya) renewals, vehicle ownership transfers with electronic sales contracts, and live unified traffic fine inquiries and black point settlements.',
+      'The Roads & Transport Authority (RTA Dubai) Department at Emirates Business Center is an authorized government service hub connecting motorists, commercial fleet owners, and expatriate residents with official transport and vehicle licensing systems. With direct electronic linkage to RTA licensing servers and the Federal Traffic System (Federal Police), our liaison desk handles instant Dubai Driving License renewals (coordinating certified on-site eye testing), official International Driving Permit (IDP) booklet issuances (valid across 150+ countries), annual vehicle registration (Mulkiya) renewals, vehicle ownership transfers with electronic sales contracts, and live unified traffic fine inquiries and black point settlements.',
     aboutStoryAr:
-      'يقدم قسم خدمات هيئة الطرق والمواصلات بدبي (RTA) في مركز الكرامة للأعمال بوابة حكومية معتمدة لربط السائقين وأصحاب الشركات وأساطيل المركبات بالمنظومة المرورية الذكية للهيئة. ومن خلال الربط الإلكتروني المباشر مع خوادم التراخيص بهيئة الطرق والنظام المروري الاتحادي، ينجز مكتبنا التجديد الفوري لرخص القيادة بدبي (مع توفير فحص النظر المعتمد بالمركز)، وإصدار كتيب رخصة القيادة الدولية (IDP) المعتمدة في أكثر من 150 دولة، والتجديد السنوي لملكية المركبات (الملكية)، ونقل ملكية المركبات مع توقيع عقود البيع الإلكترونية، والاستعلام الفوري عن المخالفات وسدادها وإدارة النقاط السوداء.',
+      'يقدم قسم خدمات هيئة الطرق والمواصلات بدبي (RTA) في مركز الإمارات للأعمال بوابة حكومية معتمدة لربط السائقين وأصحاب الشركات وأساطيل المركبات بالمنظومة المرورية الذكية للهيئة. ومن خلال الربط الإلكتروني المباشر مع خوادم التراخيص بهيئة الطرق والنظام المروري الاتحادي، ينجز مكتبنا التجديد الفوري لرخص القيادة بدبي (مع توفير فحص النظر المعتمد بالمركز)، وإصدار كتيب رخصة القيادة الدولية (IDP) المعتمدة في أكثر من 150 دولة، والتجديد السنوي لملكية المركبات (الملكية)، ونقل ملكية المركبات مع توقيع عقود البيع الإلكترونية، والاستعلام الفوري عن المخالفات وسدادها وإدارة النقاط السوداء.',
     mandateEn:
       'Authorized processing of Dubai Driving License renewals, International Driving Permits (IDP), annual vehicle Mulkiya renewals, vehicle ownership transfers, and traffic fine inquiries and settlements under RTA Dubai authority.',
     mandateAr:
@@ -259,8 +259,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
     ],
     faqs: [
       {
-        questionEn: 'How long does it take to renew an expired Dubai Driving License at Karama Business Center?',
-        questionAr: 'كم يستغرق تجديد رخصة قيادة دبي المنتهية في مركز الكرامة للأعمال؟',
+        questionEn: 'How long does it take to renew an expired Dubai Driving License at Emirates Business Center?',
+        questionAr: 'كم يستغرق تجديد رخصة قيادة دبي المنتهية في مركز الإمارات للأعمال؟',
         answerEn: 'The entire process takes approximately 10 to 15 minutes! You can take your approved optical eye test on-site, settle the official RTA government renewal fees, and have your renewed digital driving license added directly to your Apple/Google Wallet with an optional printed plastic card.',
         answerAr: 'تستغرق العملية بالكامل من 10 إلى 15 دقيقة فقط! يمكنك إجراء فحص النظر المعتمد في المركز وسداد الرسوم الرسمية لهيئة الطرق، لتضاف رخصتك المجددة فوراً لمحفظة الهاتف الذكي مع خيار طباعة البطاقة البلاستيكية.',
       },
@@ -274,20 +274,20 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
         companyAr: 'فيلوسيتي لخدمات التوصيل',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed our 18 commercial delivery van Mulkiyas and settled traffic fines in one morning at Karama Business Center. Fast, professional, and zero waiting time.',
-        commentAr: 'جددنا ملكيات 18 مركبة توصيل تجارية وسددنا المخالفات في صباح يوم واحد بمركز الكرامة للأعمال. سرعة واحترافية وبدون أي طوابير.',
+        commentEn: 'Renewed our 18 commercial delivery van Mulkiyas and settled traffic fines in one morning at Emirates Business Center. Fast, professional, and zero waiting time.',
+        commentAr: 'جددنا ملكيات 18 مركبة توصيل تجارية وسددنا المخالفات في صباح يوم واحد بمركز الإمارات للأعمال. سرعة واحترافية وبدون أي طوابير.',
       },
     ],
-    contactDeskEn: 'RTA Licensing & Traffic Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب تراخيص ومرور هيئة الطرق: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'RTA Licensing & Traffic Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب تراخيص ومرور هيئة الطرق: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   tawjeeh: {
     heroImage: fastTrackConcourseImg,
     aboutStoryEn:
-      'Zajel Courier & Tawjeeh Services at Karama Business Center represent the vital logistical and legal bridges mandated by the Ministry of Human Resources & Emiratisation (MoHRE) and the UAE Federal Government. Our licensed Tawjeeh Center hosts interactive labor awareness auditoriums where newly recruited private sector workers participate in mandatory orientation lectures (covering UAE Federal Labour Law Decree-Law No. 33 of 2021, occupational safety, contractual rights, and official dispute filing channels) to receive their mandatory Tawjeeh Certificate required for visa stamping. Complementing this, our authorized Zajel Diplomatic Courier desk provides insured, tamper-proof doorstep delivery across all 7 Emirates for newly issued Emirates ID cards, passports, attested certificates, and judicial deeds.',
+      'Zajel Courier & Tawjeeh Services at Emirates Business Center represent the vital logistical and legal bridges mandated by the Ministry of Human Resources & Emiratisation (MoHRE) and the UAE Federal Government. Our licensed Tawjeeh Center hosts interactive labor awareness auditoriums where newly recruited private sector workers participate in mandatory orientation lectures (covering UAE Federal Labour Law Decree-Law No. 33 of 2021, occupational safety, contractual rights, and official dispute filing channels) to receive their mandatory Tawjeeh Certificate required for visa stamping. Complementing this, our authorized Zajel Diplomatic Courier desk provides insured, tamper-proof doorstep delivery across all 7 Emirates for newly issued Emirates ID cards, passports, attested certificates, and judicial deeds.',
     aboutStoryAr:
-      'يمثل قسم "زاجل وتوجيه" في مركز الكرامة للأعمال حلقة الوصل اللوجستية والقانونية الحيوية المعتمدة من وزارة الموارد البشرية والتوطين (MoHRE) والحكومة الاتحادية. يضم مركز توجيه المرخص قاعات تدريب وتوعية عمالية حديثة وتفاعلية يتلقى فيها العمال المستقدمون حديثاً بالقطاع الخاص المحاضرات التوجيهية الإلزامية (حول أحكام المرسوم بقانون اتحادي رقم 33 لسنة 2021 بشأن علاقات العمل، والسلامة المهنية، والحقوق التعاقدية، وقنوات الشكاوى الرسمية) لإصدار "شهادة توجيه" الإلزامية لتثبيت الإقامة. وبالتوازي مع ذلك، يتولى مكتب بريد زاجل المعتمد تقديم خدمات الشحن البريدي الدبلوماسي المؤمن والسريع حتى باب المنزل أو المكتب لكافة بطاقات الهوية الصادرة، والجوازات، والشهادات المصدقة.',
+      'يمثل قسم "زاجل وتوجيه" في مركز الإمارات للأعمال حلقة الوصل اللوجستية والقانونية الحيوية المعتمدة من وزارة الموارد البشرية والتوطين (MoHRE) والحكومة الاتحادية. يضم مركز توجيه المرخص قاعات تدريب وتوعية عمالية حديثة وتفاعلية يتلقى فيها العمال المستقدمون حديثاً بالقطاع الخاص المحاضرات التوجيهية الإلزامية (حول أحكام المرسوم بقانون اتحادي رقم 33 لسنة 2021 بشأن علاقات العمل، والسلامة المهنية، والحقوق التعاقدية، وقنوات الشكاوى الرسمية) لإصدار "شهادة توجيه" الإلزامية لتثبيت الإقامة. وبالتوازي مع ذلك، يتولى مكتب بريد زاجل المعتمد تقديم خدمات الشحن البريدي الدبلوماسي المؤمن والسريع حتى باب المنزل أو المكتب لكافة بطاقات الهوية الصادرة، والجوازات، والشهادات المصدقة.',
     mandateEn:
       'Accredited Tawjeeh worker awareness lectures and certification, MoHRE labour law legal advisory, and secure priority Zajel doorstep document transit across the UAE.',
     mandateAr:
@@ -355,20 +355,20 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
         companyAr: 'أفق الخليج للمقاولات',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We sent our batch of 35 technicians to Karama Business Center for their mandatory Tawjeeh classes. Excellent multi-lingual presentations in Hindi and Tagalog, certificates generated instantly, and Zajel delivered their IDs the next day.',
-        commentAr: 'أرسلنا دفعة من 35 فنياً لمركز الكرامة للأعمال لحضور محاضرات توجيه الإلزامية. تنظيم ممتاز ومحاضرات بالهندية والتاغالوغ، وصدرت الشهادات فوراً وسلم زاجل بطاقات الهوية في اليوم التالي.',
+        commentEn: 'We sent our batch of 35 technicians to Emirates Business Center for their mandatory Tawjeeh classes. Excellent multi-lingual presentations in Hindi and Tagalog, certificates generated instantly, and Zajel delivered their IDs the next day.',
+        commentAr: 'أرسلنا دفعة من 35 فنياً لمركز الإمارات للأعمال لحضور محاضرات توجيه الإلزامية. تنظيم ممتاز ومحاضرات بالهندية والتاغالوغ، وصدرت الشهادات فوراً وسلم زاجل بطاقات الهوية في اليوم التالي.',
       },
     ],
-    contactDeskEn: 'Tawjeeh & Zajel Logistics Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب توجيه وبريد زاجل: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Tawjeeh & Zajel Logistics Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب توجيه وبريد زاجل: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   tadbeer: {
     heroImage: businessHubImg,
     aboutStoryEn:
-      'Tadbeer Services at Karama Business Center operates under the official licensing and regulatory supervision of the Ministry of Human Resources & Emiratisation (MoHRE License #DB-8849) governing domestic and household workers across the United Arab Emirates. We manage the complete, transparent, and ethically governed lifecycle for housemaids, nannies, private cooks, drivers, elderly caregivers, and domestic helpers. Whether you choose our Direct Private Sponsorship Package (where the worker is sponsored under the head of the family with unified MoHRE domestic contracts) or our Tadbeer Center Sponsorship Package (where Tadbeer remains the official visa sponsor with zero employer liability and flexible monthly billing), our center handles end-to-end processing: entry permits, Salem medical fitness, biometric Emirates IDs, health insurance policies, and statutory replacement guarantees.',
+      'Tadbeer Services at Emirates Business Center operates under the official licensing and regulatory supervision of the Ministry of Human Resources & Emiratisation (MoHRE License #DB-8849) governing domestic and household workers across the United Arab Emirates. We manage the complete, transparent, and ethically governed lifecycle for housemaids, nannies, private cooks, drivers, elderly caregivers, and domestic helpers. Whether you choose our Direct Private Sponsorship Package (where the worker is sponsored under the head of the family with unified MoHRE domestic contracts) or our Tadbeer Center Sponsorship Package (where Tadbeer remains the official visa sponsor with zero employer liability and flexible monthly billing), our center handles end-to-end processing: entry permits, Salem medical fitness, biometric Emirates IDs, health insurance policies, and statutory replacement guarantees.',
     aboutStoryAr:
-      'يعمل قسم "خدمات تدبير للعمالة المساعدة" في مركز الكرامة للأعمال بموجب الترخيص الرسمي والرقابة المباشرة لوزارة الموارد البشرية والتوطين (رخصة تدبير رقم DB-8849) المنظمة لشؤون واستقدام العمالة المساعدة في دولة الإمارات. ونتولى إدارة الدورة المتكاملة لاستقدام وتأشيرات المساعدين المنزليين والمربيات والطهاة والسائقين الخاصين وجليسي كبار السن وفق أعلى معايير الشفافية والمسؤولية الأخلاقية. وسواء اخترت "باقة الكفالة المباشرة للأسرة" (عبر كفالة رب الأسرة مع العقود الموحدة) أو "باقة كفالة مركز تدبير" (حيث تظل كفالة التأشيرة على تدبير دون أي مسؤولية قانونية على الأسرة مع دفعات شهرية مرنة)، ينجز مركزنا كافة الإجراءات: أذونات الدخول، الفحص الطبي (سالم)، بصمة الهوية، التأمين الصحي، وضمانات الاستبدال القانونية.',
+      'يعمل قسم "خدمات تدبير للعمالة المساعدة" في مركز الإمارات للأعمال بموجب الترخيص الرسمي والرقابة المباشرة لوزارة الموارد البشرية والتوطين (رخصة تدبير رقم DB-8849) المنظمة لشؤون واستقدام العمالة المساعدة في دولة الإمارات. ونتولى إدارة الدورة المتكاملة لاستقدام وتأشيرات المساعدين المنزليين والمربيات والطهاة والسائقين الخاصين وجليسي كبار السن وفق أعلى معايير الشفافية والمسؤولية الأخلاقية. وسواء اخترت "باقة الكفالة المباشرة للأسرة" (عبر كفالة رب الأسرة مع العقود الموحدة) أو "باقة كفالة مركز تدبير" (حيث تظل كفالة التأشيرة على تدبير دون أي مسؤولية قانونية على الأسرة مع دفعات شهرية مرنة)، ينجز مركزنا كافة الإجراءات: أذونات الدخول، الفحص الطبي (سالم)، بصمة الهوية، التأمين الصحي، وضمانات الاستبدال القانونية.',
     mandateEn:
       'Official licensing, recruitment, and visa processing for domestic workers (housemaids, nannies, cooks, drivers) under MoHRE Tadbeer regulations with replacement insurance guarantees.',
     mandateAr:
@@ -436,18 +436,18 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
         companyAr: 'جميرا جولف إستيتس',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Processed our Filipino nanny’s Tadbeer visa, Salem medical fitness, and Emirates ID in 48 hours at Karama Business Center. Clear contract terms, full insurance, and complete peace of mind.',
-        commentAr: 'أنجزنا تأشيرة المربية الفلبينية وفحص سالم الطبي وبصمة الهوية في 48 ساعة بمركز الكرامة للأعمال. عقود واضحة وضمان استبدال رسمي وراحة بال تامة.',
+        commentEn: 'Processed our Filipino nanny’s Tadbeer visa, Salem medical fitness, and Emirates ID in 48 hours at Emirates Business Center. Clear contract terms, full insurance, and complete peace of mind.',
+        commentAr: 'أنجزنا تأشيرة المربية الفلبينية وفحص سالم الطبي وبصمة الهوية في 48 ساعة بمركز الإمارات للأعمال. عقود واضحة وضمان استبدال رسمي وراحة بال تامة.',
       },
     ],
-    contactDeskEn: 'Tadbeer Domestic Worker Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب تدبير للعمالة المساعدة: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Tadbeer Domestic Worker Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب تدبير للعمالة المساعدة: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   'vip-mobile': {
     heroImage: mobileDoorstepUnitImg,
     aboutStoryEn:
-      'The VIP & Mobile Doorstep Government Service at Emirates Secretariat Services (ESS) is Dubai’s gold standard in executive concierge government processing. Designed for ultra-high-net-worth individuals, C-suite executives, royal dignitaries, prominent corporate entities, and privacy-conscious families, our luxury fleet of bespoke Mercedes-Benz Sprinter Mobile Happiness Units brings the full government center directly to your doorstep anywhere in Dubai—from Palm Jumeirah, Emirates Hills, and Downtown Dubai to Jumeirah Bay Island and DIFC. Outfitted with satellite-linked ministerial terminals, optical GDRFA/ICP biometric capture pods, digital camera studios, and mobile phlebotomy kits, our Senior Government Liaison Officers complete your entire transaction portfolio—Amer Residency Stamping, Golden Visas, DET Business Licensing, Salem Medical Blood Draws, and Notary Public drafting—in private luxury without you ever stepping foot into a public hall. Alternatively, guests visiting our Karama Business Center headquarters enjoy exclusive access to our Private VIP Majlis Hospitality Suites with dedicated valet parking and private case managers.',
+      'The VIP & Mobile Doorstep Government Service at Emirates Secretariat Services (ESS) is Dubai’s gold standard in executive concierge government processing. Designed for ultra-high-net-worth individuals, C-suite executives, royal dignitaries, prominent corporate entities, and privacy-conscious families, our luxury fleet of bespoke Mercedes-Benz Sprinter Mobile Happiness Units brings the full government center directly to your doorstep anywhere in Dubai—from Palm Jumeirah, Emirates Hills, and Downtown Dubai to Jumeirah Bay Island and DIFC. Outfitted with satellite-linked ministerial terminals, optical GDRFA/ICP biometric capture pods, digital camera studios, and mobile phlebotomy kits, our Senior Government Liaison Officers complete your entire transaction portfolio—Amer Residency Stamping, Golden Visas, DET Business Licensing, Salem Medical Blood Draws, and Notary Public drafting—in private luxury without you ever stepping foot into a public hall. Alternatively, guests visiting our Emirates Business Center headquarters enjoy exclusive access to our Private VIP Majlis Hospitality Suites with dedicated valet parking and private case managers.',
     aboutStoryAr:
       'تُمثل "الخدمة الممتازة وحافلة المعاملات المتنقلة إلى بابك" لدى الإمارات لخدمات رجال الأعمال (ESS) المعيار الرئاسي الأرقى لإنجاز المعاملات الحكومية في إمارة دبي. صُممت هذه الخدمة الاستثنائية لصفوة المستثمرين، كبار التنفيذيين، الشخصيات البارزة، والشركات الكبرى والعائلات الباحثة عن أقصى درجات الخصوصية والرفاهية. يتحرك أسطولنا الفاخر من حافلات مرسيدس-بنز سبرينتر التنفيذية المتنقلة ليصل إلى موقعك في أي مكان بدبي—من نخلة جميرا وتلال الإمارات ووسط مدينة دبي إلى خليج جميرا ومركز دبي المالي العالمي. تحتوي الحافلة على ربط فضائي مشفر بالخوادم الحكومية، وأجهزة التقاط البصمة البيومترية المعتمدة لإقامة دبي والهيئة الاتحادية، واستوديو تصوير رقمي، ومحطة سحب دم طبية متنقلة، لينجز كبار المستشارين معاملاتك بالكامل—تأشيرات الإقامة، الإقامة الذهبية، رخص الأعمال، الفحص الطبي، والتوثيق العدلي—في راحة تامة. كما نرحب بالمتعاملين في أجنحة مجلس كبار الشخصيات الخاص بمركزنا مع خدمة صف السيارات والضيافة العربية الأصيلة.',
     mandateEn:
@@ -518,7 +518,7 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP: Record<string, D
       'Luxury Mercedes-Benz Sprinter mobile unit equipped with encrypted satellite government terminals',
       'On-board official GDRFA and ICP biometric stations and mobile Salem medical blood collection',
       'Dedicated Senior Case Director assigned exclusively to manage your family or corporate portfolio',
-      'Private Executive VIP Majlis suites at Karama Business Center with reserved valet parking and barista hospitality',
+      'Private Executive VIP Majlis suites at Emirates Business Center with reserved valet parking and barista hospitality',
       'All transactions (Amer, DET, Tasheel, Notary, Salem, ICP) executed simultaneously in a single session',
     ],
     whyChooseBulletPointsAr: [
@@ -561,9 +561,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
   // ============================================================================
   'ohc-food-handlers-card': {
     detailedOverviewEn:
-      'The Occupational Health Card (OHC) for Food Handlers & Hospitality Personnel is legally mandatory under Dubai Municipality Food Safety regulations for all individuals involved in preparing, serving, handling, packaging, or transporting food and beverages in Dubai restaurants, cafés, cloud kitchens, hotel dining rooms, bakeries, supermarkets, and catering companies. Operating in direct alignment with page 7 of our official price schedule, the official government fee is AED 170. At our accredited clinic inside Karama Business Center, food handlers undergo comprehensive communicable disease screening, clinical physical examinations, and certified laboratory stool culture tests. Results are synchronized directly with the Dubai Municipality inspection portal and Foodwatch, safeguarding food businesses against strict municipal penalties starting at AED 5,000 per uncertified staff member.',
+      'The Occupational Health Card (OHC) for Food Handlers & Hospitality Personnel is legally mandatory under Dubai Municipality Food Safety regulations for all individuals involved in preparing, serving, handling, packaging, or transporting food and beverages in Dubai restaurants, cafés, cloud kitchens, hotel dining rooms, bakeries, supermarkets, and catering companies. Operating in direct alignment with page 7 of our official price schedule, the official government fee is AED 170. At our accredited clinic inside Emirates Business Center, food handlers undergo comprehensive communicable disease screening, clinical physical examinations, and certified laboratory stool culture tests. Results are synchronized directly with the Dubai Municipality inspection portal and Foodwatch, safeguarding food businesses against strict municipal penalties starting at AED 5,000 per uncertified staff member.',
     detailedOverviewAr:
-      'تُعد بطاقة الصحة المهنية (OHC) لمتداولي الأغذية والعاملين في قطاع الضيافة متطلباً قانونياً إلزامياً بموجب لوائح سلامة الغذاء ببلدية دبي لكل من يتصل عمله بإعداد أو طهي أو تقديم أو تعبئة أو نقل الأغذية والمشروبات في مطاعم ومقاهي ومطابخ دبي السحابية وفنادقها والمخابز وشركات التموين. وتماشياً مع الصفحة 7 من قائمة أسعارنا الرسمية المعتمدة، تبلغ الرسوم الحكومية الرسمية 170 درهماً فقط. وفي عياداتنا المعتمدة بمركز الكرامة للأعمال، يخضع متداول الأغذية لفحص سريري وطبي شامل ومزرعة براز مخبرية معتمدة لخلوه من النزلات المعوية والبكتيريا المعدية، مع ربط النتائج آلياً بنظام التفتيش البلدي ومنصة "فود ووتش" لحماية المنشأة من غرامات التفتيش التي تبدأ من 5,000 درهم.',
+      'تُعد بطاقة الصحة المهنية (OHC) لمتداولي الأغذية والعاملين في قطاع الضيافة متطلباً قانونياً إلزامياً بموجب لوائح سلامة الغذاء ببلدية دبي لكل من يتصل عمله بإعداد أو طهي أو تقديم أو تعبئة أو نقل الأغذية والمشروبات في مطاعم ومقاهي ومطابخ دبي السحابية وفنادقها والمخابز وشركات التموين. وتماشياً مع الصفحة 7 من قائمة أسعارنا الرسمية المعتمدة، تبلغ الرسوم الحكومية الرسمية 170 درهماً فقط. وفي عياداتنا المعتمدة بمركز الإمارات للأعمال، يخضع متداول الأغذية لفحص سريري وطبي شامل ومزرعة براز مخبرية معتمدة لخلوه من النزلات المعوية والبكتيريا المعدية، مع ربط النتائج آلياً بنظام التفتيش البلدي ومنصة "فود ووتش" لحماية المنشأة من غرامات التفتيش التي تبدأ من 5,000 درهم.',
     legalFrameworkEn:
       'Mandated by Dubai Municipality Food Safety Department Directives, Public Health Local Order No. 11 of 2003, and Foodwatch Inspection Standards (Official Government Fee: AED 170).',
     legalFrameworkAr:
@@ -627,8 +627,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'مجموعة الصفدي للضيافة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Processed 15 new kitchen staff OHC cards at Karama Business Center. Clean clinic, courteous doctors, exact AED 222.50 pricing, and immediate Foodwatch reflection.',
-        commentAr: 'أنجزنا بطاقات الصحة المهنية لـ 15 طاهياً جديداً بمركز الكرامة للأعمال. عيادات نظيفة وأطباء متميزون ورسوم دقيقة 222.50 درهم مع التحديث الفوري في منصة فود ووتش.',
+        commentEn: 'Processed 15 new kitchen staff OHC cards at Emirates Business Center. Clean clinic, courteous doctors, exact AED 222.50 pricing, and immediate Foodwatch reflection.',
+        commentAr: 'أنجزنا بطاقات الصحة المهنية لـ 15 طاهياً جديداً بمركز الإمارات للأعمال. عيادات نظيفة وأطباء متميزون ورسوم دقيقة 222.50 درهم مع التحديث الفوري في منصة فود ووتش.',
       },
     ],
     targetKeywords: {
@@ -650,9 +650,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'ohc-salon-beauty-spa-card': {
     detailedOverviewEn:
-      'The Occupational Health Card (OHC) for Barbers, Beauticians, Salons, and Spa Professionals is mandatory for all personal care and aesthetic service providers in Dubai. Because beauticians, hair stylists, massage therapists, nail technicians, and tattoo/piercing specialists come into close physical contact with clients and use sharp grooming implements, Dubai Municipality enforces strict blood-borne disease screening protocols. Reflecting page 7 of our official price schedule, the statutory government fee is AED 540. At Karama Business Center, salon professionals undergo targeted serological blood testing (for Hepatitis B, Hepatitis C, and HIV) and clinical evaluations, receiving their official digital OHC card in 24 to 48 hours to guarantee full salon inspection compliance.',
+      'The Occupational Health Card (OHC) for Barbers, Beauticians, Salons, and Spa Professionals is mandatory for all personal care and aesthetic service providers in Dubai. Because beauticians, hair stylists, massage therapists, nail technicians, and tattoo/piercing specialists come into close physical contact with clients and use sharp grooming implements, Dubai Municipality enforces strict blood-borne disease screening protocols. Reflecting page 7 of our official price schedule, the statutory government fee is AED 540. At Emirates Business Center, salon professionals undergo targeted serological blood testing (for Hepatitis B, Hepatitis C, and HIV) and clinical evaluations, receiving their official digital OHC card in 24 to 48 hours to guarantee full salon inspection compliance.',
     detailedOverviewAr:
-      'تُعد بطاقة الصحة المهنية (OHC) لصالونات الحلاقة والتجميل ومراكز السبا متطلباً صحياً وقانونياً إلزامياً لكافة ممارسي مهن العناية الشخصية والتجميل في دبي. ونظراً لطبيعة عمل مصففي الشعر، وخبراء التجميل، وأخصائيي التدليك، وفنيي العناية بالأظافر التي تقتضي الملامسة المباشرة واستخدام أدوات الحلاقة والقص، تفرض بلدية دبي بروتوكول فحص مناعي دقيق لمنع انتقال الفيروسات المنقولة بالدم. وتماشياً مع الصفحة 7 من جدول أسعارنا المعتمد، تبلغ الرسوم الحكومية الرسمية 540 درهماً. وفي مركز الكرامة للأعمال، يخضع ممارسو التجميل لفحوصات الدم المعتمدة (لالتهاب الكبد الوبائي B وC وفيروس نقص المناعة) والكشف السريري لإصدار البطاقة الرقمية خلال 24 - 48 ساعة.',
+      'تُعد بطاقة الصحة المهنية (OHC) لصالونات الحلاقة والتجميل ومراكز السبا متطلباً صحياً وقانونياً إلزامياً لكافة ممارسي مهن العناية الشخصية والتجميل في دبي. ونظراً لطبيعة عمل مصففي الشعر، وخبراء التجميل، وأخصائيي التدليك، وفنيي العناية بالأظافر التي تقتضي الملامسة المباشرة واستخدام أدوات الحلاقة والقص، تفرض بلدية دبي بروتوكول فحص مناعي دقيق لمنع انتقال الفيروسات المنقولة بالدم. وتماشياً مع الصفحة 7 من جدول أسعارنا المعتمد، تبلغ الرسوم الحكومية الرسمية 540 درهماً. وفي مركز الإمارات للأعمال، يخضع ممارسو التجميل لفحوصات الدم المعتمدة (لالتهاب الكبد الوبائي B وC وفيروس نقص المناعة) والكشف السريري لإصدار البطاقة الرقمية خلال 24 - 48 ساعة.',
     legalFrameworkEn:
       'Regulated by Dubai Municipality Public Health Local Order No. 11 of 2003, Personal Care & Salon Health Regulations, and Dubai Health Authority directives (Official Government Fee: AED 540).',
     legalFrameworkAr:
@@ -716,8 +716,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'صالونات وسبا ليتوال الفاخرة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Sent our whole team of 12 therapists and beauticians to Karama Business Center for their OHC cards. Clean private clinic, respectful treatment, exact AED 540 government fee, and cards issued in 24 hours.',
-        commentAr: 'أرسلنا فريقنا المكون من 12 أخصائية تجميل وتدليك لمركز الكرامة للأعمال لإصدار بطاقات الصحة المهنية. عيادات راقية وفحص احترافي وسعر معتمد 540 درهم وصدور البطاقات خلال 24 ساعة.',
+        commentEn: 'Sent our whole team of 12 therapists and beauticians to Emirates Business Center for their OHC cards. Clean private clinic, respectful treatment, exact AED 540 government fee, and cards issued in 24 hours.',
+        commentAr: 'أرسلنا فريقنا المكون من 12 أخصائية تجميل وتدليك لمركز الإمارات للأعمال لإصدار بطاقات الصحة المهنية. عيادات راقية وفحص احترافي وسعر معتمد 540 درهم وصدور البطاقات خلال 24 ساعة.',
       },
     ],
     targetKeywords: {
@@ -739,9 +739,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'ohc-construction-rta-drivers-card': {
     detailedOverviewEn:
-      'Occupational Health Cards (OHC) for Construction Workers & RTA Professional Chauffeurs/Drivers are specialized occupational medical certifications mandated by Dubai Municipality and the Roads & Transport Authority to verify fitness for heavy physical labor, industrial occupational safety, and public commercial driving. According to page 7 of our official price schedule: RTA Drivers carry an official government fee of AED 170; Construction & Building Workers carry an official government fee of AED 200. At Karama Business Center, candidates undergo comprehensive clinical occupational health assessments, cardiovascular and pulmonary evaluations, and visual/communicable disease checks, ensuring full regulatory compliance and eliminating stop-work contractor penalties.',
+      'Occupational Health Cards (OHC) for Construction Workers & RTA Professional Chauffeurs/Drivers are specialized occupational medical certifications mandated by Dubai Municipality and the Roads & Transport Authority to verify fitness for heavy physical labor, industrial occupational safety, and public commercial driving. According to page 7 of our official price schedule: RTA Drivers carry an official government fee of AED 170; Construction & Building Workers carry an official government fee of AED 200. At Emirates Business Center, candidates undergo comprehensive clinical occupational health assessments, cardiovascular and pulmonary evaluations, and visual/communicable disease checks, ensuring full regulatory compliance and eliminating stop-work contractor penalties.',
     detailedOverviewAr:
-      'تُعد بطاقات الصحة المهنية (OHC) لعمال قطاع الإنشاءات والمقاولات وسائقي هيئة الطرق والمواصلات (RTA) شهادات فحص مهني متخصصة ملزمة من بلدية دبي وهيئة الطرق للتحقق من اللياقة البدنية والمهنية للعمل في المواقع الإنشائية والقيادة التجارية العامة بأمان. وتماشياً مع الصفحة 7 من قائمة أسعارنا الرسمية: يبلغ الرسم الحكومي الرسمي لسائقي هيئة الطرق 170 درهماً؛ بينما يبلغ الرسم الحكومي لعمال الإنشاءات والمقاولات 200 درهم. وفي مركز الكرامة للأعمال، يخضع المرشحون لتقييم مهني وسريري شامل للقلب والجهاز التنفسي والنظر لحماية المقاولين والشركات من إيقاف العمل وغرامات التفتيش.',
+      'تُعد بطاقات الصحة المهنية (OHC) لعمال قطاع الإنشاءات والمقاولات وسائقي هيئة الطرق والمواصلات (RTA) شهادات فحص مهني متخصصة ملزمة من بلدية دبي وهيئة الطرق للتحقق من اللياقة البدنية والمهنية للعمل في المواقع الإنشائية والقيادة التجارية العامة بأمان. وتماشياً مع الصفحة 7 من قائمة أسعارنا الرسمية: يبلغ الرسم الحكومي الرسمي لسائقي هيئة الطرق 170 درهماً؛ بينما يبلغ الرسم الحكومي لعمال الإنشاءات والمقاولات 200 درهم. وفي مركز الإمارات للأعمال، يخضع المرشحون لتقييم مهني وسريري شامل للقلب والجهاز التنفسي والنظر لحماية المقاولين والشركات من إيقاف العمل وغرامات التفتيش.',
     legalFrameworkEn:
       'Mandated under Dubai Municipality Public Health Local Order No. 11 of 2003, Industrial Safety Directives, and RTA Commercial Driver Licensing Standards (Official Government Tariffs: AED 170 / AED 200).',
     legalFrameworkAr:
@@ -803,8 +803,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'المطوع للمقاولات العامة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Handled OHC certifications for our batch of 40 construction workers and 8 heavy truck drivers at Karama Business Center. Flawless service, exact government tariffs, and zero site-inspection fines.',
-        commentAr: 'أنجزنا بطاقات الصحة المهنية لـ 40 عاملاً إنشائياً و8 سائقي شاحنات بمركز الكرامة للأعمال. خدمة ممتازة ورسوم حكومية دقيقة وحماية تامة من مخالفات التفتيش.',
+        commentEn: 'Handled OHC certifications for our batch of 40 construction workers and 8 heavy truck drivers at Emirates Business Center. Flawless service, exact government tariffs, and zero site-inspection fines.',
+        commentAr: 'أنجزنا بطاقات الصحة المهنية لـ 40 عاملاً إنشائياً و8 سائقي شاحنات بمركز الإمارات للأعمال. خدمة ممتازة ورسوم حكومية دقيقة وحماية تامة من مخالفات التفتيش.',
       },
     ],
     targetKeywords: {
@@ -826,9 +826,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'ohc-healthcare-dha-doctor-license-card': {
     detailedOverviewEn:
-      'The Occupational Health Card (OHC) for Healthcare Personnel & DHA / Diwan Doctor Licensees is the highest tier of municipal medical clearance in Dubai, required for doctors, surgeons, dentists, nurses, pharmacists, lab technicians, and hospital allied health staff. Reflecting page 7 of our official price schedule: Healthcare Personnel carry an official government fee of AED 570; DHA License & Diwan Personnel carry an official government fee of AED 770. At Karama Business Center, clinical professionals undergo rigorous serological screening (Hepatitis B, Hepatitis C, HIV, and Rubella/MMR antibody titers) and physician clinical sign-offs, synchronized directly with Dubai Health Authority (DHA) and Dubai Municipality registries.',
+      'The Occupational Health Card (OHC) for Healthcare Personnel & DHA / Diwan Doctor Licensees is the highest tier of municipal medical clearance in Dubai, required for doctors, surgeons, dentists, nurses, pharmacists, lab technicians, and hospital allied health staff. Reflecting page 7 of our official price schedule: Healthcare Personnel carry an official government fee of AED 570; DHA License & Diwan Personnel carry an official government fee of AED 770. At Emirates Business Center, clinical professionals undergo rigorous serological screening (Hepatitis B, Hepatitis C, HIV, and Rubella/MMR antibody titers) and physician clinical sign-offs, synchronized directly with Dubai Health Authority (DHA) and Dubai Municipality registries.',
     detailedOverviewAr:
-      'تُعد بطاقة الصحة المهنية (OHC) للكوادر الطبية والتمريضية وتراخيص أطباء هيئة الصحة والديوان (DHA / Diwan) أعلى فئات الفحص المهني المعتمدة في إمارة دبي، وهي إلزامية للأطباء، والجراحين، وأطباء الأسنان، والممرضين، والصيادلة، وفنيي المختبرات وكوادر المستشفيات والعيادات. وتماشياً مع الصفحة 7 من قائمة أسعارنا الرسمية المعتمدة: يبلغ الرسم الحكومي لكوادر الرعاية الصحية والمستشفيات 570 درهماً؛ بينما يبلغ الرسم الحكومي لتراخيص أطباء هيئة الصحة وموظفي الديوان 770 درهماً. وفي مركز الكرامة للأعمال، يخضع الكادر الطبي لفحص مناعي دقيق للأجسام المضادة والفيروسات وكشف سريري معتمد للربط المباشر مع سجلات هيئة الصحة وبلدية دبي.',
+      'تُعد بطاقة الصحة المهنية (OHC) للكوادر الطبية والتمريضية وتراخيص أطباء هيئة الصحة والديوان (DHA / Diwan) أعلى فئات الفحص المهني المعتمدة في إمارة دبي، وهي إلزامية للأطباء، والجراحين، وأطباء الأسنان، والممرضين، والصيادلة، وفنيي المختبرات وكوادر المستشفيات والعيادات. وتماشياً مع الصفحة 7 من قائمة أسعارنا الرسمية المعتمدة: يبلغ الرسم الحكومي لكوادر الرعاية الصحية والمستشفيات 570 درهماً؛ بينما يبلغ الرسم الحكومي لتراخيص أطباء هيئة الصحة وموظفي الديوان 770 درهماً. وفي مركز الإمارات للأعمال، يخضع الكادر الطبي لفحص مناعي دقيق للأجسام المضادة والفيروسات وكشف سريري معتمد للربط المباشر مع سجلات هيئة الصحة وبلدية دبي.',
     legalFrameworkEn:
       'Regulated under Dubai Health Authority (DHA) Health Professional Licensure Standards and Dubai Municipality Public Health Local Order No. 11 of 2003 (Official Government Tariffs: AED 570 / AED 770).',
     legalFrameworkAr:
@@ -877,7 +877,7 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
     ],
     faqs: [
       {
-        questionEn: 'What is the exact official tariff for a DHA Doctor License Occupational Health Card at Karama Business Center?',
+        questionEn: 'What is the exact official tariff for a DHA Doctor License Occupational Health Card at Emirates Business Center?',
         questionAr: 'كم تبلغ التعرفة الرسمية لبطاقة الصحة المهنية لترخيص أطباء هيئة الصحة في مركز الكرامة؟',
         answerEn: 'As verified on page 7 of our official price list: the statutory government fee is AED 770.00.',
         answerAr: 'وفق الصفحة 7 من قائمة أسعارنا الرسمية: الرسوم الحكومية الرسمية هي 770 درهماً.',
@@ -892,8 +892,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'عيادات برايم كير التخصصية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Completed our clinic’s 8 doctors and 14 nurses OHC renewals at Karama Business Center. Dedicated clinical counters, exact official tariffs (AED 822.50 / AED 622.50), and rapid DHA licensing sync.',
-        commentAr: 'جددنا بطاقات الصحة المهنية لـ 8 أطباء و14 ممرضاً في مركز الكرامة للأعمال. كاونترات فحص متخصصة، رسوم رسمية دقيقة (822.50 / 622.50 درهم)، وربط سريع بنظام تراخيص هيئة الصحة.',
+        commentEn: 'Completed our clinic’s 8 doctors and 14 nurses OHC renewals at Emirates Business Center. Dedicated clinical counters, exact official tariffs (AED 822.50 / AED 622.50), and rapid DHA licensing sync.',
+        commentAr: 'جددنا بطاقات الصحة المهنية لـ 8 أطباء و14 ممرضاً في مركز الإمارات للأعمال. كاونترات فحص متخصصة، رسوم رسمية دقيقة (822.50 / 622.50 درهم)، وربط سريع بنظام تراخيص هيئة الصحة.',
       },
     ],
     targetKeywords: {
@@ -1143,7 +1143,7 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
     ],
     faqs: [
       {
-        questionEn: 'Can I complete my 10-Year Golden Visa medical and visa stamping in a single morning at Karama Business Center?',
+        questionEn: 'Can I complete my 10-Year Golden Visa medical and visa stamping in a single morning at Emirates Business Center?',
         questionAr: 'هل يمكنني إنجاز الفحص الطبي وتثبيت الإقامة الذهبية (10 سنوات) في صباح يوم واحد بمركز الكرامة؟',
         answerEn: 'Yes! That is our signature VIP service. Clients complete their 2-Hour Super Express medical test in our VIP Majlis, and our adjacent Amer desk stamps their 10-Year Golden Visa residency permit on the spot before noon.',
         answerAr: 'نعم بالتأكيد! هذه هي خدمتنا الحصرية الرائدة؛ حيث ينجز المتعامل الفحص الطبي فائق السرعة خلال ساعتين بمجلس VIP، ويتولى كاونتر آمر المجاور تثبيت الإقامة الذهبية (10 سنوات) فوراً في نفس الصباح.',
@@ -1204,8 +1204,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         stepNumber: 1,
         titleEn: 'Arrival at Shaded VIP Drive-Through Bay',
         titleAr: 'الوصول للمسار المظلل لفحص السيارات بالكرامة',
-        descEn: 'Pull into our designated drive-through bay at Karama Business Center where our concierge greets you.',
-        descAr: 'الوصول للمسار المخصص بمركز الكرامة للأعمال حيث يستقبلك موظف الاستقبال التنفيذي.',
+        descEn: 'Pull into our designated drive-through bay at Emirates Business Center where our concierge greets you.',
+        descAr: 'الوصول للمسار المخصص بمركز الإمارات للأعمال حيث يستقبلك موظف الاستقبال التنفيذي.',
         durationEn: '2 Mins',
         durationAr: 'دقيقتان',
       },
@@ -1532,9 +1532,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
   // ============================================================================
   'rta-driving-license-renewal': {
     detailedOverviewEn:
-      'Dubai Driving License Renewal & On-Site Eye Test Coordination at Karama Business Center (KBC) offers motorists in Dubai an instantaneous, frictionless one-stop service to renew their expired or expiring UAE driver licenses. Under Roads & Transport Authority (RTA) regulations, UAE citizens and residents must undergo an approved optical eye examination every 2 to 5 years (depending on license category and age) before their license can be renewed. At Karama Business Center, motorists take their RTA-accredited optical eye test right inside our facility, have the results electronically transmitted to RTA systems in real time, clear any outstanding traffic fines, and receive their renewed digital driving license added directly to their Apple/Google Wallet on their smartphone, with an optional official plastic smart card printed on the spot.',
+      'Dubai Driving License Renewal & On-Site Eye Test Coordination at Emirates Business Center offers motorists in Dubai an instantaneous, frictionless one-stop service to renew their expired or expiring UAE driver licenses. Under Roads & Transport Authority (RTA) regulations, UAE citizens and residents must undergo an approved optical eye examination every 2 to 5 years (depending on license category and age) before their license can be renewed. At Emirates Business Center, motorists take their RTA-accredited optical eye test right inside our facility, have the results electronically transmitted to RTA systems in real time, clear any outstanding traffic fines, and receive their renewed digital driving license added directly to their Apple/Google Wallet on their smartphone, with an optional official plastic smart card printed on the spot.',
     detailedOverviewAr:
-      'توفر خدمة "تجديد رخصة القيادة في دبي وتنسيق فحص النظر المعتمد" في مركز الكرامة للأعمال (KBC) للسائقين في إمارة دبي حلاً فورياً متكاملاً لتجديد رخص القيادة المنتهية أو القريبة من الانتهاء دون أي عناء. وبموجب لوائح هيئة الطرق والمواصلات (RTA)، يلزم مواطنو ومقيمو الدولة بإجراء فحص نظر معتمد دورياً قبل إتمام تجديد الرخصة. وفي مركز الكرامة للأعمال، يجري السائق فحص النظر المعتمد من هيئة الطرق داخل المركز مباشرة، لتُرسل النتيجة فورياً لنظام الهيئة، مع إمكانية سداد أي مخالفات مرورية عالقة، وإضافة رخصة القيادة المجددة مباشرة إلى محفظة آبل أو جوجل بالهاتف، وطباعة البطاقة البلاستيكية الذكية فوراً لمن يرغب.',
+      'توفر خدمة "تجديد رخصة القيادة في دبي وتنسيق فحص النظر المعتمد" في مركز الإمارات للأعمال للسائقين في إمارة دبي حلاً فورياً متكاملاً لتجديد رخص القيادة المنتهية أو القريبة من الانتهاء دون أي عناء. وبموجب لوائح هيئة الطرق والمواصلات (RTA)، يلزم مواطنو ومقيمو الدولة بإجراء فحص نظر معتمد دورياً قبل إتمام تجديد الرخصة. وفي مركز الإمارات للأعمال، يجري السائق فحص النظر المعتمد من هيئة الطرق داخل المركز مباشرة، لتُرسل النتيجة فورياً لنظام الهيئة، مع إمكانية سداد أي مخالفات مرورية عالقة، وإضافة رخصة القيادة المجددة مباشرة إلى محفظة آبل أو جوجل بالهاتف، وطباعة البطاقة البلاستيكية الذكية فوراً لمن يرغب.',
     legalFrameworkEn:
       'Regulated by UAE Federal Traffic Law and Roads & Transport Authority (RTA Dubai) Licensing Agency Directives.',
     legalFrameworkAr:
@@ -1583,8 +1583,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
       {
         questionEn: 'Can I renew my Dubai driving license if I have accumulated traffic fines on my file?',
         questionAr: 'هل يمكنني تجديد رخصة قيادة دبي إذا كانت هناك مخالفات مرورية مسجلة على ملفي؟',
-        answerEn: 'Under RTA rules, all traffic fines registered on your driving license traffic file must be settled before renewal can be finalized. At Karama Business Center, you can query, review, and settle all traffic fines right at our counter simultaneously.',
-        answerAr: 'وفق لوائح هيئة الطرق، يجب سداد المخالفات المرورية المسجلة على الملف المروري قبل إتمام التجديد. وفي مركز الكرامة للأعمال، يمكنك الاستعلام عن كافة المخالفات وتدقيقها وسدادها في نفس اللحظة لدى كاونترنا.',
+        answerEn: 'Under RTA rules, all traffic fines registered on your driving license traffic file must be settled before renewal can be finalized. At Emirates Business Center, you can query, review, and settle all traffic fines right at our counter simultaneously.',
+        answerAr: 'وفق لوائح هيئة الطرق، يجب سداد المخالفات المرورية المسجلة على الملف المروري قبل إتمام التجديد. وفي مركز الإمارات للأعمال، يمكنك الاستعلام عن كافة المخالفات وتدقيقها وسدادها في نفس اللحظة لدى كاونترنا.',
       },
     ],
     reviews: [
@@ -1596,8 +1596,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'عمليات طيران الإمارات',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed my expired Dubai driving license at Karama Business Center in 12 minutes. Eye test done on-site, fines paid, and new license added to my Apple Wallet before I even left the counter!',
-        commentAr: 'جددت رخصة قيادة دبي المنتهية في مركز الكرامة للأعمال خلال 12 دقيقة فقط. فحص النظر في نفس المكان، سداد المخالفات، وإضافة الرخصة المجددة لمحفظة آبل قبل مغادرة الكاونتر!',
+        commentEn: 'Renewed my expired Dubai driving license at Emirates Business Center in 12 minutes. Eye test done on-site, fines paid, and new license added to my Apple Wallet before I even left the counter!',
+        commentAr: 'جددت رخصة قيادة دبي المنتهية في مركز الإمارات للأعمال خلال 12 دقيقة فقط. فحص النظر في نفس المكان، سداد المخالفات، وإضافة الرخصة المجددة لمحفظة آبل قبل مغادرة الكاونتر!',
       },
     ],
     targetKeywords: {
@@ -1619,9 +1619,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'rta-international-driving-permit-idp': {
     detailedOverviewEn:
-      'The official International Driving Permit (IDP) booklet issued under Roads & Transport Authority (RTA) and Automobile & Touring Club of the UAE (ATCUAE) authority allows Dubai residents and UAE citizens to legally drive private automobiles in over 150 foreign countries worldwide without taking additional local driving exams. Whether you are traveling on business, vacationing abroad, renting an automobile across Europe, the USA, the UK, Canada, Australia, Japan, or Saudi Arabia, international car rental agencies strictly require a valid IDP alongside your national UAE driver license. At Karama Business Center, we verify your original UAE driving license, capture your photograph, and print the official multi-lingual IDP booklet on the spot in under 10 minutes.',
+      'The official International Driving Permit (IDP) booklet issued under Roads & Transport Authority (RTA) and Automobile & Touring Club of the UAE (ATCUAE) authority allows Dubai residents and UAE citizens to legally drive private automobiles in over 150 foreign countries worldwide without taking additional local driving exams. Whether you are traveling on business, vacationing abroad, renting an automobile across Europe, the USA, the UK, Canada, Australia, Japan, or Saudi Arabia, international car rental agencies strictly require a valid IDP alongside your national UAE driver license. At Emirates Business Center, we verify your original UAE driving license, capture your photograph, and print the official multi-lingual IDP booklet on the spot in under 10 minutes.',
     detailedOverviewAr:
-      'يُمكّن كتيب "رخصة القيادة الدولية (IDP)" الرسمي الصادر بإشراف هيئة الطرق والمواصلات (RTA) ونادي الإمارات للسيارات والسياحة (ATCUAE) المقيمين في دبي ومواطني الدولة من قيادة المركبات الخاصة بصورة قانونية معتمدة في أكثر من 150 دولة حول العالم دون الحاجة لخوض اختبارات قيادة محلية إضافية. وسواء كنت مسافراً لرحلة عمل، أو سياحة عائلية، أو استئجار سيارة في أوروبا، والولايات المتحدة، وبريطانيا، وكندا، وأستراليا، واليابان، والمملكة العربية السعودية، فإن شركات تأجير السيارات الدولية تشترط تقديم رخصة القيادة الدولية إلى جانب رخصتك الإماراتية. وفي مركز الكرامة للأعمال، ندقق رخصتك الإماراتية ونلتقط صورتك ونطبع كتيب الرخصة الدولية المعتمد متعدد اللغات فوراً خلال أقل من 10 دقائق.',
+      'يُمكّن كتيب "رخصة القيادة الدولية (IDP)" الرسمي الصادر بإشراف هيئة الطرق والمواصلات (RTA) ونادي الإمارات للسيارات والسياحة (ATCUAE) المقيمين في دبي ومواطني الدولة من قيادة المركبات الخاصة بصورة قانونية معتمدة في أكثر من 150 دولة حول العالم دون الحاجة لخوض اختبارات قيادة محلية إضافية. وسواء كنت مسافراً لرحلة عمل، أو سياحة عائلية، أو استئجار سيارة في أوروبا، والولايات المتحدة، وبريطانيا، وكندا، وأستراليا، واليابان، والمملكة العربية السعودية، فإن شركات تأجير السيارات الدولية تشترط تقديم رخصة القيادة الدولية إلى جانب رخصتك الإماراتية. وفي مركز الإمارات للأعمال، ندقق رخصتك الإماراتية ونلتقط صورتك ونطبع كتيب الرخصة الدولية المعتمد متعدد اللغات فوراً خلال أقل من 10 دقائق.',
     legalFrameworkEn:
       'Issued in compliance with the 1949 Geneva Convention and 1968 Vienna Convention on Road Traffic, under the authority of RTA Dubai and ATCUAE.',
     legalFrameworkAr:
@@ -1683,8 +1683,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'بين آند كومباني',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Needed an International Driving Permit for a self-drive business trip across Germany and Switzerland. Issued at Karama Business Center in 8 minutes with zero hassle. Accepted by Sixt without question.',
-        commentAr: 'احتجت لرخصة قيادة دولية لرحلة عمل وقيادة سيارة في ألمانيا وسويسرا. استخرجتها في مركز الكرامة للأعمال خلال 8 دقائق فقط، وقبلتها شركة تأجير السيارات فوراً.',
+        commentEn: 'Needed an International Driving Permit for a self-drive business trip across Germany and Switzerland. Issued at Emirates Business Center in 8 minutes with zero hassle. Accepted by Sixt without question.',
+        commentAr: 'احتجت لرخصة قيادة دولية لرحلة عمل وقيادة سيارة في ألمانيا وسويسرا. استخرجتها في مركز الإمارات للأعمال خلال 8 دقائق فقط، وقبلتها شركة تأجير السيارات فوراً.',
       },
     ],
     targetKeywords: {
@@ -1706,9 +1706,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'rta-vehicle-mulkiya-renewal': {
     detailedOverviewEn:
-      'Annual Vehicle Registration (Mulkiya) Renewal & Technical Passing Coordination at Karama Business Center (KBC) protects motorists and corporate fleet managers against expired registration penalties (AED 500 fine + 4 traffic black points + potential vehicle impoundment). Under RTA and Federal Traffic Law, all motor vehicles must maintain valid 13-month comprehensive or third-party insurance and undergo technical passing inspection (Tasjeel, Shamil, Wasel) once they reach 3 years of age. At our dedicated RTA liaison desk, we verify technical inspection clearances, link electronic motor insurance policies, clear traffic fines, and renew the official electronic Mulkiya registration in minutes, delivering digital vehicle cards synced directly to RTA and Dubai Police systems.',
+      'Annual Vehicle Registration (Mulkiya) Renewal & Technical Passing Coordination at Emirates Business Center protects motorists and corporate fleet managers against expired registration penalties (AED 500 fine + 4 traffic black points + potential vehicle impoundment). Under RTA and Federal Traffic Law, all motor vehicles must maintain valid 13-month comprehensive or third-party insurance and undergo technical passing inspection (Tasjeel, Shamil, Wasel) once they reach 3 years of age. At our dedicated RTA liaison desk, we verify technical inspection clearances, link electronic motor insurance policies, clear traffic fines, and renew the official electronic Mulkiya registration in minutes, delivering digital vehicle cards synced directly to RTA and Dubai Police systems.',
     detailedOverviewAr:
-      'تحمي خدمة "التجديد السنوي لملكية المركبات (الملكية) وتنسيق الفحص الفني" في مركز الكرامة للأعمال (KBC) السائقين ومديري أساطيل الشركات من غرامات انتهاء الملكية (500 درهم + 4 نقاط مرورية سوداء واحتمال حجز المركبة). فبموجب قانون السير وهيئة الطرق، يجب أن تكون المركبة مؤمنة بوثيقة تأمين سارية المفعول (13 شهراً) واجتياز الفحص الفني للسلامة (تسجيل، شامل، واصل) للمركبات التي تجاوز عمرها 3 سنوات. وفي مركزنا، ندقق شهادة الفحص الفني، ونربط وثيقة التأمين إلكترونياً، ونسدد المخالفات، ونجدد ملكية المركبة الإلكترونية خلال دقائق لتُحدث فوراً بنظام هيئة الطرق وشرطة دبي.',
+      'تحمي خدمة "التجديد السنوي لملكية المركبات (الملكية) وتنسيق الفحص الفني" في مركز الإمارات للأعمال السائقين ومديري أساطيل الشركات من غرامات انتهاء الملكية (500 درهم + 4 نقاط مرورية سوداء واحتمال حجز المركبة). فبموجب قانون السير وهيئة الطرق، يجب أن تكون المركبة مؤمنة بوثيقة تأمين سارية المفعول (13 شهراً) واجتياز الفحص الفني للسلامة (تسجيل، شامل، واصل) للمركبات التي تجاوز عمرها 3 سنوات. وفي مركزنا، ندقق شهادة الفحص الفني، ونربط وثيقة التأمين إلكترونياً، ونسدد المخالفات، ونجدد ملكية المركبة الإلكترونية خلال دقائق لتُحدث فوراً بنظام هيئة الطرق وشرطة دبي.',
     legalFrameworkEn:
       'Governed by UAE Federal Law No. 21 of 1995 Concerning Traffic, its executive regulations, and RTA Dubai Vehicle Licensing directives.',
     legalFrameworkAr:
@@ -1770,8 +1770,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'البنا للخدمات الهندسية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed our company fleet of 14 pickup trucks and commercial vans at Karama Business Center in under an hour. Outstanding liaison desk with direct RTA integration.',
-        commentAr: 'جددنا أسطول الشركة المكون من 14 مركبة وشاحنة تجارية في مركز الكرامة للأعمال في أقل من ساعة. مكتب تنسيق مروري متميز بربط مباشر مع هيئة الطرق.',
+        commentEn: 'Renewed our company fleet of 14 pickup trucks and commercial vans at Emirates Business Center in under an hour. Outstanding liaison desk with direct RTA integration.',
+        commentAr: 'جددنا أسطول الشركة المكون من 14 مركبة وشاحنة تجارية في مركز الإمارات للأعمال في أقل من ساعة. مكتب تنسيق مروري متميز بربط مباشر مع هيئة الطرق.',
       },
     ],
     targetKeywords: {
@@ -1793,9 +1793,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'rta-vehicle-ownership-transfer': {
     detailedOverviewEn:
-      'Vehicle Ownership Transfer, Export Certificates & Commercial Fleet Registration at Karama Business Center (KBC) handles the legally certified transfer of motor vehicle titles between buyers and sellers under official Roads & Transport Authority (RTA) protocols. Whether you are buying or selling a pre-owned private automobile, transferring corporate fleet assets following a company merger or restructuring, clearing bank mortgage hypothecations, or procuring an official Tourism or Export Certificate to ship a vehicle to Saudi Arabia, the GCC, or overseas, our certified liaison desk manages the entire bilateral transaction: technical passing audit, electronic sales contract signing, traffic fine settlements, mortgage clearance, and issuance of the new Mulkiya to the buyer in under 30 minutes.',
+      'Vehicle Ownership Transfer, Export Certificates & Commercial Fleet Registration at Emirates Business Center handles the legally certified transfer of motor vehicle titles between buyers and sellers under official Roads & Transport Authority (RTA) protocols. Whether you are buying or selling a pre-owned private automobile, transferring corporate fleet assets following a company merger or restructuring, clearing bank mortgage hypothecations, or procuring an official Tourism or Export Certificate to ship a vehicle to Saudi Arabia, the GCC, or overseas, our certified liaison desk manages the entire bilateral transaction: technical passing audit, electronic sales contract signing, traffic fine settlements, mortgage clearance, and issuance of the new Mulkiya to the buyer in under 30 minutes.',
     detailedOverviewAr:
-      'تتولى خدمة "نقل ملكية المركبات، وشهادات التصدير والسياحة، وتسجيل أساطيل الشركات" في مركز الكرامة للأعمال (KBC) الإجراءات القانونية المعتمدة لنقل ملكية وتسجيل المركبات بين البائع والمشتري وفق الأنظمة الرسمية لهيئة الطرق والمواصلات (RTA). وسواء كنت تبيع أو تشتري سيارة خاصة مستعملة، أو تنقل ملكية أسطول مركبات تجارية بعد اندماج شركات، أو تفك الرهن البنكي عن المركبة، أو تستخرج شهادة تصدير أو سياحة لتسفير المركبة للمملكة العربية السعودية ودول الخليج أو الخارج، يدير مكتبنا المعاملة الثنائية بالكامل: فحص السلامة، توقيع عقد المبايعة الإلكتروني، سداد المخالفات، فك الرهن، وإصدار الملكية الجديدة باسم المشتري في أقل من 30 دقيقة.',
+      'تتولى خدمة "نقل ملكية المركبات، وشهادات التصدير والسياحة، وتسجيل أساطيل الشركات" في مركز الإمارات للأعمال الإجراءات القانونية المعتمدة لنقل ملكية وتسجيل المركبات بين البائع والمشتري وفق الأنظمة الرسمية لهيئة الطرق والمواصلات (RTA). وسواء كنت تبيع أو تشتري سيارة خاصة مستعملة، أو تنقل ملكية أسطول مركبات تجارية بعد اندماج شركات، أو تفك الرهن البنكي عن المركبة، أو تستخرج شهادة تصدير أو سياحة لتسفير المركبة للمملكة العربية السعودية ودول الخليج أو الخارج، يدير مكتبنا المعاملة الثنائية بالكامل: فحص السلامة، توقيع عقد المبايعة الإلكتروني، سداد المخالفات، فك الرهن، وإصدار الملكية الجديدة باسم المشتري في أقل من 30 دقيقة.',
     legalFrameworkEn:
       'Executed under RTA Licensing Agency Regulations on Vehicle Title Transfers, Electronic Sales Contract Protocols, and Federal Export Standards.',
     legalFrameworkAr:
@@ -1859,8 +1859,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'التميمي للسيارات الفاخرة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We execute all our luxury vehicle sales and ownership transfers through Karama Business Center. Bank mortgage release, contract signing, and new Mulkiya issuance in under 25 minutes every time.',
-        commentAr: 'ننجز كافة معاملات بيع ونقل ملكية المركبات الفارهة لعملائنا في مركز الكرامة للأعمال. فك الرهن البنكي وتوقيع العقد وإصدار الملكية الجديدة في أقل من 25 دقيقة دائماً.',
+        commentEn: 'We execute all our luxury vehicle sales and ownership transfers through Emirates Business Center. Bank mortgage release, contract signing, and new Mulkiya issuance in under 25 minutes every time.',
+        commentAr: 'ننجز كافة معاملات بيع ونقل ملكية المركبات الفارهة لعملائنا في مركز الإمارات للأعمال. فك الرهن البنكي وتوقيع العقد وإصدار الملكية الجديدة في أقل من 25 دقيقة دائماً.',
       },
     ],
     targetKeywords: {
@@ -1882,9 +1882,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'rta-traffic-fine-inquiry-payment': {
     detailedOverviewEn:
-      'Traffic Fine Inquiry, Discount Settlement & Black Points Management at Karama Business Center provides motorists, corporate PROs, and fleet managers with instantaneous, live lookup and official resolution across all UAE traffic databases—including Dubai Police, the Roads & Transport Authority (RTA), Abu Dhabi Police, and the Federal Ministry of Interior (MOI). Outstanding traffic violations, radar speeding tickets, Salik toll violations, municipal parking fines, and traffic black points can prevent driving license renewal, block vehicle Mulkiya issuance, or result in vehicle impound orders. Our live portal desk conducts unified file inquiries, verifies discount schemes or installment options where applicable, processes secure payments, and handles official Black Point transfers or driver liability acceptance with instant printed clearance certificates.',
+      'Traffic Fine Inquiry, Discount Settlement & Black Points Management at Emirates Business Center provides motorists, corporate PROs, and fleet managers with instantaneous, live lookup and official resolution across all UAE traffic databases—including Dubai Police, the Roads & Transport Authority (RTA), Abu Dhabi Police, and the Federal Ministry of Interior (MOI). Outstanding traffic violations, radar speeding tickets, Salik toll violations, municipal parking fines, and traffic black points can prevent driving license renewal, block vehicle Mulkiya issuance, or result in vehicle impound orders. Our live portal desk conducts unified file inquiries, verifies discount schemes or installment options where applicable, processes secure payments, and handles official Black Point transfers or driver liability acceptance with instant printed clearance certificates.',
     detailedOverviewAr:
-      'توفر خدمة "الاستعلام الموحد عن المخالفات المرورية، وتسويتها بالخصم، وإدارة النقاط السوداء" في مركز الكرامة للأعمال للسائقين ومندوبي الشركات ومديري الأساطيل استعلاماً شاملاً ولحظياً وسداداً رسمياً فورياً عبر كافة قواعد البيانات المرورية بالدولة—بما فيها شرطة دبي، وهيئة الطرق والمواصلات، وشرطة أبوظبي، ووزارة الداخلية الاتحادية. فالغرامات المرورية المتراكمة، ومخالفات الرادار، وسالك، ومواقف، والنقاط المرورية السوداء قد تعطل تجديد رخصة القيادة، أو تمنع تجديد ملكية المركبة، أو تؤدي لأوامر حجز. ويقوم مكتبنا بفحص الملفات الموحدة، وتطبيق الخصومات الرسمية أو خطط التقسيط المتاحة، وسداد المبالغ، وتحويل النقاط السوداء وإسقاطها مع إصدار شهادات كف البحث وإيصالات براءة الذمة فوراً.',
+      'توفر خدمة "الاستعلام الموحد عن المخالفات المرورية، وتسويتها بالخصم، وإدارة النقاط السوداء" في مركز الإمارات للأعمال للسائقين ومندوبي الشركات ومديري الأساطيل استعلاماً شاملاً ولحظياً وسداداً رسمياً فورياً عبر كافة قواعد البيانات المرورية بالدولة—بما فيها شرطة دبي، وهيئة الطرق والمواصلات، وشرطة أبوظبي، ووزارة الداخلية الاتحادية. فالغرامات المرورية المتراكمة، ومخالفات الرادار، وسالك، ومواقف، والنقاط المرورية السوداء قد تعطل تجديد رخصة القيادة، أو تمنع تجديد ملكية المركبة، أو تؤدي لأوامر حجز. ويقوم مكتبنا بفحص الملفات الموحدة، وتطبيق الخصومات الرسمية أو خطط التقسيط المتاحة، وسداد المبالغ، وتحويل النقاط السوداء وإسقاطها مع إصدار شهادات كف البحث وإيصالات براءة الذمة فوراً.',
     legalFrameworkEn:
       'Regulated by UAE Federal Traffic Law No. 21 of 1995, its executive amendments, and Dubai Police / RTA Traffic Violations and Black Points Decrees.',
     legalFrameworkAr:
@@ -1933,8 +1933,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
     ],
     faqs: [
       {
-        questionEn: 'Can I pay a vehicle impound fee (Badal Al-Hajz) at Karama Business Center instead of having my car confiscated?',
-        questionAr: 'هل يمكنني سداد بدل الحجز المالي في مركز الكرامة للأعمال بدلاً من حجز السيارة الفعلي؟',
+        questionEn: 'Can I pay a vehicle impound fee (Badal Al-Hajz) at Emirates Business Center instead of having my car confiscated?',
+        questionAr: 'هل يمكنني سداد بدل الحجز المالي في مركز الإمارات للأعمال بدلاً من حجز السيارة الفعلي؟',
         answerEn: 'Yes! For eligible traffic violations where vehicle impoundment is prescribed, Dubai Police allows motorists to pay an official statutory smart impoundment fee (Badal Al-Hajz) per impound day so the vehicle remains in your possession. Our desk processes this clearance on the spot.',
         answerAr: 'نعم بالتأكيد! في المخالفات التي تقرر حجز المركبة، تتيح شرطة دبي سداد بدل حجز مالي رسمي عن كل يوم حجز لتبقى المركبة في حوزتك واستخدامك دون سحبها لشباك الحجز، وينجز مكتبنا ذلك فوراً.',
       },
@@ -1948,8 +1948,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'الزبيدي للعقارات الفاخرة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Cleared accumulated traffic fines across Dubai and Abu Dhabi and sorted 12 black points in 10 minutes at Karama Business Center. Fast, professional, and gave me official printed settlement vouchers.',
-        commentAr: 'سددت المخالفات المرورية المتراكمة في دبي وأبوظبي وحولت 12 نقطة سوداء خلال 10 دقائق بمركز الكرامة للأعمال. تعامل سريع وإيصالات سداد حكومية رسمية فورية.',
+        commentEn: 'Cleared accumulated traffic fines across Dubai and Abu Dhabi and sorted 12 black points in 10 minutes at Emirates Business Center. Fast, professional, and gave me official printed settlement vouchers.',
+        commentAr: 'سددت المخالفات المرورية المتراكمة في دبي وأبوظبي وحولت 12 نقطة سوداء خلال 10 دقائق بمركز الإمارات للأعمال. تعامل سريع وإيصالات سداد حكومية رسمية فورية.',
       },
     ],
     targetKeywords: {
@@ -1974,9 +1974,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
   // ============================================================================
   'tawjeeh-worker-awareness-classes': {
     detailedOverviewEn:
-      'Mandatory MoHRE Tawjeeh Worker Awareness Lectures & Certificate Issuance at Karama Business Center (KBC) fulfills the statutory orientation requirements under the UAE Ministry of Human Resources & Emiratisation (MoHRE) for newly recruited private sector workers. Designed to protect both employees and employers, our licensed Tawjeeh Center hosts interactive, multi-lingual audio-visual awareness sessions in state-of-the-art auditoriums in Al Karama. Qualified Tawjeeh legal lecturers educate workers on the provisions of Federal Decree-Law No. 33 of 2021 (UAE Labour Law), contractual duties, wage protection (WPS), occupational health and safety rules, accommodation standards, and formal MoHRE labor complaint procedures. Upon completion of the 45-minute lecture, the mandatory official Tawjeeh Certificate is generated and uploaded directly to MoHRE servers, unblocking the worker’s file for residency visa stamping.',
+      'Mandatory MoHRE Tawjeeh Worker Awareness Lectures & Certificate Issuance at Emirates Business Center fulfills the statutory orientation requirements under the UAE Ministry of Human Resources & Emiratisation (MoHRE) for newly recruited private sector workers. Designed to protect both employees and employers, our licensed Tawjeeh Center hosts interactive, multi-lingual audio-visual awareness sessions in state-of-the-art auditoriums in Al Karama. Qualified Tawjeeh legal lecturers educate workers on the provisions of Federal Decree-Law No. 33 of 2021 (UAE Labour Law), contractual duties, wage protection (WPS), occupational health and safety rules, accommodation standards, and formal MoHRE labor complaint procedures. Upon completion of the 45-minute lecture, the mandatory official Tawjeeh Certificate is generated and uploaded directly to MoHRE servers, unblocking the worker’s file for residency visa stamping.',
     detailedOverviewAr:
-      'تُعد خدمة "عقد محاضرات التوعية العمالية الإلزامية وإصدار شهادة توجيه" في مركز الكرامة للأعمال (KBC) استيفاءً للاشتراطات القانونية المعتمدة لدى وزارة الموارد البشرية والتوطين (MoHRE) للعمال المستقدمين حديثاً في منشآت القطاع الخاص بدولة الإمارات. ويهدف هذا البرنامج إلى حماية حقوق أطراف الإنتاج؛ حيث يستضيف مركز توجيه المرخص جلسات توعية تفاعلية متعددة اللغات داخل قاعات حديثة ومجهزة بالكامل في الكرامة. ويقوم محاضرون قانونيون بتوعية العمال بأحكام المرسوم بقانون اتحادي رقم 33 لسنة 2021 (قانون العمل)، والواجبات التعاقدية، ونظام حماية الأجور (WPS)، والسلامة المهنية، وقنوات الشكاوى الرسمية. وفور انتهاء المحاضرة (45 دقيقة)، تصدر "شهادة توجيه" الرسمية وتُرفع آلياً لخوادم الوزارة لفتح مسار تثبيت الإقامة فوراً.',
+      'تُعد خدمة "عقد محاضرات التوعية العمالية الإلزامية وإصدار شهادة توجيه" في مركز الإمارات للأعمال استيفاءً للاشتراطات القانونية المعتمدة لدى وزارة الموارد البشرية والتوطين (MoHRE) للعمال المستقدمين حديثاً في منشآت القطاع الخاص بدولة الإمارات. ويهدف هذا البرنامج إلى حماية حقوق أطراف الإنتاج؛ حيث يستضيف مركز توجيه المرخص جلسات توعية تفاعلية متعددة اللغات داخل قاعات حديثة ومجهزة بالكامل في الكرامة. ويقوم محاضرون قانونيون بتوعية العمال بأحكام المرسوم بقانون اتحادي رقم 33 لسنة 2021 (قانون العمل)، والواجبات التعاقدية، ونظام حماية الأجور (WPS)، والسلامة المهنية، وقنوات الشكاوى الرسمية. وفور انتهاء المحاضرة (45 دقيقة)، تصدر "شهادة توجيه" الرسمية وتُرفع آلياً لخوادم الوزارة لفتح مسار تثبيت الإقامة فوراً.',
     legalFrameworkEn:
       'Mandated under UAE Federal Decree-Law No. 33 of 2021 Regulating Labour Relations and MoHRE Ministerial Resolutions on Tawjeeh Guidance Centers.',
     legalFrameworkAr:
@@ -2023,8 +2023,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
     ],
     faqs: [
       {
-        questionEn: 'In which languages are Tawjeeh worker awareness lectures conducted at Karama Business Center?',
-        questionAr: 'ما هي اللغات المتوفرة لمحاضرات توجيه التوعوية بمركز الكرامة للأعمال؟',
+        questionEn: 'In which languages are Tawjeeh worker awareness lectures conducted at Emirates Business Center?',
+        questionAr: 'ما هي اللغات المتوفرة لمحاضرات توجيه التوعوية بمركز الإمارات للأعمال؟',
         answerEn: 'Our modern multimedia auditoriums deliver certified lectures in more than 10 languages: Arabic, English, Urdu, Hindi, Tagalog, Bengali, Malayalam, Tamil, Pashto, and Sinhala, ensuring complete comprehension by all workers.',
         answerAr: 'تقدم قاعاتنا التفاعلية المحاضرات بأكثر من 10 لغات معتمدة: العربية، الإنجليزية، الأردية، الهندية، التاغالوغ (الفلبينية)، البنغالية، المالايالامية، التاميلية، البشتو، والسنهالية، لضمان استيعاب العامل لكافة حقوقه.',
       },
@@ -2038,7 +2038,7 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'الفطيم للخدمات الهندسية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We sent our new batch of 20 technicians to Tawjeeh at Karama Business Center. Spacious air-conditioned auditoriums, Hindi presentation, and their Tawjeeh certificates were approved in the MoHRE system within 10 minutes of lecture end.',
+        commentEn: 'We sent our new batch of 20 technicians to Tawjeeh at Emirates Business Center. Spacious air-conditioned auditoriums, Hindi presentation, and their Tawjeeh certificates were approved in the MoHRE system within 10 minutes of lecture end.',
         commentAr: 'أرسلنا دفعة من 20 فنياً جديداً لمركز توجيه بالكرامة. قاعات مكيفة ومجهزة، ومحاضرة باللغة الهندية، واعتمدت شهادات توجيه في نظام الوزارة خلال 10 دقائق من انتهاء المحاضرة.',
       },
     ],
@@ -2061,9 +2061,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'tawjeeh-eid-passport-delivery': {
     detailedOverviewEn:
-      'Zajel Express Courier Logistics for Emirates IDs, Passports & Attested Documents at Karama Business Center provides diplomatic-grade, insured, tamper-proof courier transit across Dubai and all seven Emirates of the UAE. Handled in direct integration with Zajel Courier (the official logistical partner for Dubai Government, ICP, and GDRFA), our desk ensures that newly stamped passports, newly printed Emirates ID cards, attested university degrees, and judicial deeds are transported with complete security and confidentiality. Customers receive real-time SMS status updates, flexible delivery scheduling, and verified digital signature capture upon doorstep delivery to their residential villa, apartment, or corporate office.',
+      'Zajel Express Courier Logistics for Emirates IDs, Passports & Attested Documents at Emirates Business Center provides diplomatic-grade, insured, tamper-proof courier transit across Dubai and all seven Emirates of the UAE. Handled in direct integration with Zajel Courier (the official logistical partner for Dubai Government, ICP, and GDRFA), our desk ensures that newly stamped passports, newly printed Emirates ID cards, attested university degrees, and judicial deeds are transported with complete security and confidentiality. Customers receive real-time SMS status updates, flexible delivery scheduling, and verified digital signature capture upon doorstep delivery to their residential villa, apartment, or corporate office.',
     detailedOverviewAr:
-      'توفر خدمة "الشحن البريدي السريع والمؤمن لبطاقات الهوية والجوازات والشهادات المصدقة عبر زاجل" في مركز الكرامة للأعمال نقلاً بريدياً دبلوماسياً مؤمناً ومحكم الإغلاق يغطي إمارة دبي وكافة إمارات الدولة السبع. وتُدار الخدمة بالربط المباشر مع بريد "زاجل" (الشريك اللوجستي الرسمي لحكومة دبي، والهيئة الاتحادية للهوية والجنسية، وإقامة دبي)؛ مما يضمن نقل جوازات السفر المثبتة، وبطاقات الهوية المطبوعة، والشهادات المصدقة، والوكالات العدلية بأعلى درجات السرية والأمان. ويستفيد المتعامل من إشعارات نصية دورية لمتابعة الشحنة، وجدولة موعد التسليم المناسب، والتوقيع الرقمي عند استلام الوثائق عند باب منزله أو مكتبه.',
+      'توفر خدمة "الشحن البريدي السريع والمؤمن لبطاقات الهوية والجوازات والشهادات المصدقة عبر زاجل" في مركز الإمارات للأعمال نقلاً بريدياً دبلوماسياً مؤمناً ومحكم الإغلاق يغطي إمارة دبي وكافة إمارات الدولة السبع. وتُدار الخدمة بالربط المباشر مع بريد "زاجل" (الشريك اللوجستي الرسمي لحكومة دبي، والهيئة الاتحادية للهوية والجنسية، وإقامة دبي)؛ مما يضمن نقل جوازات السفر المثبتة، وبطاقات الهوية المطبوعة، والشهادات المصدقة، والوكالات العدلية بأعلى درجات السرية والأمان. ويستفيد المتعامل من إشعارات نصية دورية لمتابعة الشحنة، وجدولة موعد التسليم المناسب، والتوقيع الرقمي عند استلام الوثائق عند باب منزله أو مكتبه.',
     legalFrameworkEn:
       'Operated under UAE Federal Logistics & Postal Regulatory Directives and official Dubai Government Zajel Partnership Standards.',
     legalFrameworkAr:
@@ -2125,8 +2125,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'مكتب النور العائلي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Zajel courier at Karama Business Center handled the delivery of four newly stamped family passports and five attested school certificates. Delivered right to our Emirates Hills villa in a sealed tamper-proof bag the next morning.',
-        commentAr: 'تولى بريد زاجل بمركز الكرامة للأعمال توصيل أربعة جوازات سفر مثبتة وخمس شهادات دراسية مصدقة لعائلتنا. سُلمت في فيلتنا بتلال الإمارات في حقيبة أمنية مغلقة صباح اليوم التالي.',
+        commentEn: 'Zajel courier at Emirates Business Center handled the delivery of four newly stamped family passports and five attested school certificates. Delivered right to our Emirates Hills villa in a sealed tamper-proof bag the next morning.',
+        commentAr: 'تولى بريد زاجل بمركز الإمارات للأعمال توصيل أربعة جوازات سفر مثبتة وخمس شهادات دراسية مصدقة لعائلتنا. سُلمت في فيلتنا بتلال الإمارات في حقيبة أمنية مغلقة صباح اليوم التالي.',
       },
     ],
     targetKeywords: {
@@ -2148,9 +2148,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'tawjeeh-labour-law-legal-advice': {
     detailedOverviewEn:
-      'UAE Labour Law Legal Advisory & Gratuity Calculation at Karama Business Center (KBC) provides authoritative, impartial legal guidance for private sector employers, HR managers, and employees navigating UAE Federal Decree-Law No. 33 of 2021 Regulating Labour Relations. Whether you need exact statutory end-of-service gratuity calculations under indefinite vs. limited contracts, legal clarification on probation period terminations, arbitrary dismissal claims, annual leave compensation audits, non-compete clause validity, or guidance prior to filing a formal MoHRE labor grievance, our accredited Tawjeeh labor consultants conduct private, regulation-backed advisory sessions to resolve contractual ambiguities before disputes escalate.',
+      'UAE Labour Law Legal Advisory & Gratuity Calculation at Emirates Business Center provides authoritative, impartial legal guidance for private sector employers, HR managers, and employees navigating UAE Federal Decree-Law No. 33 of 2021 Regulating Labour Relations. Whether you need exact statutory end-of-service gratuity calculations under indefinite vs. limited contracts, legal clarification on probation period terminations, arbitrary dismissal claims, annual leave compensation audits, non-compete clause validity, or guidance prior to filing a formal MoHRE labor grievance, our accredited Tawjeeh labor consultants conduct private, regulation-backed advisory sessions to resolve contractual ambiguities before disputes escalate.',
     detailedOverviewAr:
-      'توفر خدمة "الاستشارات والتوجيه القانوني لقانون العمل الإماراتي وحساب مكافأة نهاية الخدمة" في مركز الكرامة للأعمال (KBC) إرشاداً قانونياً محايداً ومعتمداً لأصحاب العمل، ومديري الموارد البشرية، والموظفين في القطاع الخاص في ضوء أحكام المرسوم بقانون اتحادي رقم 33 لسنة 2021 بشأن تنظيم علاقات العمل. وسواء كنت بحاجة إلى حساب رياضي وقانوني دقيق لمكافأة نهاية الخدمة، أو توضيح شروط إنهاء الخدمة خلال فترة التجربة، أو دعاوى الفصل التعسفي والتعويض، أو تدقيق مستحقات الإجازات السنوية، أو مدى مشروعية شرط عدم المنافسة، أو التوجيه القانوني قبل قيد شكوى عمالية رسمية لدى الوزارة، يقدم مستشارو توجيه جلسات استشارية متخصصة لحل الخلافات التعاقدية ودياً وقانونياً.',
+      'توفر خدمة "الاستشارات والتوجيه القانوني لقانون العمل الإماراتي وحساب مكافأة نهاية الخدمة" في مركز الإمارات للأعمال إرشاداً قانونياً محايداً ومعتمداً لأصحاب العمل، ومديري الموارد البشرية، والموظفين في القطاع الخاص في ضوء أحكام المرسوم بقانون اتحادي رقم 33 لسنة 2021 بشأن تنظيم علاقات العمل. وسواء كنت بحاجة إلى حساب رياضي وقانوني دقيق لمكافأة نهاية الخدمة، أو توضيح شروط إنهاء الخدمة خلال فترة التجربة، أو دعاوى الفصل التعسفي والتعويض، أو تدقيق مستحقات الإجازات السنوية، أو مدى مشروعية شرط عدم المنافسة، أو التوجيه القانوني قبل قيد شكوى عمالية رسمية لدى الوزارة، يقدم مستشارو توجيه جلسات استشارية متخصصة لحل الخلافات التعاقدية ودياً وقانونياً.',
     legalFrameworkEn:
       'Grounded strictly in UAE Federal Decree-Law No. 33 of 2021 Regulating Labour Relations and Cabinet Resolution No. 1 of 2022 on its Executive Regulations.',
     legalFrameworkAr:
@@ -2238,9 +2238,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
   // ============================================================================
   'tadbeer-domestic-worker-sponsorship': {
     detailedOverviewEn:
-      'Tadbeer Private Sponsor Domestic Worker & Housemaid Visa Packages at Karama Business Center (KBC) provides expatriate and Emirati families in Dubai with authorized recruitment and residency sponsorship for housemaids, nannies, private cooks, drivers, and caregivers under the official framework of the Ministry of Human Resources & Emiratisation (MoHRE License #DB-8849). Under this package, the domestic helper is recruited from accredited source countries (including the Philippines, Indonesia, Ethiopia, Sri Lanka, and Kenya) or hired locally from inside the UAE, and sponsored directly under the family’s name. Our center handles all statutory prerequisites: MoHRE domestic entry permits, airport reception, Salem medical fitness examinations, biometric Emirates ID capture, comprehensive health insurance coverage, and the mandatory 2-year Tadbeer replacement warranty in case of medical unfitness or refusal of work.',
+      'Tadbeer Private Sponsor Domestic Worker & Housemaid Visa Packages at Emirates Business Center provides expatriate and Emirati families in Dubai with authorized recruitment and residency sponsorship for housemaids, nannies, private cooks, drivers, and caregivers under the official framework of the Ministry of Human Resources & Emiratisation (MoHRE License #DB-8849). Under this package, the domestic helper is recruited from accredited source countries (including the Philippines, Indonesia, Ethiopia, Sri Lanka, and Kenya) or hired locally from inside the UAE, and sponsored directly under the family’s name. Our center handles all statutory prerequisites: MoHRE domestic entry permits, airport reception, Salem medical fitness examinations, biometric Emirates ID capture, comprehensive health insurance coverage, and the mandatory 2-year Tadbeer replacement warranty in case of medical unfitness or refusal of work.',
     detailedOverviewAr:
-      'توفر "باقة الكفالة المباشرة للأسرة لاستقدام وتأشيرة العمالة المساعدة ومدبرات المنازل (تدبير)" في مركز الكرامة للأعمال (KBC) للأسر المواطنة والمقيمة في دبي إجراءات استقدام وتأشيرة معتمدة للمساعدين المنزليين، والمربيات، والطهاة، والسائقين الخاصين، وجليسي كبار السن تحت إشراف وزارة الموارد البشرية والتوطين (رخصة تدبير رقم DB-8849). ومن خلال هذه الباقة، يتم استقدام العامل من البلدان المعتمدة (الفلبين، إندونيسيا، إثيوبيا، سريلانكا، وكينيا) أو التعاقد مع عمالة متواجدة داخل الدولة وتثبيت التأشيرة تحت كفالة رب الأسرة مباشرة. ويتولى مركزنا كافة الإجراءات: إذن الدخول، الاستقبال، فحص سالم الطبي بالكرامة، بصمة الهوية، التأمين الصحي الشامل، مع ضمان تدبير الرسمي للاستبدال لمدة سنتين.',
+      'توفر "باقة الكفالة المباشرة للأسرة لاستقدام وتأشيرة العمالة المساعدة ومدبرات المنازل (تدبير)" في مركز الإمارات للأعمال للأسر المواطنة والمقيمة في دبي إجراءات استقدام وتأشيرة معتمدة للمساعدين المنزليين، والمربيات، والطهاة، والسائقين الخاصين، وجليسي كبار السن تحت إشراف وزارة الموارد البشرية والتوطين (رخصة تدبير رقم DB-8849). ومن خلال هذه الباقة، يتم استقدام العامل من البلدان المعتمدة (الفلبين، إندونيسيا، إثيوبيا، سريلانكا، وكينيا) أو التعاقد مع عمالة متواجدة داخل الدولة وتثبيت التأشيرة تحت كفالة رب الأسرة مباشرة. ويتولى مركزنا كافة الإجراءات: إذن الدخول، الاستقبال، فحص سالم الطبي بالكرامة، بصمة الهوية، التأمين الصحي الشامل، مع ضمان تدبير الرسمي للاستبدال لمدة سنتين.',
     legalFrameworkEn:
       'Governed by UAE Federal Decree-Law No. 9 of 2022 Concerning Domestic Workers and MoHRE Ministerial Resolutions Regulating Tadbeer Center Recruitment Packages.',
     legalFrameworkAr:
@@ -2302,8 +2302,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'ند الشبا دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Hired our family cook and housemaid through Tadbeer at Karama Business Center. Clear recruitment pricing, professional airport reception, and their medical and visa were done in the same building.',
-        commentAr: 'استقدمنا طاهية ومدبرة منزل عبر تدبير بمركز الكرامة للأعمال. أسعار استقدام واضحة، استقبال احترافي بالمطار، وأنجز الفحص الطبي والإقامة في نفس المبنى.',
+        commentEn: 'Hired our family cook and housemaid through Tadbeer at Emirates Business Center. Clear recruitment pricing, professional airport reception, and their medical and visa were done in the same building.',
+        commentAr: 'استقدمنا طاهية ومدبرة منزل عبر تدبير بمركز الإمارات للأعمال. أسعار استقدام واضحة، استقبال احترافي بالمطار، وأنجز الفحص الطبي والإقامة في نفس المبنى.',
       },
     ],
     targetKeywords: {
@@ -2325,9 +2325,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'tadbeer-center-sponsorship-package': {
     detailedOverviewEn:
-      'The Tadbeer Center Sponsorship & Flexible Monthly Domestic Packages at Karama Business Center (KBC) is the premier zero-liability solution for expatriate families, corporate executives, and working parents in Dubai who do not meet the AED 25,000 monthly salary sponsorship requirement or prefer not to take on the legal and financial liabilities of direct personal sponsorship. Under this package, Tadbeer remains the official legal and visa sponsor of the domestic helper, housemaid, or nanny throughout the entire contract. Families enjoy flexible engagement terms (long-term 2-year contracts or flexible monthly packages), comprehensive all-inclusive coverage (salary, medical insurance, visa fees, annual leave, end-of-service gratuity, and flight tickets handled directly by Tadbeer), and instant replacement at any time if the candidate is not a suitable fit for your household.',
+      'The Tadbeer Center Sponsorship & Flexible Monthly Domestic Packages at Emirates Business Center is the premier zero-liability solution for expatriate families, corporate executives, and working parents in Dubai who do not meet the AED 25,000 monthly salary sponsorship requirement or prefer not to take on the legal and financial liabilities of direct personal sponsorship. Under this package, Tadbeer remains the official legal and visa sponsor of the domestic helper, housemaid, or nanny throughout the entire contract. Families enjoy flexible engagement terms (long-term 2-year contracts or flexible monthly packages), comprehensive all-inclusive coverage (salary, medical insurance, visa fees, annual leave, end-of-service gratuity, and flight tickets handled directly by Tadbeer), and instant replacement at any time if the candidate is not a suitable fit for your household.',
     detailedOverviewAr:
-      'تُعد "باقة كفالة مركز تدبير والباقات الشهرية المرنة للعمالة المساعدة" في مركز الكرامة للأعمال (KBC) الحل القانوني الأمثل والأكثر مرونة للأسر المقيمة والمديرين التنفيذيين في دبي الذين لا يستوفون شرط الراتب الشهري (25,000 درهم) أو يفضلون عدم تحمل المسؤوليات القانونية والمالية للكفالة الشخصية المباشرة. ومن خلال هذه الباقة، يظل مركز تدبير هو الكفيل القانوني الرسمي للمساعدة المنزلية أو المربية طوال فترة التعاقد، وتستفيد الأسرة من باقات تعاقد مرنة (عقود سنتين أو باقات شهرية)، وتغطية شاملة لكل التكاليف (الراتب الشهري، التأمين الصحي، رسوم التأشيرة، الإجازات، مكافأة نهاية الخدمة، وتذاكر السفر يتكفل بها تدبير بالكامل)، مع إمكانية استبدال العاملة فوراً في أي وقت.',
+      'تُعد "باقة كفالة مركز تدبير والباقات الشهرية المرنة للعمالة المساعدة" في مركز الإمارات للأعمال الحل القانوني الأمثل والأكثر مرونة للأسر المقيمة والمديرين التنفيذيين في دبي الذين لا يستوفون شرط الراتب الشهري (25,000 درهم) أو يفضلون عدم تحمل المسؤوليات القانونية والمالية للكفالة الشخصية المباشرة. ومن خلال هذه الباقة، يظل مركز تدبير هو الكفيل القانوني الرسمي للمساعدة المنزلية أو المربية طوال فترة التعاقد، وتستفيد الأسرة من باقات تعاقد مرنة (عقود سنتين أو باقات شهرية)، وتغطية شاملة لكل التكاليف (الراتب الشهري، التأمين الصحي، رسوم التأشيرة، الإجازات، مكافأة نهاية الخدمة، وتذاكر السفر يتكفل بها تدبير بالكامل)، مع إمكانية استبدال العاملة فوراً في أي وقت.',
     legalFrameworkEn:
       'Authorized under MoHRE Domestic Worker Licensing Framework (Tadbeer Center Sponsorship Model - Package 2 & 3).',
     legalFrameworkAr:
@@ -2389,8 +2389,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'دبي هيلز استيت',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Opted for the Tadbeer Center Sponsorship package for our nanny at Karama Business Center. No salary certificate stress, no visa paperwork hassle, and Tadbeer handles her monthly payroll and health insurance directly. Perfect peace of mind.',
-        commentAr: 'اخترنا باقة كفالة مركز تدبير لمربيتنا في مركز الكرامة للأعمال. لا قلق بشأن شهادة الراتب، ولا تعقيدات أوراق التأشيرات، وتدبير يتولى الراتب الشهري والتأمين الطبي مباشرة. راحة بال مطلقة.',
+        commentEn: 'Opted for the Tadbeer Center Sponsorship package for our nanny at Emirates Business Center. No salary certificate stress, no visa paperwork hassle, and Tadbeer handles her monthly payroll and health insurance directly. Perfect peace of mind.',
+        commentAr: 'اخترنا باقة كفالة مركز تدبير لمربيتنا في مركز الإمارات للأعمال. لا قلق بشأن شهادة الراتب، ولا تعقيدات أوراق التأشيرات، وتدبير يتولى الراتب الشهري والتأمين الطبي مباشرة. راحة بال مطلقة.',
       },
     ],
     targetKeywords: {
@@ -2412,9 +2412,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'tadbeer-maid-visa-renewal-medical': {
     detailedOverviewEn:
-      'Housemaid & Nanny Residency Visa Renewal, Salem Medical & Tadbeer Contract Renewal at Karama Business Center (KBC) delivers an effortless, synchronized renewal cycle for domestic personnel. Under UAE immigration rules, domestic worker residence visas are valid for 2 years and must be renewed prior to expiry to avoid overstay fines. At Karama Business Center, we coordinate the entire renewal chain in one single visit: on-site Salem residency medical fitness screening (standard or 2-hour express), mandatory Hepatitis B booster vaccination, ICP biometric Emirates ID renewal, MoHRE Tadbeer contract renewal, and GDRFA Amer 2-year residency stamping.',
+      'Housemaid & Nanny Residency Visa Renewal, Salem Medical & Tadbeer Contract Renewal at Emirates Business Center delivers an effortless, synchronized renewal cycle for domestic personnel. Under UAE immigration rules, domestic worker residence visas are valid for 2 years and must be renewed prior to expiry to avoid overstay fines. At Emirates Business Center, we coordinate the entire renewal chain in one single visit: on-site Salem residency medical fitness screening (standard or 2-hour express), mandatory Hepatitis B booster vaccination, ICP biometric Emirates ID renewal, MoHRE Tadbeer contract renewal, and GDRFA Amer 2-year residency stamping.',
     detailedOverviewAr:
-      'توفر خدمة "تجديد إقامة العمالة المساعدة والمربيات، وفحص سالم الطبي، وتجديد عقود تدبير" في مركز الكرامة للأعمال (KBC) دورة تجديد متكاملة ومترابطة للمساعدين المنزليين في زيارة واحدة. فبموجب لوائح الإقامة، تمتد صلاحية إقامة العامل المنزلي لسنتين ويجب تجديدها قبل الانتهاء لتفادي الغرامات. وفي مركز الكرامة للأعمال، ننسق سلسلة التجديد بأكملها تحت سقف واحد: الفحص الطبي للياقة الإقامة بمركز سالم (العادي أو السريع خلال ساعتين)، وجرعة لقاح الكبد الوبائي التنشيطية، وتجديد بطاقة الهوية الإماراتية (ICP)، وتجديد عقد عمل تدبير لدى الوزارة، وتثبيت الإقامة لسنتين لدى كاونتر آمر.',
+      'توفر خدمة "تجديد إقامة العمالة المساعدة والمربيات، وفحص سالم الطبي، وتجديد عقود تدبير" في مركز الإمارات للأعمال دورة تجديد متكاملة ومترابطة للمساعدين المنزليين في زيارة واحدة. فبموجب لوائح الإقامة، تمتد صلاحية إقامة العامل المنزلي لسنتين ويجب تجديدها قبل الانتهاء لتفادي الغرامات. وفي مركز الإمارات للأعمال، ننسق سلسلة التجديد بأكملها تحت سقف واحد: الفحص الطبي للياقة الإقامة بمركز سالم (العادي أو السريع خلال ساعتين)، وجرعة لقاح الكبد الوبائي التنشيطية، وتجديد بطاقة الهوية الإماراتية (ICP)، وتجديد عقد عمل تدبير لدى الوزارة، وتثبيت الإقامة لسنتين لدى كاونتر آمر.',
     legalFrameworkEn:
       'Governed by UAE Federal Decree-Law No. 9 of 2022 Concerning Domestic Workers and GDRFA Dubai Domestic Visa Renewal Directives.',
     legalFrameworkAr:
@@ -2476,8 +2476,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'مردف دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed our housemaid’s visa at Karama Business Center. Medical test, vaccine booster, Tadbeer contract, and Amer visa stamping completed under one roof in 45 minutes.',
-        commentAr: 'جددت إقامة خادمتنا في مركز الكرامة للأعمال. الفحص الطبي واللقاح وعقد تدبير وتثبيت الإقامة لدى آمر تم إنجازها بالكامل تحت سقف واحد في 45 دقيقة.',
+        commentEn: 'Renewed our housemaid’s visa at Emirates Business Center. Medical test, vaccine booster, Tadbeer contract, and Amer visa stamping completed under one roof in 45 minutes.',
+        commentAr: 'جددت إقامة خادمتنا في مركز الإمارات للأعمال. الفحص الطبي واللقاح وعقد تدبير وتثبيت الإقامة لدى آمر تم إنجازها بالكامل تحت سقف واحد في 45 دقيقة.',
       },
     ],
     targetKeywords: {
@@ -2499,9 +2499,9 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'tadbeer-maid-replacement-insurance': {
     detailedOverviewEn:
-      'Tadbeer Replacement Warranty, Worker Insurance & Absconding / Cancellation Services at Karama Business Center (KBC) protects household employers from the financial risks, disruptions, and administrative burdens associated with domestic employment. Under MoHRE Tadbeer regulations, when a domestic worker refuses to work without legitimate cause, fails medical fitness screening, becomes pregnant, or absconds from the household, sponsors are entitled to statutory replacement or financial reimbursement under our 2-year warranty program. Our center handles the complete dispute mediation, formal MoHRE absconding report lodgement (Circular Escape Notification), domestic contract cancellation, and priority candidate substitution from our pre-screened talent roster.',
+      'Tadbeer Replacement Warranty, Worker Insurance & Absconding / Cancellation Services at Emirates Business Center protects household employers from the financial risks, disruptions, and administrative burdens associated with domestic employment. Under MoHRE Tadbeer regulations, when a domestic worker refuses to work without legitimate cause, fails medical fitness screening, becomes pregnant, or absconds from the household, sponsors are entitled to statutory replacement or financial reimbursement under our 2-year warranty program. Our center handles the complete dispute mediation, formal MoHRE absconding report lodgement (Circular Escape Notification), domestic contract cancellation, and priority candidate substitution from our pre-screened talent roster.',
     detailedOverviewAr:
-      'يوفر قسم "ضمان استبدال العمالة المساعدة، والتأمين الشامل، وإجراءات البلاغات والإلغاء (تدبير)" في مركز الكرامة للأعمال (KBC) حماية مالية وقانونية شاملة للأسر وأصحاب العمل ضد المخاطر المالية والتعاقدية الناتجة عن تعثر علاقة العمل المنزلي. فبموجب لوائح وزارة الموارد البشرية وتدبير، في حال رفض العاملة للعمل دون مبرر قانوني، أو عدم لياقتها الطبية، أو حملها، أو انقطاعها عن العمل (الهروب)، يحق للكفيل الاستبدال الرسمي أو الاسترداد المالي بموجب وثيقة الضمان الممتدة لسنتين. ويتولى مركزنا الوساطة الودية، وقيد بلاغات الانقطاع الرسمية (الهروب)، وإلغاء تصريح وإقامة العاملة، وترشيح بديلة كفؤة فوراً من قوائمنا المدربة.',
+      'يوفر قسم "ضمان استبدال العمالة المساعدة، والتأمين الشامل، وإجراءات البلاغات والإلغاء (تدبير)" في مركز الإمارات للأعمال حماية مالية وقانونية شاملة للأسر وأصحاب العمل ضد المخاطر المالية والتعاقدية الناتجة عن تعثر علاقة العمل المنزلي. فبموجب لوائح وزارة الموارد البشرية وتدبير، في حال رفض العاملة للعمل دون مبرر قانوني، أو عدم لياقتها الطبية، أو حملها، أو انقطاعها عن العمل (الهروب)، يحق للكفيل الاستبدال الرسمي أو الاسترداد المالي بموجب وثيقة الضمان الممتدة لسنتين. ويتولى مركزنا الوساطة الودية، وقيد بلاغات الانقطاع الرسمية (الهروب)، وإلغاء تصريح وإقامة العاملة، وترشيح بديلة كفؤة فوراً من قوائمنا المدربة.',
     legalFrameworkEn:
       'Mandated under UAE Federal Decree-Law No. 9 of 2022 Concerning Domestic Workers, MoHRE Dispute Resolution Rules, and Tadbeer Mandatory Insurance Directives.',
     legalFrameworkAr:
@@ -2550,8 +2550,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
       {
         questionEn: 'How does the Tadbeer domestic worker replacement process work if my helper refuses to work?',
         questionAr: 'كيف تتم إجراءات استبدال العاملة المنزلية عبر تدبير إذا رفضت العمل؟',
-        answerEn: 'Bring the worker and your original Tadbeer agreement to Karama Business Center. Our customer care officers conduct a formal interview; if the worker confirms refusal to work, our warranty is activated immediately, providing you with qualified alternative candidates to interview on the spot with zero additional recruitment agency fees.',
-        answerAr: 'ما عليك سوى زيارة مركز الكرامة للأعمال برفقة العاملة وعقد تدبير؛ حيث يجري مسؤولو رعاية المتعاملين مقابلة رسمية، وعند تأكيد رفض العمل يُفعل ضمان الاستبدال فوراً وترشح لك بديلات كفؤات للمقابلة والاختيار في نفس اليوم دون رسوم استقدام جديدة.',
+        answerEn: 'Bring the worker and your original Tadbeer agreement to Emirates Business Center. Our customer care officers conduct a formal interview; if the worker confirms refusal to work, our warranty is activated immediately, providing you with qualified alternative candidates to interview on the spot with zero additional recruitment agency fees.',
+        answerAr: 'ما عليك سوى زيارة مركز الإمارات للأعمال برفقة العاملة وعقد تدبير؛ حيث يجري مسؤولو رعاية المتعاملين مقابلة رسمية، وعند تأكيد رفض العمل يُفعل ضمان الاستبدال فوراً وترشح لك بديلات كفؤات للمقابلة والاختيار في نفس اليوم دون رسوم استقدام جديدة.',
       },
     ],
     reviews: [
@@ -2563,8 +2563,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'الصفا دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'When our recruited helper decided she was homesick within the first month, Tadbeer at Karama Business Center acted immediately under the warranty. They interviewed a replacement candidate the same afternoon and processed her visa without delay. First-class customer care.',
-        commentAr: 'عندما أبدت مساعدتنا رغبتها في العودة لبلدها في الشهر الأول، تعامل قسم تدبير بمركز الكرامة للأعمال باحترافية مطلقة بموجب الضمان، ورشحوا لنا بديلة في نفس اليوم وأنجزوا تأشيرتها دون أي تأخير.',
+        commentEn: 'When our recruited helper decided she was homesick within the first month, Tadbeer at Emirates Business Center acted immediately under the warranty. They interviewed a replacement candidate the same afternoon and processed her visa without delay. First-class customer care.',
+        commentAr: 'عندما أبدت مساعدتنا رغبتها في العودة لبلدها في الشهر الأول، تعامل قسم تدبير بمركز الإمارات للأعمال باحترافية مطلقة بموجب الضمان، ورشحوا لنا بديلة في نفس اليوم وأنجزوا تأشيرتها دون أي تأخير.',
       },
     ],
     targetKeywords: {
@@ -2676,20 +2676,20 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
 
   'vip-majlis-executive-lounge': {
     detailedOverviewEn:
-      'The Private Executive VIP Majlis Concierge Suite at Karama Business Center (KBC) offers an ultra-exclusive, dignified private hospitality lounge environment designed for distinguished investors, diplomats, company founders, and senior executives. Set apart from public customer service halls, our VIP Majlis features reserved private parking, dedicated valet attendants, personalized barista service serving authentic Arabic coffee, dates, and refreshments, and a personal Senior Case Director assigned exclusively to handle your transactions. Whether you are finalizing a 10-Year UAE Golden Visa nomination, executing corporate LLC MOA notarization with Dubai Courts, undergoing Super Express 2-Hour Salem Medical Fitness testing in your private armchair, or coordinating DET business licensing, every ministerial step is executed seamlessly while you relax in executive luxury.',
+      'The Private Executive VIP Majlis Concierge Suite at Emirates Business Center offers an ultra-exclusive, dignified private hospitality lounge environment designed for distinguished investors, diplomats, company founders, and senior executives. Set apart from public customer service halls, our VIP Majlis features reserved private parking, dedicated valet attendants, personalized barista service serving authentic Arabic coffee, dates, and refreshments, and a personal Senior Case Director assigned exclusively to handle your transactions. Whether you are finalizing a 10-Year UAE Golden Visa nomination, executing corporate LLC MOA notarization with Dubai Courts, undergoing Super Express 2-Hour Salem Medical Fitness testing in your private armchair, or coordinating DET business licensing, every ministerial step is executed seamlessly while you relax in executive luxury.',
     detailedOverviewAr:
-      'يُمثل "مجلس كبار الشخصيات والاستقبال التنفيذي الخاص" في مركز الكرامة للأعمال (KBC) بيئة ضيافة حصرية وراقية صُممت خصيصاً لاستقبال صفوة المستثمرين، والدبلوماسيين، ومؤسسي الشركات، وكبار الشخصيات التنفيذية بعيداً عن صالات الانتظار العامة. ويتميز المجلس بمدخل خاص ومواقف سيارات محجوزة مع خدمة صف السيارات، وضيافة فندقية تشمل القهوة العربية والتمور والمشروبات الفاخرة، مع تخصيص مدير علاقات حكومية أول يتولى إدارة معاملاتك بالكامل. وسواء كنت تستكمل إجراءات الإقامة الذهبية لمدة 10 سنوات، أو توثق عقد تأسيس شركة لدى كاتب عدل محاكم دبي، أو تجري الفحص الطبي للياقة الإقامة (سالم) فائق السرعة خلال ساعتين وأنت جالس في مقعدك، تُنجز كافة الخطوات الحكومية بسلاسة تامة بينما تنعم بالراحة والرفاهية.',
+      'يُمثل "مجلس كبار الشخصيات والاستقبال التنفيذي الخاص" في مركز الإمارات للأعمال بيئة ضيافة حصرية وراقية صُممت خصيصاً لاستقبال صفوة المستثمرين، والدبلوماسيين، ومؤسسي الشركات، وكبار الشخصيات التنفيذية بعيداً عن صالات الانتظار العامة. ويتميز المجلس بمدخل خاص ومواقف سيارات محجوزة مع خدمة صف السيارات، وضيافة فندقية تشمل القهوة العربية والتمور والمشروبات الفاخرة، مع تخصيص مدير علاقات حكومية أول يتولى إدارة معاملاتك بالكامل. وسواء كنت تستكمل إجراءات الإقامة الذهبية لمدة 10 سنوات، أو توثق عقد تأسيس شركة لدى كاتب عدل محاكم دبي، أو تجري الفحص الطبي للياقة الإقامة (سالم) فائق السرعة خلال ساعتين وأنت جالس في مقعدك، تُنجز كافة الخطوات الحكومية بسلاسة تامة بينما تنعم بالراحة والرفاهية.',
     legalFrameworkEn:
       'Compliant with Dubai 5-Star Government Service Standards and ESS Executive Hospitality Charters.',
     legalFrameworkAr:
       'متوافقة مع معايير خدمات النجوم الخمس لحكومة دبي وميثاق الضيافة التنفيذية الفاخرة لـ ESS.',
     eligibilityEn: [
-      'Golden Visa investors, property owners, and high-net-worth individuals visiting Karama Business Center',
+      'Golden Visa investors, property owners, and high-net-worth individuals visiting Emirates Business Center',
       'Corporate executives and legal counsels executing complex Notary Public and DET corporate transactions',
       'VIP families seeking total privacy and fast-track processing in an exclusive hospitality suite',
     ],
     eligibilityAr: [
-      'مستثمرو الإقامة الذهبية وملاك العقارات ورجال الأعمال الزائرون لمركز الكرامة للأعمال',
+      'مستثمرو الإقامة الذهبية وملاك العقارات ورجال الأعمال الزائرون لمركز الإمارات للأعمال',
       'المديرون التنفيذيون والمستشارون القانونيون المنجزون لمعاملات الكاتب العدل والشركات المعقدة',
       'العائلات وكبار الشخصيات الراغبون في الخصوصية التامة والمسار السريع في جناح ضيافة مخصص',
     ],
@@ -2699,7 +2699,7 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         stepNumber: 1,
         titleEn: 'Valet Arrival & Private Majlis Escort',
         titleAr: 'خدمة صف السيارات والاستقبال في المجلس الخاص',
-        descEn: 'Arrive at Karama Business Center with reserved valet parking and direct private escort to our VIP Majlis suite.',
+        descEn: 'Arrive at Emirates Business Center with reserved valet parking and direct private escort to our VIP Majlis suite.',
         descAr: 'الوصول للمركز واستخدام خدمة صف السيارات والمرافقة المباشرة لجناح مجلس كبار الشخصيات.',
         durationEn: 'Instant',
         durationAr: 'فوري',
@@ -2725,8 +2725,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
     ],
     faqs: [
       {
-        questionEn: 'Do I need to book the Private VIP Majlis in advance before visiting Karama Business Center?',
-        questionAr: 'هل يلزم حجز مجلس كبار الشخصيات مسبقاً قبل زيارة مركز الكرامة للأعمال؟',
+        questionEn: 'Do I need to book the Private VIP Majlis in advance before visiting Emirates Business Center?',
+        questionAr: 'هل يلزم حجز مجلس كبار الشخصيات مسبقاً قبل زيارة مركز الإمارات للأعمال؟',
         answerEn: 'While walk-in VIP clients are always warmly accommodated by our team, reserving your suite in advance ensures a dedicated Senior Case Director is assigned specifically to your file and private parking is prepared for your arrival.',
         answerAr: 'على الرغم من ترحيبنا الدائم بكبار الشخصيات دون موعد، إلا أن الحجز المسبق يضمن تجهيز موقف السيارات الخاص وتكليف مستشار حكومي أول مخصص لملفك فور وصولك.',
       },
@@ -2740,8 +2740,8 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         companyAr: 'صندوق الغزالي للاستثمار الصحي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'The VIP Majlis at Karama Business Center is second to none in Dubai. Completed my Golden Visa, my medical fitness test, and my commercial company license amendment while drinking premium Arabic coffee. Flawless hospitality.',
-        commentAr: 'مجلس كبار الشخصيات في مركز الكرامة للأعمال لا مثيل له في دبي. أنجزت الإقامة الذهبية والفحص الطبي وتعديل رخصة الشركة التجارية بينما أستمتع بالقهوة العربية الفاخرة. ضيافة راقية وكفاءة مبهرة.',
+        commentEn: 'The VIP Majlis at Emirates Business Center is second to none in Dubai. Completed my Golden Visa, my medical fitness test, and my commercial company license amendment while drinking premium Arabic coffee. Flawless hospitality.',
+        commentAr: 'مجلس كبار الشخصيات في مركز الإمارات للأعمال لا مثيل له في دبي. أنجزت الإقامة الذهبية والفحص الطبي وتعديل رخصة الشركة التجارية بينما أستمتع بالقهوة العربية الفاخرة. ضيافة راقية وكفاءة مبهرة.',
       },
     ],
     targetKeywords: {
@@ -2750,10 +2750,10 @@ export const SALEM_RTA_TAWJEEH_TADBEER_VIP_SERVICES_RICH_MAP: Record<string, Ser
         'executive government concierge karama',
         'private vip government lounge dubai',
         'golden visa vip majlis',
-        'karama business center vip suite',
+        'emirates business center vip suite',
       ],
       longTail: [
-        'private executive vip majlis concierge lounge at karama business center',
+        'private executive vip majlis concierge lounge at emirates business center',
         'exclusive hospitality suite for golden visa and corporate notarization dubai',
         'vip fast track government processing lounge with valet parking karama',
         'luxury investor government liaison suite near karama post office',

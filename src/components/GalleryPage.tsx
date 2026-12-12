@@ -72,8 +72,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'البهو الرئيسي ومسارات الإنجاز السريع الموجهة',
       descEn: 'Expansive central concourse featuring high-visibility overhead directional signage (Cashier, Amer, Tawjeeh & Tasheel, Salem Medical Fitness, Zajel ICP, VIP Lounge), portrait of HH Sheikh Mohammed bin Rashid Al Maktoum, and fast-track navigation flooring.',
       descAr: 'البهو الرئيسي للمركز بلوحاته الإرشادية العلوية الواضحة (الصندوق، آمر، توجيه وتسهيل، فحص سالم الطبي، زاجل والهيئة الاتحادية، مجلس كبار الشخصيات)، وصورة صاحب السمو الشيخ محمد بن راشد آل مكتوم، ومسارات السير السريعة.',
-      locationEn: 'Ground Floor Central Concourse · Karama Business Center',
-      locationAr: 'البهو المركزي - الطابق الأرضي · مركز الكرامة للأعمال',
+      locationEn: 'Ground Floor Central Concourse · Emirates Business Center',
+      locationAr: 'البهو المركزي - الطابق الأرضي · مركز الإمارات للأعمال',
       badgeEn: 'Main Concourse',
       badgeAr: 'البهو الرئيسي',
     },
@@ -85,8 +85,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'المدخل الرئيسي ومكتب استقبال وسعادة المتعاملين',
       descEn: 'Dignified entrance with brass stanchions, red velvet ropes, integrated government service showcase displays (Golden Visa, Dubai Visa, Ejari, DET Licensing, Notary), and customer guidance desk.',
       descAr: 'المدخل الفخم بحواجز الترحيب المذهبة، ولوحات الخدمات الحكومية المتكاملة (الإقامة الذهبية، تأشيرات دبي، إيجاري، اقتصادية دبي، الكاتب العدل)، ومكتب إرشاد المتعاملين.',
-      locationEn: 'Main Entrance & Guidance Desk · Karama Business Center',
-      locationAr: 'المدخل الرئيسي ومكتب الاستقبال · مركز الكرامة للأعمال',
+      locationEn: 'Main Entrance & Guidance Desk · Emirates Business Center',
+      locationAr: 'المدخل الرئيسي ومكتب الاستقبال · مركز الإمارات للأعمال',
       badgeEn: 'Entrance & Reception',
       badgeAr: 'المدخل والاستقبال',
     },
@@ -98,8 +98,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'جناح مجلس كبار الشخصيات الفاخر (VIP Majlis)',
       descEn: 'Ultra-luxurious VIP Majlis with geometric illuminated ceiling cove, gold honeycomb mirror wall, official UAE leadership portraits, and hand-stitched camel-tan leather hospitality seating.',
       descAr: 'مجلس كبار الشخصيات التنفيذي بتصميمه الهندسي المضيء، وجدار المرايا المذهب، وصور القيادة الرشيدة لدولة الإمارات، والمقاعد الجلدية الفاخرة لإنجاز المعاملات بخصوصية وسرية تامة.',
-      locationEn: 'Private VIP Hospitality Wing · Karama Business Center',
-      locationAr: 'جناح الضيافة VIP الخاص · مركز الكرامة للأعمال',
+      locationEn: 'Private VIP Hospitality Wing · Emirates Business Center',
+      locationAr: 'جناح الضيافة VIP الخاص · مركز الإمارات للأعمال',
       badgeEn: 'VIP Majlis Lounge',
       badgeAr: 'مجلس VIP الخاص',
     },
@@ -111,8 +111,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'جناح استشارات الإقامة الذهبية للمستثمرين',
       descEn: 'Dedicated Golden Visa office featuring the embossed gold-leaf "GOLDEN VISA HOLDER" wall, Dubai skyline wall graphic, and deep-buttoned black leather Chesterfield armchairs.',
       descAr: 'مكتب الإقامة الذهبية المتخصص بجدار الذهب البارز "GOLDEN VISA HOLDER"، ورسم أفق دبي المعماري، وأرائك تشيسترفيلد الجلدية الفاخرة لاستقبال المستثمرين وأصحاب الكفاءات.',
-      locationEn: 'Golden Visa Investor Suite · Karama Business Center',
-      locationAr: 'جناح الإقامة الذهبية · مركز الكرامة للأعمال',
+      locationEn: 'Golden Visa Investor Suite · Emirates Business Center',
+      locationAr: 'جناح الإقامة الذهبية · مركز الإمارات للأعمال',
       badgeEn: 'Golden Visa Office',
       badgeAr: 'مكتب الإقامة الذهبية',
     },
@@ -137,8 +137,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'منصات مركز آمر المعتمد (إقامة دبي)',
       descEn: 'Dedicated Amer immigration service hall with official green and red Amer branding, service counters 1, 2, 3, ergonomic customer seating, and automated electronic queuing screens.',
       descAr: 'صالة خدمات آمر المعتمدة من إقامة دبي بالهوية الرسمية الحمراء والخضراء، ومنصات الخدمة 1 و2 و3، ومقاعد المتعاملين المريحة، وشاشات النداء الآلي.',
-      locationEn: 'Amer Department Hall · Karama Business Center',
-      locationAr: 'صالة خدمات آمر · مركز الكرامة للأعمال',
+      locationEn: 'Amer Department Hall · Emirates Business Center',
+      locationAr: 'صالة خدمات آمر · مركز الإمارات للأعمال',
       badgeEn: 'Amer GDRFA Center',
       badgeAr: 'مركز آمر إقامة دبي',
     },
@@ -150,8 +150,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'قسم دائرة الاقتصاد والسياحة (DED)',
       descEn: 'Premium DET commercial licensing wing featuring dimensional gold wall typography, official UAE royal portraits, halo ceiling lighting, and customer transaction counters 1 to 5.',
       descAr: 'جناح دائرة الاقتصاد والسياحة الفاخر بالحروف الذهبية البارزة على الجدار، وصور القيادة الرشيدة، والإضاءة الدافئة، ومنصات خدمة الشركات من 1 إلى 5.',
-      locationEn: 'DET Licensing Hall · Karama Business Center',
-      locationAr: 'صالة تراخيص الشركات · مركز الكرامة للأعمال',
+      locationEn: 'DET Licensing Hall · Emirates Business Center',
+      locationAr: 'صالة تراخيص الشركات · مركز الإمارات للأعمال',
       badgeEn: 'DET / DED Licensing',
       badgeAr: 'اقتصادية وسياحة دبي',
     },
@@ -163,8 +163,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'محطة البصمة البيومترية الذكية المعتمدة من الهيئة الاتحادية',
       descEn: 'Smart self-service biometric terminal with certified optical fingerprint scanner, high-resolution iris and facial camera, integrated card payment, and UAE Pass synchronization.',
       descAr: 'منصة البصمة الذكية المعتمدة مع قارئ البصمات الضوئي المعتمد، وكاميرا مسح الوجه، وجهاز الدفع المدمج، والربط المباشر مع تطبيق الهوية وUAE Pass.',
-      locationEn: 'ICP Biometric Deck · Karama Business Center',
-      locationAr: 'منصة البصمة البيومترية · مركز الكرامة للأعمال',
+      locationEn: 'ICP Biometric Deck · Emirates Business Center',
+      locationAr: 'منصة البصمة البيومترية · مركز الإمارات للأعمال',
       badgeEn: 'ICP Biometrics',
       badgeAr: 'البصمة البيومترية',
     },
@@ -176,8 +176,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'منصات تسهيل (وزارة العمل) واستشارات الشركات',
       descEn: 'Corporate desks with dedicated specialists assisting corporate PROs with MoHRE work permits, company formation, 27+ years compliance standards, and tax/audit governance.',
       descAr: 'منصات خدمات الشركات وتسهيل ومستشاري هاي بز لتأسيس الشركات، وإدارة تصاريح العمل وعقود العمل والامتثال الضريبي والمالي بخبرة تتجاوز 27 عاماً.',
-      locationEn: 'Tasheel & Corporate Desk · Karama Business Center',
-      locationAr: 'قاعة تسهيل وشؤون الشركات · مركز الكرامة للأعمال',
+      locationEn: 'Tasheel & Corporate Desk · Emirates Business Center',
+      locationAr: 'قاعة تسهيل وشؤون الشركات · مركز الإمارات للأعمال',
       badgeEn: 'Tasheel MoHRE',
       badgeAr: 'تسهيل ووزارة العمل',
     },
@@ -189,8 +189,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
       titleAr: 'مركز رجال الأعمال التنفيذي (Business Hub)',
       descEn: 'Executive business consultation suite featuring fluted architectural timber wall paneling, halo illuminated Business Hub insignia, and modern lounge seating for corporate structuring.',
       descAr: 'جناح استشارات الأعمال التنفيذي بالكسوات الخشبية الفاخرة، وشعار Business Hub المضيء، والمقاعد المودرن المريحة لتأسيس الشركات وتوثيق العقود.',
-      locationEn: 'Executive Business Hub · Karama Business Center',
-      locationAr: 'جناح رجال الأعمال · مركز الكرامة للأعمال',
+      locationEn: 'Executive Business Hub · Emirates Business Center',
+      locationAr: 'جناح رجال الأعمال · مركز الإمارات للأعمال',
       badgeEn: 'Executive Business Hub',
       badgeAr: 'مركز رجال الأعمال',
     },
@@ -252,7 +252,7 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
-              {isAr ? 'جولة مصورة حقيقية في مركز الكرامة للأعمال' : 'Inside Karama Business Center & ESS'}
+              {isAr ? 'جولة مصورة حقيقية في مركز الإمارات للأعمال' : 'Inside Emirates Business Center & ESS'}
             </h1>
 
             <p className="mt-4 text-base sm:text-lg text-slate-600 leading-relaxed">
@@ -421,8 +421,8 @@ export const GalleryPage: React.FC<GalleryPageProps> = ({
               <div className="mt-6 flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-100">
                 <div className="text-xs text-slate-500">
                   {isAr
-                    ? 'مركز الكرامة للأعمال · الكرامة (بجوار بريد الكرامة)، دبي'
-                    : 'Karama Business Center · Al Karama (Next to Karama Post Office), Dubai'}
+                    ? 'مركز الإمارات للأعمال · الكرامة (بجوار بريد الكرامة)، دبي'
+                    : 'Emirates Business Center · Al Karama (Next to Karama Post Office), Dubai'}
                 </div>
                 <div className="flex items-center gap-3">
                   <button

@@ -23,14 +23,12 @@ export function getLocalBusinessSchema() {
   return {
     '@type': 'LocalBusiness',
     '@id': `${CANONICAL_BASE}/#organization`,
-    name: 'Karama Medical and Fitness Center',
+    name: 'Karama Medical Fitness Center',
     alternateName: [
       'Karama Medical Center',
       'Karama Medical Fitness Express service Center - KMFC',
       'KMFC',
-      'Karama Business Center',
-      'KBC',
-      'Karama Business Center Dubai',
+      'Emirates Business Center',
       'Emirates Secretarial Services',
       'ESS',
     ],

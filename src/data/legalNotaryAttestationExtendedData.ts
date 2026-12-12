@@ -10,9 +10,9 @@ export const LEGAL_DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = 
   attestation: {
     heroImage: heroCenterImage,
     aboutStoryEn:
-      'Atlas Attestation at Karama Business Center (KBC) is Dubai’s authoritative diplomatic legalization and Ministry of Foreign Affairs (MOFA) liaison desk. Operating in direct coordination with UAE MOFAIC, the UAE Ministry of Justice (MOJ), the Ministry of Education (MoE), and 119+ foreign embassies and consulates worldwide, we manage the entire end-to-end authentication chain for personal vital records, university degrees, and corporate commercial instruments. With transparent official tariffs—AED 200 for personal MOFA stamps, AED 1,200 for commercial MOFA ratifications, AED 110 for Ministry of Justice attestations, and AED 38 per page for sworn legal translation—plus complimentary insured doorstep collection and delivery across Dubai, Atlas Attestation ensures 100% legal acceptance across all UAE ministries, courts, and banks.',
+      'Atlas Attestation at Emirates Business Center is Dubai’s authoritative diplomatic legalization and Ministry of Foreign Affairs (MOFA) liaison desk. Operating in direct coordination with UAE MOFAIC, the UAE Ministry of Justice (MOJ), the Ministry of Education (MoE), and 119+ foreign embassies and consulates worldwide, we manage the entire end-to-end authentication chain for personal vital records, university degrees, and corporate commercial instruments. With transparent official tariffs—AED 200 for personal MOFA stamps, AED 1,200 for commercial MOFA ratifications, AED 110 for Ministry of Justice attestations, and AED 38 per page for sworn legal translation—plus complimentary insured doorstep collection and delivery across Dubai, Atlas Attestation ensures 100% legal acceptance across all UAE ministries, courts, and banks.',
     aboutStoryAr:
-      'يمثل قسم "أطلس لتصديق المستندات" (Atlas Attestation) في مركز الكرامة للأعمال (KBC) الوجهة المعتمدة الأولى في دبي للتصديقات الدبلوماسية وتوثيقات وزارة الخارجية (MOFA). ومن خلال الربط المباشر مع وزارة الخارجية الإماراتية، ووزارة العدل، ووزارة التربية والتعليم، وأكثر من 119 سفارة وقنصلية حول العالم، نتولى سلسلة التصديق القانونية المتكاملة للوثائق الشخصية والشهادات الجامعية والمستندات التجارية. وبفضل شفافية الرسوم الرسمية المعتمدة (200 درهم لتصديق الخارجية الشخصي، 1,200 درهم للتجاري، 110 دراهم لوزارة العدل، و38 درهماً للصفحة للترجمة القانونية المحلفة) مع خدمة الاستلام والتوصيل المجاني المؤمن في كافة أنحاء دبي، نضمن قبول مستنداتكم بنسبة 100% لدى كافة الوزارات والمحاكم والبنوك.',
+      'يمثل قسم "أطلس لتصديق المستندات" (Atlas Attestation) في مركز الإمارات للأعمال الوجهة المعتمدة الأولى في دبي للتصديقات الدبلوماسية وتوثيقات وزارة الخارجية (MOFA). ومن خلال الربط المباشر مع وزارة الخارجية الإماراتية، ووزارة العدل، ووزارة التربية والتعليم، وأكثر من 119 سفارة وقنصلية حول العالم، نتولى سلسلة التصديق القانونية المتكاملة للوثائق الشخصية والشهادات الجامعية والمستندات التجارية. وبفضل شفافية الرسوم الرسمية المعتمدة (200 درهم لتصديق الخارجية الشخصي، 1,200 درهم للتجاري، 110 دراهم لوزارة العدل، و38 درهماً للصفحة للترجمة القانونية المحلفة) مع خدمة الاستلام والتوصيل المجاني المؤمن في كافة أنحاء دبي، نضمن قبول مستنداتكم بنسبة 100% لدى كافة الوزارات والمحاكم والبنوك.',
     mandateEn:
       'Authorized end-to-end coordination of UAE Ministry of Foreign Affairs (MOFA) attestations, Ministry of Justice ratifications, global Hague Apostille certifications, 119+ foreign embassy legalizations, Ministry of Education degree equivalencies, and Dubai Police clearance certificates.',
     mandateAr:
@@ -84,16 +84,16 @@ export const LEGAL_DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = 
         commentAr: 'أنجز فريق أطلس تصديق شهادتي الطبية البريطانية من الخارجية والسفارة بلندن ووزارة الخارجية والتربية والتعليم بدبي في وقت قياسي مع استلام وتوصيل مجاني.',
       },
     ],
-    contactDeskEn: 'Atlas Attestation & MOFA Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب أطلس لتصديق المستندات والخارجية: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Atlas Attestation & MOFA Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب أطلس لتصديق المستندات والخارجية: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   notary: {
     heroImage: vipMajlisImage,
     aboutStoryEn:
-      'The Notary Public & Dubai Courts Liaison Department at Karama Business Center (KBC) provides bilingual legal drafting, remote video-call e-notarization, judicial case registration, and Non-Muslim Family Will execution under the direct framework of Dubai Courts and the UAE Ministry of Justice. Whether you need an urgent General or Special Power of Attorney (POA) for property conveyancing, a corporate Memorandum of Association (MOA) or share transfer addendum, a statutory declaration, or representation for a Labour, Civil, or Rental Dispute claim, our licensed legal consultants draft watertight Arabic-English instruments that pass judicial scrutiny on the first submission.',
+      'The Notary Public & Dubai Courts Liaison Department at Emirates Business Center provides bilingual legal drafting, remote video-call e-notarization, judicial case registration, and Non-Muslim Family Will execution under the direct framework of Dubai Courts and the UAE Ministry of Justice. Whether you need an urgent General or Special Power of Attorney (POA) for property conveyancing, a corporate Memorandum of Association (MOA) or share transfer addendum, a statutory declaration, or representation for a Labour, Civil, or Rental Dispute claim, our licensed legal consultants draft watertight Arabic-English instruments that pass judicial scrutiny on the first submission.',
     aboutStoryAr:
-      'يقدم قسم الكاتب العدل ومحاكم دبي في مركز الكرامة للأعمال (KBC) خدمات الصياغة القانونية ثنائية اللغة، والتوثيق العدلي الإلكتروني عن بُعد عبر الاتصال المرئي، وقيد الدعاوى القضائية، وتسجيل وصايا غير المسلمين وفق الأنظمة المعتمدة لمحاكم دبي ووزارة العدل. سواء كنت بحاجة إلى وكالة عامة أو خاصة عاجلة لبيع العقارات أو المركبات، أو توثيق عقد تأسيس شركة أو ملحق تنازل عن حصص، أو إقرار عدلي مشفوع باليمين، أو تسجيل دعوى عمالية أو مدنية أو إيجارية، يتولى مستشارونا القانونيون إعداد عقود ومذكرات محكمة باللغتين العربية والإنجليزية تُعتمد من أول تقديم.',
+      'يقدم قسم الكاتب العدل ومحاكم دبي في مركز الإمارات للأعمال خدمات الصياغة القانونية ثنائية اللغة، والتوثيق العدلي الإلكتروني عن بُعد عبر الاتصال المرئي، وقيد الدعاوى القضائية، وتسجيل وصايا غير المسلمين وفق الأنظمة المعتمدة لمحاكم دبي ووزارة العدل. سواء كنت بحاجة إلى وكالة عامة أو خاصة عاجلة لبيع العقارات أو المركبات، أو توثيق عقد تأسيس شركة أو ملحق تنازل عن حصص، أو إقرار عدلي مشفوع باليمين، أو تسجيل دعوى عمالية أو مدنية أو إيجارية، يتولى مستشارونا القانونيون إعداد عقود ومذكرات محكمة باللغتين العربية والإنجليزية تُعتمد من أول تقديم.',
     mandateEn:
       'Authorized legal drafting and coordination for Dubai Courts E-Notary Powers of Attorney (POA), Corporate MOAs and Addendums, Legal Declarations, Labour/Civil/Commercial Court Case filings, and Non-Muslim Family Wills.',
     mandateAr:
@@ -146,7 +146,7 @@ export const LEGAL_DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = 
     ],
     faqs: [
       {
-        questionEn: 'Can I notarize a Power of Attorney at Karama Business Center if the principal is currently outside the UAE?',
+        questionEn: 'Can I notarize a Power of Attorney at Emirates Business Center if the principal is currently outside the UAE?',
         questionAr: 'هل يمكن توثيق وكالة قانونية إذا كان الموكل متواجداً خارج دولة الإمارات؟',
         answerEn: 'Yes! As long as the principal has an active verified UAE Pass account or valid passport for Dubai Courts remote video-conferencing, we can draft and notarize the POA 100% online from anywhere in the world.',
         answerAr: 'نعم بالتأكيد! طالما يمتلك الموكل حساب هوية رقمية (UAE Pass) مفعل أو جواز سفر ساري لإجراء المقابلة المرئية عن بُعد مع كاتب عدل محاكم دبي، يمكننا صياغة وتوثيق الوكالة إلكترونياً من أي مكان في العالم.',
@@ -161,20 +161,20 @@ export const LEGAL_DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = 
         companyAr: 'روستوفا العقارية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Drafted and notarized my Special Property POA for Dubai Land Department conveyancing in under 3 hours at Karama Business Center. The bilingual text passed DLD Trustee review without a single edit.',
-        commentAr: 'تمت صياغة وتوثيق وكالة بيع عقار خاصة لدائرة الأراضي والأملاك في أقل من 3 ساعات بمركز الكرامة للأعمال. قُبلت الوكالة لدى أمين التسجيل العقاري فوراً دون أي ملاحظة.',
+        commentEn: 'Drafted and notarized my Special Property POA for Dubai Land Department conveyancing in under 3 hours at Emirates Business Center. The bilingual text passed DLD Trustee review without a single edit.',
+        commentAr: 'تمت صياغة وتوثيق وكالة بيع عقار خاصة لدائرة الأراضي والأملاك في أقل من 3 ساعات بمركز الإمارات للأعمال. قُبلت الوكالة لدى أمين التسجيل العقاري فوراً دون أي ملاحظة.',
       },
     ],
-    contactDeskEn: 'Notary & Dubai Courts Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب الكاتب العدل ومحاكم دبي: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Notary & Dubai Courts Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب الكاتب العدل ومحاكم دبي: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   typing: {
     heroImage: smartDeskImage,
     aboutStoryEn:
-      'The Certified Legal Translation & Professional Government Typing Department at Karama Business Center (KBC) is the backbone of ministerial documentation in Dubai. Staffed by translators licensed by the UAE Ministry of Justice (MOJ) across 30+ global languages and veteran Arabic/English legal typists, we produce court-ready translations (at the official AED 38 per page tariff), official Arabic petitions and humanitarian mercy appeals, corporate board resolutions, NOC letters, Golden Visa nomination dossiers, and embassy attestation dockets with 100% formatting compliance.',
+      'The Certified Legal Translation & Professional Government Typing Department at Emirates Business Center is the backbone of ministerial documentation in Dubai. Staffed by translators licensed by the UAE Ministry of Justice (MOJ) across 30+ global languages and veteran Arabic/English legal typists, we produce court-ready translations (at the official AED 38 per page tariff), official Arabic petitions and humanitarian mercy appeals, corporate board resolutions, NOC letters, Golden Visa nomination dossiers, and embassy attestation dockets with 100% formatting compliance.',
     aboutStoryAr:
-      'يُعد قسم الترجمة القانونية المعتمدة والطباعة الحكومية المتخصصة في مركز الكرامة للأعمال (KBC) الركيزة الأساسية لتجهيز الوثائق الرسمية في دبي. ويضم القسم نخبة من المترجمين القانونيين المحلفين المرخصين من وزارة العدل الإماراتية لأكثر من 30 لغة عالمية، إلى جانب خطاطين وكتّاب عرائض ذوي خبرة طويلة في صياغة المذكرات والالتماسات الحكومية باللغة العربية الفصحى، وقرارات مجالس الإدارة، وخطابات عدم الممانعة، وملفات ترشيح الإقامة الذهبية، واستمارات التصديق القنصلي بتعرفة رسمية تبدأ من 38 درهماً لصفحة الترجمة القانونية.',
+      'يُعد قسم الترجمة القانونية المعتمدة والطباعة الحكومية المتخصصة في مركز الإمارات للأعمال الركيزة الأساسية لتجهيز الوثائق الرسمية في دبي. ويضم القسم نخبة من المترجمين القانونيين المحلفين المرخصين من وزارة العدل الإماراتية لأكثر من 30 لغة عالمية، إلى جانب خطاطين وكتّاب عرائض ذوي خبرة طويلة في صياغة المذكرات والالتماسات الحكومية باللغة العربية الفصحى، وقرارات مجالس الإدارة، وخطابات عدم الممانعة، وملفات ترشيح الإقامة الذهبية، واستمارات التصديق القنصلي بتعرفة رسمية تبدأ من 38 درهماً لصفحة الترجمة القانونية.',
     mandateEn:
       'Ministry of Justice (MOJ) sworn legal translation across 30+ languages, official Arabic/English government NOC and petition drafting, corporate PRO resolution typing, and embassy attestation docket preparation.',
     mandateAr:
@@ -246,8 +246,8 @@ export const LEGAL_DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = 
         commentAr: 'ترجموا 28 صفحة من النظام الأساسي لشركتنا بالفرنسية إلى العربية القانونية المعتمدة من وزارة العدل خلال 4 ساعات فقط بسعر 38 درهماً للصفحة، وقبلها الكاتب العدل فوراً.',
       },
     ],
-    contactDeskEn: 'Legal Translation & Typing Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب الترجمة القانونية والطباعة الحكومية: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Legal Translation & Typing Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب الترجمة القانونية والطباعة الحكومية: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 };
 
@@ -257,9 +257,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   // ============================================================================
   'atlas-mofa-attestation': {
     detailedOverviewEn:
-      'UAE Ministry of Foreign Affairs (MOFA) Attestation—accompanied where required by UAE Ministry of Justice (MOJ) ratification—is the mandatory final legal authentication step for any document to be recognized by UAE government departments, courts, banks, or employers. Whether you are presenting a foreign university degree for a skilled work permit or Golden Visa, a marriage or birth certificate for family residency sponsorship, or a commercial Power of Attorney and Certificate of Incorporation for DET licensing or corporate bank account opening, MOFA verifies the authenticity of the preceding UAE Embassy or local authority seal and affixes a cryptographic QR-coded digital certification stamp. At Atlas Attestation inside Karama Business Center (KBC), we process MOFA attestations at the exact official government schedule: AED 200 for Personal Certificates (degrees, birth, marriage, police clearance, medical reports), AED 1,200 for Commercial Documents (MOAs, corporate POAs, board resolutions, trade licenses, invoices), and AED 110 for Ministry of Justice translator/notary signature ratifications, with complimentary insured doorstep pickup and return across Dubai.',
+      'UAE Ministry of Foreign Affairs (MOFA) Attestation—accompanied where required by UAE Ministry of Justice (MOJ) ratification—is the mandatory final legal authentication step for any document to be recognized by UAE government departments, courts, banks, or employers. Whether you are presenting a foreign university degree for a skilled work permit or Golden Visa, a marriage or birth certificate for family residency sponsorship, or a commercial Power of Attorney and Certificate of Incorporation for DET licensing or corporate bank account opening, MOFA verifies the authenticity of the preceding UAE Embassy or local authority seal and affixes a cryptographic QR-coded digital certification stamp. At Atlas Attestation inside Emirates Business Center, we process MOFA attestations at the exact official government schedule: AED 200 for Personal Certificates (degrees, birth, marriage, police clearance, medical reports), AED 1,200 for Commercial Documents (MOAs, corporate POAs, board resolutions, trade licenses, invoices), and AED 110 for Ministry of Justice translator/notary signature ratifications, with complimentary insured doorstep pickup and return across Dubai.',
     detailedOverviewAr:
-      'يُعد تصديق وزارة الخارجية الإماراتية (MOFA)—مقترناً عند الاقتضاء بتصديق وزارة العدل (MOJ)—الخطوة النهائية الإلزامية لمنح أي مستند الحجية القانونية الكاملة أمام الدوائر الحكومية والمحاكم والبنوك وجهات العمل في دولة الإمارات. سواء كنت تقدم شهادة جامعية أجنبية لاستخراج تصريح عمل مهاري أو إقامة ذهبية، أو عقد زواج وشهادة ميلاد لكفالة الأسرة، أو وكالة تجارية وشهادة تأسيس شركة لفتح حساب بنكي أو رخصة في اقتصادية دبي، فإن وزارة الخارجية تتحقق من صحة ختم سفارة الإمارات أو الجهة المحلية السابقة وتضع الختم الرقمي الرسمي المزود برمز الاستجابة السريعة (QR). وفي مكتب "أطلس لتصديق المستندات" بمركز الكرامة للأعمال (KBC)، ننجز تصديقات الخارجية بالتعرفة الحكومية الرسمية الدقيقة: 200 درهم للمستندات الشخصية، و1,200 درهم للمستندات والعقود التجارية، و110 دراهم لتصديق وزارة العدل، مع خدمة استلام وتوصيل مجانية ومؤمنة لباب منزلك أو مكتبك في دبي.',
+      'يُعد تصديق وزارة الخارجية الإماراتية (MOFA)—مقترناً عند الاقتضاء بتصديق وزارة العدل (MOJ)—الخطوة النهائية الإلزامية لمنح أي مستند الحجية القانونية الكاملة أمام الدوائر الحكومية والمحاكم والبنوك وجهات العمل في دولة الإمارات. سواء كنت تقدم شهادة جامعية أجنبية لاستخراج تصريح عمل مهاري أو إقامة ذهبية، أو عقد زواج وشهادة ميلاد لكفالة الأسرة، أو وكالة تجارية وشهادة تأسيس شركة لفتح حساب بنكي أو رخصة في اقتصادية دبي، فإن وزارة الخارجية تتحقق من صحة ختم سفارة الإمارات أو الجهة المحلية السابقة وتضع الختم الرقمي الرسمي المزود برمز الاستجابة السريعة (QR). وفي مكتب "أطلس لتصديق المستندات" بمركز الإمارات للأعمال، ننجز تصديقات الخارجية بالتعرفة الحكومية الرسمية الدقيقة: 200 درهم للمستندات الشخصية، و1,200 درهم للمستندات والعقود التجارية، و110 دراهم لتصديق وزارة العدل، مع خدمة استلام وتوصيل مجانية ومؤمنة لباب منزلك أو مكتبك في دبي.',
     legalFrameworkEn:
       'Regulated under UAE Federal Cabinet Resolutions governing Ministry of Foreign Affairs (MOFAIC) consular legalization tariffs and UAE Ministry of Justice authentication protocols (2026 Schedule).',
     legalFrameworkAr:
@@ -329,8 +329,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'كلاود سكيل للتكنولوجيا',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Got my B.Tech degree and marriage certificate stamped by UAE MOFA and translated into legal Arabic in 24 hours at Karama Business Center. Official AED 200 MOFA receipts provided!',
-        commentAr: 'صدقت شهادة البكالوريوس وعقد الزواج من وزارة الخارجية مع الترجمة القانونية خلال 24 ساعة في مركز الكرامة للأعمال، مع استلام إيصالات الخارجية الرسمية بقيمة 200 درهم.',
+        commentEn: 'Got my B.Tech degree and marriage certificate stamped by UAE MOFA and translated into legal Arabic in 24 hours at Emirates Business Center. Official AED 200 MOFA receipts provided!',
+        commentAr: 'صدقت شهادة البكالوريوس وعقد الزواج من وزارة الخارجية مع الترجمة القانونية خلال 24 ساعة في مركز الإمارات للأعمال، مع استلام إيصالات الخارجية الرسمية بقيمة 200 درهم.',
       },
     ],
     targetKeywords: {
@@ -352,9 +352,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'atlas-embassy-consulate-legalization': {
     detailedOverviewEn:
-      'Global Embassy & Consulate Legalization at Atlas Attestation (Karama Business Center) eliminates the need for expatriates and corporate directors to travel back to their home country when their original certificates lack home-country Ministry of Foreign Affairs or UAE Embassy stamps. Operating an insured diplomatic courier network across 119+ countries—including the United Kingdom, United States, India, Canada, Australia, Germany, France, Italy, Spain, Russia, China, Pakistan, the Philippines, Egypt, Jordan, Lebanon, and South Africa—we manage the entire international authentication chain. We also coordinate direct in-country consular attestations at foreign Consulates General located in Dubai and Embassies in Abu Dhabi, followed immediately by UAE MOFA ratification.',
+      'Global Embassy & Consulate Legalization at Atlas Attestation (Emirates Business Center) eliminates the need for expatriates and corporate directors to travel back to their home country when their original certificates lack home-country Ministry of Foreign Affairs or UAE Embassy stamps. Operating an insured diplomatic courier network across 119+ countries—including the United Kingdom, United States, India, Canada, Australia, Germany, France, Italy, Spain, Russia, China, Pakistan, the Philippines, Egypt, Jordan, Lebanon, and South Africa—we manage the entire international authentication chain. We also coordinate direct in-country consular attestations at foreign Consulates General located in Dubai and Embassies in Abu Dhabi, followed immediately by UAE MOFA ratification.',
     detailedOverviewAr:
-      'تُغني خدمة "تصديق السفارات والقنصليات الدولية حول العالم" لدى مكتب أطلس لتصديق المستندات في مركز الكرامة للأعمال (KBC) المقيمين وأصحاب الشركات عن عناء السفر إلى بلدانهم الأصلية عند عدم وجود أختام خارجية بلد المنشأ أو سفارة دولة الإمارات على شهاداتهم الأصلية. ومن خلال شبكة شحن دبلوماسية مؤمنة تغطي أكثر من 119 دولة حول العالم—بما في ذلك بريطانيا، الولايات المتحدة، الهند، كندا، أستراليا، ألمانيا، فرنسا، إيطاليا، إسبانيا، روسيا، الصين، باكستان، الفلبين، مصر، الأردن، ولبنان—نتولى سلسلة التصديق الدولية كاملة من بلد الإصدار وحتى ختم وزارة الخارجية الإماراتية في دبي، بالإضافة إلى إنجاز التصديقات القنصلية لدى القنصليات العامة بدبي والسفارات في أبوظبي.',
+      'تُغني خدمة "تصديق السفارات والقنصليات الدولية حول العالم" لدى مكتب أطلس لتصديق المستندات في مركز الإمارات للأعمال المقيمين وأصحاب الشركات عن عناء السفر إلى بلدانهم الأصلية عند عدم وجود أختام خارجية بلد المنشأ أو سفارة دولة الإمارات على شهاداتهم الأصلية. ومن خلال شبكة شحن دبلوماسية مؤمنة تغطي أكثر من 119 دولة حول العالم—بما في ذلك بريطانيا، الولايات المتحدة، الهند، كندا، أستراليا، ألمانيا، فرنسا، إيطاليا، إسبانيا، روسيا، الصين، باكستان، الفلبين، مصر، الأردن، ولبنان—نتولى سلسلة التصديق الدولية كاملة من بلد الإصدار وحتى ختم وزارة الخارجية الإماراتية في دبي، بالإضافة إلى إنجاز التصديقات القنصلية لدى القنصليات العامة بدبي والسفارات في أبوظبي.',
     legalFrameworkEn:
       'Executed under Vienna Convention on Consular Relations protocols and bilateral diplomatic legalization treaties between the UAE and 119+ sovereign nations.',
     legalFrameworkAr:
@@ -416,8 +416,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'مجموعة ألبيون التعليمية دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We use Atlas Attestation at Karama Business Center for all our newly hired British, American, and South African teachers. Door-to-door global embassy and MOFA legalization without a single lost document.',
-        commentAr: 'نعتمد على مكتب أطلس بمركز الكرامة للأعمال لتصديق شهادات جميع المعلمين الجدد من بريطانيا وأمريكا وجنوب أفريقيا. خدمة شاملة من الباب للباب بأمان تام.',
+        commentEn: 'We use Atlas Attestation at Emirates Business Center for all our newly hired British, American, and South African teachers. Door-to-door global embassy and MOFA legalization without a single lost document.',
+        commentAr: 'نعتمد على مكتب أطلس بمركز الإمارات للأعمال لتصديق شهادات جميع المعلمين الجدد من بريطانيا وأمريكا وجنوب أفريقيا. خدمة شاملة من الباب للباب بأمان تام.',
       },
     ],
     targetKeywords: {
@@ -439,9 +439,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'atlas-apostille-global-certification': {
     detailedOverviewEn:
-      'Hague Convention Apostille Certification is the international standard for authenticating public documents (university diplomas, birth and marriage records, police clearance certificates, powers of attorney, and corporate registries) for use across the 125+ member nations of the 1961 Hague Apostille Convention—including the United Kingdom, United States, European Union member states, Australia, New Zealand, India, Canada, Russia, China, and Saudi Arabia. Furthermore, when a Hague-apostilled document is brought into the United Arab Emirates (which requires bilateral consular legalization in addition to the Apostille), Atlas Attestation at Karama Business Center coordinates both the origin-country Apostille certificate and the subsequent UAE Embassy & UAE MOFA stamps so your document is valid both globally and inside Dubai.',
+      'Hague Convention Apostille Certification is the international standard for authenticating public documents (university diplomas, birth and marriage records, police clearance certificates, powers of attorney, and corporate registries) for use across the 125+ member nations of the 1961 Hague Apostille Convention—including the United Kingdom, United States, European Union member states, Australia, New Zealand, India, Canada, Russia, China, and Saudi Arabia. Furthermore, when a Hague-apostilled document is brought into the United Arab Emirates (which requires bilateral consular legalization in addition to the Apostille), Atlas Attestation at Emirates Business Center coordinates both the origin-country Apostille certificate and the subsequent UAE Embassy & UAE MOFA stamps so your document is valid both globally and inside Dubai.',
     detailedOverviewAr:
-      'تُعد شهادة "الأبوستيل" (Apostille) بموجب اتفاقية لاهاي لعام 1961 المعيار الدولي الموحد لتوثيق المحررات العامة (الشهادات الجامعية، عقود الزواج والميلاد، شهادات حسن السيرة، الوكالات، والسجلات التجارية) لاستخدامها عبر أكثر من 125 دولة عضو في الاتفاقية—بما في ذلك بريطانيا، الولايات المتحدة، دول الاتحاد الأوروبي، أستراليا، الهند، كندا، روسيا، الصين، والمملكة العربية السعودية. وعند تقديم مستند حاصل على الأبوستيل لاستخدامه داخل دولة الإمارات، يتولى مكتب "أطلس لتصديق المستندات" بمركز الكرامة للأعمال استخراج ختم الأبوستيل من بلد المنشأ واستكمال تصديق سفارة الإمارات ووزارة الخارجية الإماراتية (MOFA) ليصبح المستند معتمداً دولياً وداخلياً في آن واحد.',
+      'تُعد شهادة "الأبوستيل" (Apostille) بموجب اتفاقية لاهاي لعام 1961 المعيار الدولي الموحد لتوثيق المحررات العامة (الشهادات الجامعية، عقود الزواج والميلاد، شهادات حسن السيرة، الوكالات، والسجلات التجارية) لاستخدامها عبر أكثر من 125 دولة عضو في الاتفاقية—بما في ذلك بريطانيا، الولايات المتحدة، دول الاتحاد الأوروبي، أستراليا، الهند، كندا، روسيا، الصين، والمملكة العربية السعودية. وعند تقديم مستند حاصل على الأبوستيل لاستخدامه داخل دولة الإمارات، يتولى مكتب "أطلس لتصديق المستندات" بمركز الإمارات للأعمال استخراج ختم الأبوستيل من بلد المنشأ واستكمال تصديق سفارة الإمارات ووزارة الخارجية الإماراتية (MOFA) ليصبح المستند معتمداً دولياً وداخلياً في آن واحد.',
     legalFrameworkEn:
       'Processed in accordance with the Hague Convention of 5 October 1961 Abolishing the Requirement of Legalisation for Foreign Public Documents and UAE MOFAIC consular directives.',
     legalFrameworkAr:
@@ -526,9 +526,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'atlas-degree-education-equivalency': {
     detailedOverviewEn:
-      'University Degree Attestation & UAE Ministry of Education (MoE) Equivalency is mandatory for professionals applying for the 10-Year UAE Golden Visa (Skilled Professionals category), MoHRE Level 1–3 skilled employment work permits, teacher and professor licensing (KHDA / ADEK), medical/engineering licensing, and postgraduate university admissions inside the UAE. At Atlas Attestation in Karama Business Center, we handle both phases of academic recognition: (1) full diplomatic attestation of your Bachelor’s, Master’s, PhD, or Diploma certificate through the issuing country’s Education/Foreign Ministry, UAE Embassy, and UAE MOFA (AED 200) + MOJ Arabic translation (AED 38/page); and (2) Primary Source Verification (DataFlow / Qualification Check) and formal Certificate of Equivalency issuance through the UAE Ministry of Education portal.',
+      'University Degree Attestation & UAE Ministry of Education (MoE) Equivalency is mandatory for professionals applying for the 10-Year UAE Golden Visa (Skilled Professionals category), MoHRE Level 1–3 skilled employment work permits, teacher and professor licensing (KHDA / ADEK), medical/engineering licensing, and postgraduate university admissions inside the UAE. At Atlas Attestation in Emirates Business Center, we handle both phases of academic recognition: (1) full diplomatic attestation of your Bachelor’s, Master’s, PhD, or Diploma certificate through the issuing country’s Education/Foreign Ministry, UAE Embassy, and UAE MOFA (AED 200) + MOJ Arabic translation (AED 38/page); and (2) Primary Source Verification (DataFlow / Qualification Check) and formal Certificate of Equivalency issuance through the UAE Ministry of Education portal.',
     detailedOverviewAr:
-      'تُعد خدمة "تصديق الشهادات الجامعية ومعادلتها لدى وزارة التربية والتعليم الإماراتية (MoE)" متطلباً إلزامياً للمهنيين المتقدمين للحصول على الإقامة الذهبية لمدة 10 سنوات (فئة الاختصاصيين والمهنيين)، وتصاريح العمل المهارية (المستويات 1 إلى 3) لدى وزارة الموارد البشرية، وتراخيص المعلمين والأكاديميين (هيئة المعرفة KHDA)، وتراخيص الأطباء والمهندسين، والقبول في الدراسات العليا داخل الدولة. وفي مكتب أطلس بمركز الكرامة للأعمال، ننجز المرحلتين بالكامل: (1) التصديق الدبلوماسي الكامل لشهادات البكالوريوس والماجستير والدكتوراه والدبلوم من بلد المنشأ وسفارة الإمارات ووزارة الخارجية (200 درهم) والترجمة القانونية (38 درهماً/صفحة)، و(2) التحقق من صحة المصدر الأصلي (DataFlow) وإصدار شهادة المعادلة الرسمية من وزارة التربية والتعليم.',
+      'تُعد خدمة "تصديق الشهادات الجامعية ومعادلتها لدى وزارة التربية والتعليم الإماراتية (MoE)" متطلباً إلزامياً للمهنيين المتقدمين للحصول على الإقامة الذهبية لمدة 10 سنوات (فئة الاختصاصيين والمهنيين)، وتصاريح العمل المهارية (المستويات 1 إلى 3) لدى وزارة الموارد البشرية، وتراخيص المعلمين والأكاديميين (هيئة المعرفة KHDA)، وتراخيص الأطباء والمهندسين، والقبول في الدراسات العليا داخل الدولة. وفي مكتب أطلس بمركز الإمارات للأعمال، ننجز المرحلتين بالكامل: (1) التصديق الدبلوماسي الكامل لشهادات البكالوريوس والماجستير والدكتوراه والدبلوم من بلد المنشأ وسفارة الإمارات ووزارة الخارجية (200 درهم) والترجمة القانونية (38 درهماً/صفحة)، و(2) التحقق من صحة المصدر الأصلي (DataFlow) وإصدار شهادة المعادلة الرسمية من وزارة التربية والتعليم.',
     legalFrameworkEn:
       'Governed by UAE Ministry of Education (MoE) Higher Education Qualification Recognition Standards, ICP Golden Visa Resolution rules, and MoHRE Skilled Worker Classification directives.',
     legalFrameworkAr:
@@ -615,9 +615,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'atlas-marriage-birth-personal-attestation': {
     detailedOverviewEn:
-      'Marriage & Birth Certificate Legalization is the foundational requirement for sponsoring your spouse, newborn babies, children, or parents under a Dubai family residency visa at GDRFA Amer Centers, as well as for registering newborn passports, claiming maternity insurance benefits, and processing family inheritance or court matters. At Atlas Attestation in Karama Business Center (KBC), we provide a complete one-stop family document legalization package: origin-country Foreign Ministry and UAE Embassy legalization (if not yet stamped), UAE Ministry of Foreign Affairs (MOFA) attestation at the official AED 200 personal rate, and UAE Ministry of Justice (MOJ) sworn Arabic translation at AED 38 per page—connected directly to our adjacent Amer Family Visa counter.',
+      'Marriage & Birth Certificate Legalization is the foundational requirement for sponsoring your spouse, newborn babies, children, or parents under a Dubai family residency visa at GDRFA Amer Centers, as well as for registering newborn passports, claiming maternity insurance benefits, and processing family inheritance or court matters. At Atlas Attestation in Emirates Business Center, we provide a complete one-stop family document legalization package: origin-country Foreign Ministry and UAE Embassy legalization (if not yet stamped), UAE Ministry of Foreign Affairs (MOFA) attestation at the official AED 200 personal rate, and UAE Ministry of Justice (MOJ) sworn Arabic translation at AED 38 per page—connected directly to our adjacent Amer Family Visa counter.',
     detailedOverviewAr:
-      'يُعد تصديق عقود الزواج وشهادات الميلاد والوثائق الشخصية المتطلب الأساسي لكفالة الزوجة والأطفال والمواليد الجدد والوالدين على إقامة الأسرة في مراكز آمر (إقامة دبي)، فضلاً عن استخراج جوازات سفر المواليد، ومطالبات التأمين الصحي، وإجراءات الأحوال الشخصية والميراث. وفي مكتب "أطلس لتصديق المستندات" بمركز الكرامة للأعمال (KBC)، نقدم باقة متكاملة لتصديق وثائق الأسرة تحت سقف واحد: تصديق خارجية بلد المنشأ وسفارة الإمارات (إن لم تكن مختومة مسبقاً)، وتصديق وزارة الخارجية الإماراتية (MOFA) بالرسم الشخصي الرسمي (200 درهم)، والترجمة القانونية المحلفة المعتمدة من وزارة العدل إلى اللغة العربية (38 درهماً للصفحة)، مع التحويل الفوري لكاونتر آمر المجاور لإصدار تأشيرة العائلة.',
+      'يُعد تصديق عقود الزواج وشهادات الميلاد والوثائق الشخصية المتطلب الأساسي لكفالة الزوجة والأطفال والمواليد الجدد والوالدين على إقامة الأسرة في مراكز آمر (إقامة دبي)، فضلاً عن استخراج جوازات سفر المواليد، ومطالبات التأمين الصحي، وإجراءات الأحوال الشخصية والميراث. وفي مكتب "أطلس لتصديق المستندات" بمركز الإمارات للأعمال، نقدم باقة متكاملة لتصديق وثائق الأسرة تحت سقف واحد: تصديق خارجية بلد المنشأ وسفارة الإمارات (إن لم تكن مختومة مسبقاً)، وتصديق وزارة الخارجية الإماراتية (MOFA) بالرسم الشخصي الرسمي (200 درهم)، والترجمة القانونية المحلفة المعتمدة من وزارة العدل إلى اللغة العربية (38 درهماً للصفحة)، مع التحويل الفوري لكاونتر آمر المجاور لإصدار تأشيرة العائلة.',
     legalFrameworkEn:
       'Mandated under GDRFA Dubai Family Sponsorship Regulations, ICP Federal Civil Status Directives, and UAE Ministry of Foreign Affairs Personal Document Attestation rules.',
     legalFrameworkAr:
@@ -681,8 +681,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'وسط مدينة دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Completed our newborn baby’s birth certificate MoHAP and MOFA attestation plus our marriage certificate attestation at Karama Business Center, then walked 10 steps to their Amer counter to stamp the baby’s residency visa!',
-        commentAr: 'أنجزنا تصديق شهادة ميلاد مولودنا الجديد من وزارة الصحة والخارجية وتصديق عقد الزواج في مركز الكرامة للأعمال، ثم انتقلنا لكاونتر آمر المجاور لتثبيت إقامة المولود في نفس الزيارة!',
+        commentEn: 'Completed our newborn baby’s birth certificate MoHAP and MOFA attestation plus our marriage certificate attestation at Emirates Business Center, then walked 10 steps to their Amer counter to stamp the baby’s residency visa!',
+        commentAr: 'أنجزنا تصديق شهادة ميلاد مولودنا الجديد من وزارة الصحة والخارجية وتصديق عقد الزواج في مركز الإمارات للأعمال، ثم انتقلنا لكاونتر آمر المجاور لتثبيت إقامة المولود في نفس الزيارة!',
       },
     ],
     targetKeywords: {
@@ -704,9 +704,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'atlas-police-clearance-good-conduct': {
     detailedOverviewEn:
-      'The UAE Police Clearance Certificate (officially titled the Good Conduct Certificate) issued by Dubai Police General Headquarters or the UAE Ministry of Interior (MOI) is an official government certification confirming that an individual has no criminal record during their residency in the United Arab Emirates. It is mandatory for international immigration and permanent residency applications (Canada Express Entry, Australia PR, UK, New Zealand, USA, Europe), golden visa categories, sensitive banking/government employment, and DET/Central Bank corporate licensing. At Atlas Attestation in Karama Business Center, we process both active UAE residents (using Emirates ID) and former UAE residents living abroad (including fingerprint card verification), followed by UAE MOFA attestation, Embassy legalization, and lawyer-certified True Copy authentication.',
+      'The UAE Police Clearance Certificate (officially titled the Good Conduct Certificate) issued by Dubai Police General Headquarters or the UAE Ministry of Interior (MOI) is an official government certification confirming that an individual has no criminal record during their residency in the United Arab Emirates. It is mandatory for international immigration and permanent residency applications (Canada Express Entry, Australia PR, UK, New Zealand, USA, Europe), golden visa categories, sensitive banking/government employment, and DET/Central Bank corporate licensing. At Atlas Attestation in Emirates Business Center, we process both active UAE residents (using Emirates ID) and former UAE residents living abroad (including fingerprint card verification), followed by UAE MOFA attestation, Embassy legalization, and lawyer-certified True Copy authentication.',
     detailedOverviewAr:
-      'تُعد شهادة بحث الحالة الجنائية في دولة الإمارات (المعروفة رسمياً بـ "شهادة حسن السيرة والسلوك") الصادرة عن القيادة العامة لشرطة دبي أو وزارة الداخلية (MOI) وثيقة رسمية تثبت خلو السجل الجنائي للفرد طوال فترة إقامته في الدولة. وتُطلب هذه الشهادة بشكل إلزامي لمعاملات الهجرة الدولية والإقامة الدائمة (كندا، أستراليا، بريطانيا، أمريكا، نيوزيلندا، وأوروبا)، والتوظيف في البنوك والجهات الحكومية الحساسة، وبعض التراخيص المهنية والتجارية. وفي مكتب أطلس بمركز الكرامة للأعمال، نستخرج الشهادة للمقيمين الحاليين (ببطاقة الهوية) وللمقيمين السابقين المتواجدين خارج الدولة (شاملة توثيق صحيفة البصمات)، مع استكمال تصديق وزارة الخارجية والسفارات وإصدار نسخ "صورة طبق الأصل" المعتمدة قانونياً.',
+      'تُعد شهادة بحث الحالة الجنائية في دولة الإمارات (المعروفة رسمياً بـ "شهادة حسن السيرة والسلوك") الصادرة عن القيادة العامة لشرطة دبي أو وزارة الداخلية (MOI) وثيقة رسمية تثبت خلو السجل الجنائي للفرد طوال فترة إقامته في الدولة. وتُطلب هذه الشهادة بشكل إلزامي لمعاملات الهجرة الدولية والإقامة الدائمة (كندا، أستراليا، بريطانيا، أمريكا، نيوزيلندا، وأوروبا)، والتوظيف في البنوك والجهات الحكومية الحساسة، وبعض التراخيص المهنية والتجارية. وفي مكتب أطلس بمركز الإمارات للأعمال، نستخرج الشهادة للمقيمين الحاليين (ببطاقة الهوية) وللمقيمين السابقين المتواجدين خارج الدولة (شاملة توثيق صحيفة البصمات)، مع استكمال تصديق وزارة الخارجية والسفارات وإصدار نسخ "صورة طبق الأصل" المعتمدة قانونياً.',
     legalFrameworkEn:
       'Issued under Federal Decree-Law No. 36 of 2022 Concerning the Rehabilitation of Offenders and Criminal Record Certificates, administered by Dubai Police and the UAE Ministry of Interior.',
     legalFrameworkAr:
@@ -768,8 +768,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'دبي مارينا',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Issued both our Dubai Police Good Conduct Certificates with MOFA attestation and certified passport True Copies in 24 hours at Karama Business Center. Saved our international relocation timeline!',
-        commentAr: 'استخرجنا شهادات حسن السيرة والسلوك من شرطة دبي مع تصديق الخارجية ونسخ جوازات السفر المعتمدة طبق الأصل خلال 24 ساعة في مركز الكرامة للأعمال.',
+        commentEn: 'Issued both our Dubai Police Good Conduct Certificates with MOFA attestation and certified passport True Copies in 24 hours at Emirates Business Center. Saved our international relocation timeline!',
+        commentAr: 'استخرجنا شهادات حسن السيرة والسلوك من شرطة دبي مع تصديق الخارجية ونسخ جوازات السفر المعتمدة طبق الأصل خلال 24 ساعة في مركز الإمارات للأعمال.',
       },
     ],
     targetKeywords: {
@@ -794,9 +794,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   // ============================================================================
   'notary-power-of-attorney-poa': {
     detailedOverviewEn:
-      'Power of Attorney (POA) Drafting & Dubai Courts E-Notarization empowers you to legally appoint a trusted representative (agent/attorney) to act on your behalf across real estate transactions, corporate management, banking, vehicle sales, litigation, or personal affairs in the United Arab Emirates. Under Dubai Land Department (DLD), RTA, and DET regulations, generic or poorly translated POAs are summarily rejected. At Karama Business Center (KBC), our legal consultants draft bespoke, clause-verified bilingual (Arabic/English) General and Special Powers of Attorney—and coordinate same-day digital video-call notarization with the Dubai Courts Notary Public—so you receive an official, QR-verifiable digital Notary Deed via UAE Pass without waiting in courthouse lines.',
+      'Power of Attorney (POA) Drafting & Dubai Courts E-Notarization empowers you to legally appoint a trusted representative (agent/attorney) to act on your behalf across real estate transactions, corporate management, banking, vehicle sales, litigation, or personal affairs in the United Arab Emirates. Under Dubai Land Department (DLD), RTA, and DET regulations, generic or poorly translated POAs are summarily rejected. At Emirates Business Center, our legal consultants draft bespoke, clause-verified bilingual (Arabic/English) General and Special Powers of Attorney—and coordinate same-day digital video-call notarization with the Dubai Courts Notary Public—so you receive an official, QR-verifiable digital Notary Deed via UAE Pass without waiting in courthouse lines.',
     detailedOverviewAr:
-      'تتيح لك خدمة "صياغة وتوثيق الوكالات القانونية العامة والخاصة لدى الكاتب العدل بمحاكم دبي" تفويض وكيل قانوني موثوق لتمثيلك رسمياً في معاملات بيع وإدارة العقارات، أو إدارة الشركات وتوقيع العقود، أو المعاملات المصرفية، أو بيع المركبات، أو التمثيل القضائي ومتابعة الدوائر الحكومية في دولة الإمارات. ونظراً لأن دائرة الأراضي والأملاك (DLD) وهيئة الطرق (RTA) واقتصادية دبي ترفض الصيغ العامة غير الدقيقة، يتولى المستشارون القانونيون في مركز الكرامة للأعمال (KBC) صياغة وكالات ثنائية اللغة (عربي/إنجليزي) مستوفية لكافة البنود الإلزامية، مع تنسيق جلسة التوثيق الرقمي الفوري عبر الاتصال المرئي مع كاتب عدل محاكم دبي في نفس اليوم لإصدار سند الوكالة الرسمي المزود برمز QR.',
+      'تتيح لك خدمة "صياغة وتوثيق الوكالات القانونية العامة والخاصة لدى الكاتب العدل بمحاكم دبي" تفويض وكيل قانوني موثوق لتمثيلك رسمياً في معاملات بيع وإدارة العقارات، أو إدارة الشركات وتوقيع العقود، أو المعاملات المصرفية، أو بيع المركبات، أو التمثيل القضائي ومتابعة الدوائر الحكومية في دولة الإمارات. ونظراً لأن دائرة الأراضي والأملاك (DLD) وهيئة الطرق (RTA) واقتصادية دبي ترفض الصيغ العامة غير الدقيقة، يتولى المستشارون القانونيون في مركز الإمارات للأعمال صياغة وكالات ثنائية اللغة (عربي/إنجليزي) مستوفية لكافة البنود الإلزامية، مع تنسيق جلسة التوثيق الرقمي الفوري عبر الاتصال المرئي مع كاتب عدل محاكم دبي في نفس اليوم لإصدار سند الوكالة الرسمي المزود برمز QR.',
     legalFrameworkEn:
       'Governed by Dubai Law No. 4 of 2013 Regulating the Notary Public Profession in the Emirate of Dubai and Dubai Land Department (DLD) Circulars on Property Sale POAs (2-year validity cap for sales; 5-year cap for management).',
     legalFrameworkAr:
@@ -851,8 +851,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         answerAr: 'لا؛ فالوكالة القانونية تصرف بالإرادة المنفردة للموكل فقط. يكتفى بموافقة وتوقيع الموكل عبر الهوية الرقمية أو الاتصال المرئي، مع إرفاق صورة واضحة من هوية أو جواز سفر الوكيل دون حاجة لحضوره.',
       },
       {
-        questionEn: 'Can I revoke or cancel an existing Power of Attorney at Karama Business Center?',
-        questionAr: 'هل يمكنني إلغاء وكالة قانونية سابقة في مركز الكرامة للأعمال؟',
+        questionEn: 'Can I revoke or cancel an existing Power of Attorney at Emirates Business Center?',
+        questionAr: 'هل يمكنني إلغاء وكالة قانونية سابقة في مركز الإمارات للأعمال؟',
         answerEn: 'Yes. We draft and notarize official Revocation of Power of Attorney (Dismissal of Agent) notices with Dubai Courts and serve the formal legal notification to the former agent on the same day.',
         answerAr: 'نعم، نقوم بصياغة وتوثيق "إقرار إلغاء وكالة وعزل وكيل" لدى كاتب عدل محاكم دبي وإرسال الإخطار العدلي الرسمي للوكيل السابق في نفس اليوم.',
       },
@@ -866,8 +866,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'الغرير للمشاريع',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Exceptional legal drafting at Karama Business Center. They prepared three Special Real Estate POAs and a Corporate Management POA and completed the Dubai Courts video notarization in one afternoon.',
-        commentAr: 'صياغة قانونية رفيعة المستوى في مركز الكرامة للأعمال. أعدوا لنا ثلاث وكالات عقارية خاصة ووكالة إدارة شركة وأتموا التوثيق المرئي مع محاكم دبي في ظهيرة يوم واحد.',
+        commentEn: 'Exceptional legal drafting at Emirates Business Center. They prepared three Special Real Estate POAs and a Corporate Management POA and completed the Dubai Courts video notarization in one afternoon.',
+        commentAr: 'صياغة قانونية رفيعة المستوى في مركز الإمارات للأعمال. أعدوا لنا ثلاث وكالات عقارية خاصة ووكالة إدارة شركة وأتموا التوثيق المرئي مع محاكم دبي في ظهيرة يوم واحد.',
       },
     ],
     targetKeywords: {
@@ -889,9 +889,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'notary-corporate-moa-addendum': {
     detailedOverviewEn:
-      'Corporate Memorandum of Association (MOA), Share Transfer Agreements, and Board Resolution Notarization is essential whenever a Dubai mainland or free-zone company is incorporated, restructures its shareholding equity, appoints or removes a General Manager, increases or decreases share capital, or opens subsidiaries. Under UAE Federal Decree-Law No. 32 of 2021 on Commercial Companies, any transfer of LLC shares or amendment to a company’s constitutional Articles of Association is legally void unless notarized before the Notary Public and registered with DET. At Karama Business Center (KBC), our corporate legal consultants draft bilingual MOAs, Share Sale & Purchase Addendums, and Local Service Agent (LSA) revocation agreements, coordinating both Dubai Courts Notary authentication and DET license updates under one roof.',
+      'Corporate Memorandum of Association (MOA), Share Transfer Agreements, and Board Resolution Notarization is essential whenever a Dubai mainland or free-zone company is incorporated, restructures its shareholding equity, appoints or removes a General Manager, increases or decreases share capital, or opens subsidiaries. Under UAE Federal Decree-Law No. 32 of 2021 on Commercial Companies, any transfer of LLC shares or amendment to a company’s constitutional Articles of Association is legally void unless notarized before the Notary Public and registered with DET. At Emirates Business Center, our corporate legal consultants draft bilingual MOAs, Share Sale & Purchase Addendums, and Local Service Agent (LSA) revocation agreements, coordinating both Dubai Courts Notary authentication and DET license updates under one roof.',
     detailedOverviewAr:
-      'تُعد خدمة "صياغة وتوثيق عقود تأسيس الشركات (MOA)، وملاحق التنازل عن الحصص، وقرارات الشركاء لدى الكاتب العدل" خطوة قانونية جوهرية عند تأسيس شركة جديدة في دبي، أو تعديل حصص الشركاء بالبيع والتنازل، أو تعيين وعزل المدير العام، أو زيادة وتخفيض رأس المال، أو فتح الفروع. فبموجب المرسوم بقانون اتحادي رقم 32 لسنة 2021 بشأن الشركات التجارية، يبطل أي تنازل عن حصص في شركة ذات مسؤولية محدودة أو تعديل لعقد تأسيسها ما لم يُوثق رسمياً أمام الكاتب العدل ويُقيد لدى اقتصادية دبي (DET). وفي مركز الكرامة للأعمال (KBC)، يصوغ مستشارونا العقود والملاحق باللغتين العربية والإنجليزية وينسقون توثيقها لدى كاتب عدل محاكم دبي وتحديث الرخصة التجارية فوراً.',
+      'تُعد خدمة "صياغة وتوثيق عقود تأسيس الشركات (MOA)، وملاحق التنازل عن الحصص، وقرارات الشركاء لدى الكاتب العدل" خطوة قانونية جوهرية عند تأسيس شركة جديدة في دبي، أو تعديل حصص الشركاء بالبيع والتنازل، أو تعيين وعزل المدير العام، أو زيادة وتخفيض رأس المال، أو فتح الفروع. فبموجب المرسوم بقانون اتحادي رقم 32 لسنة 2021 بشأن الشركات التجارية، يبطل أي تنازل عن حصص في شركة ذات مسؤولية محدودة أو تعديل لعقد تأسيسها ما لم يُوثق رسمياً أمام الكاتب العدل ويُقيد لدى اقتصادية دبي (DET). وفي مركز الإمارات للأعمال، يصوغ مستشارونا العقود والملاحق باللغتين العربية والإنجليزية وينسقون توثيقها لدى كاتب عدل محاكم دبي وتحديث الرخصة التجارية فوراً.',
     legalFrameworkEn:
       'Governed by UAE Federal Decree-Law No. 32 of 2021 on Commercial Companies and Dubai Courts Commercial Notary Public authentication directives.',
     legalFrameworkAr:
@@ -955,8 +955,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'ملهوترا للصلب والمعادن ش.ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Notarized our LLC Share Transfer Addendum and Manager Change resolution at Karama Business Center and updated our DET trade license on the very same day.',
-        commentAr: 'وثقنا ملحق بيع الحصص وتغيير المدير العام في مركز الكرامة للأعمال وقمنا بتحديث الرخصة التجارية لدى اقتصادية دبي في نفس اليوم.',
+        commentEn: 'Notarized our LLC Share Transfer Addendum and Manager Change resolution at Emirates Business Center and updated our DET trade license on the very same day.',
+        commentAr: 'وثقنا ملحق بيع الحصص وتغيير المدير العام في مركز الإمارات للأعمال وقمنا بتحديث الرخصة التجارية لدى اقتصادية دبي في نفس اليوم.',
       },
     ],
     targetKeywords: {
@@ -978,9 +978,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'notary-legal-declarations-affidavits': {
     detailedOverviewEn:
-      'Statutory Legal Declarations, Sworn Affidavits, Undertakings, Gift Deeds, and Official Legal Notices notarized before the Dubai Courts Notary Public carry binding evidentiary weight across all UAE judicial, immigration, banking, and real estate authorities. Whether you need a Notarized No-Objection Undertaking (Sponsor Declaration) to sponsor your parents or stepchildren at GDRFA Amer, a Financial Support Affidavit for international student/Schengen visas, a Sworn Signature Specimen Verification for foreign banks, a Family Property Gift Deed (Hibah) declaration, or a formal Legal Warning Notice (Inzar Adli) served through the court bailiff upon a defaulting debtor or contractor, our legal desk at Karama Business Center drafts and notarizes your declaration within hours.',
+      'Statutory Legal Declarations, Sworn Affidavits, Undertakings, Gift Deeds, and Official Legal Notices notarized before the Dubai Courts Notary Public carry binding evidentiary weight across all UAE judicial, immigration, banking, and real estate authorities. Whether you need a Notarized No-Objection Undertaking (Sponsor Declaration) to sponsor your parents or stepchildren at GDRFA Amer, a Financial Support Affidavit for international student/Schengen visas, a Sworn Signature Specimen Verification for foreign banks, a Family Property Gift Deed (Hibah) declaration, or a formal Legal Warning Notice (Inzar Adli) served through the court bailiff upon a defaulting debtor or contractor, our legal desk at Emirates Business Center drafts and notarizes your declaration within hours.',
     detailedOverviewAr:
-      'تتمتع "الإقرارات العدلية المشفوعة باليمين، والتعهدات القانونية، وإشهادات الهبة، والإنذارات العدلية" الموثقة أمام الكاتب العدل بمحاكم دبي بحجية قانونية رسمية ملزمة أمام كافة المحاكم وسلطات الإقامة والبنوك ودائرة الأراضي والأملاك في دولة الإمارات. سواء كنت بحاجة إلى "إقرار كفالة وإعالة" موثق لكفالة الوالدين أو أبناء الزوجة لدى مراكز آمر، أو إقرار تكفل مالي لتأشيرات الدراسة وشنغن، أو تصديق نموذج توقيع بنكي، أو إقرار هبة عائلية، أو توجيه "إنذار عدلي رسمي" عبر مُعلن المحكمة لمطالبة مدين أو فسخ عقد، يتولى قسمنا القانوني في مركز الكرامة للأعمال صياغة وتوثيق الإقرار في غضون ساعات.',
+      'تتمتع "الإقرارات العدلية المشفوعة باليمين، والتعهدات القانونية، وإشهادات الهبة، والإنذارات العدلية" الموثقة أمام الكاتب العدل بمحاكم دبي بحجية قانونية رسمية ملزمة أمام كافة المحاكم وسلطات الإقامة والبنوك ودائرة الأراضي والأملاك في دولة الإمارات. سواء كنت بحاجة إلى "إقرار كفالة وإعالة" موثق لكفالة الوالدين أو أبناء الزوجة لدى مراكز آمر، أو إقرار تكفل مالي لتأشيرات الدراسة وشنغن، أو تصديق نموذج توقيع بنكي، أو إقرار هبة عائلية، أو توجيه "إنذار عدلي رسمي" عبر مُعلن المحكمة لمطالبة مدين أو فسخ عقد، يتولى قسمنا القانوني في مركز الإمارات للأعمال صياغة وتوثيق الإقرار في غضون ساعات.',
     legalFrameworkEn:
       'Authenticated under UAE Federal Decree-Law No. 35 of 2022 Promulgating the Law of Evidence in Civil and Commercial Transactions and Dubai Courts Notary Public regulations.',
     legalFrameworkAr:
@@ -1031,8 +1031,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
       {
         questionEn: 'Can I notarize a Sponsor Undertaking for my parents’ residency visa and submit the Amer visa application in the same visit?',
         questionAr: 'هل يمكنني توثيق تعهد كفالة الوالدين لدى الكاتب العدل وتقديم طلب إقامة الوالدين لدى آمر في نفس الزيارة؟',
-        answerEn: 'Yes! That is one of Karama Business Center’s biggest advantages. Our Notary desk drafts and notarizes your Parent Maintenance Undertaking or Child NOC in 1–2 hours, and our adjacent Amer counter immediately lodges the family residency application.',
-        answerAr: 'نعم بالتأكيد! هذه إحدى أهم مزايا مركز الكرامة للأعمال؛ حيث يقوم قسم الكاتب العدل بصياغة وتوثيق تعهد إعالة الوالدين أو عدم الممانعة خلال ساعة إلى ساعتين، ثم يتولى كاونتر آمر المجاور تقديم طلب الإقامة فوراً.',
+        answerEn: 'Yes! That is one of Emirates Business Center’s biggest advantages. Our Notary desk drafts and notarizes your Parent Maintenance Undertaking or Child NOC in 1–2 hours, and our adjacent Amer counter immediately lodges the family residency application.',
+        answerAr: 'نعم بالتأكيد! هذه إحدى أهم مزايا مركز الإمارات للأعمال؛ حيث يقوم قسم الكاتب العدل بصياغة وتوثيق تعهد إعالة الوالدين أو عدم الممانعة خلال ساعة إلى ساعتين، ثم يتولى كاونتر آمر المجاور تقديم طلب الإقامة فوراً.',
       },
     ],
     reviews: [
@@ -1067,9 +1067,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'courts-labour-civil-commercial-suits': {
     detailedOverviewEn:
-      'Dubai Courts Labour, Civil, Commercial & Rental Dispute Case Registration at Karama Business Center (KBC) provides comprehensive electronic litigation dossier preparation, statement of claim (Sahifat Da’wa) drafting, sworn legal translation of evidentiary exhibits, and formal case registration on the Dubai Courts E-Litigation portal and Rental Dispute Center (RDC) system. Whether you are an employee or employer filing a labour claim referred by MoHRE (for unpaid salaries, end-of-service gratuity, or arbitrary dismissal), a business filing a commercial debt recovery or bounced-cheque execution suit, or a landlord/tenant registering an eviction or rent valuation claim at the RDC, our judicial typing and legal liaison specialists ensure 100% procedural accuracy.',
+      'Dubai Courts Labour, Civil, Commercial & Rental Dispute Case Registration at Emirates Business Center provides comprehensive electronic litigation dossier preparation, statement of claim (Sahifat Da’wa) drafting, sworn legal translation of evidentiary exhibits, and formal case registration on the Dubai Courts E-Litigation portal and Rental Dispute Center (RDC) system. Whether you are an employee or employer filing a labour claim referred by MoHRE (for unpaid salaries, end-of-service gratuity, or arbitrary dismissal), a business filing a commercial debt recovery or bounced-cheque execution suit, or a landlord/tenant registering an eviction or rent valuation claim at the RDC, our judicial typing and legal liaison specialists ensure 100% procedural accuracy.',
     detailedOverviewAr:
-      'تقدم خدمة "قيد ومتابعة الدعاوى العمالية والمدنية والتجارية والمنازعات الإيجارية بمحاكم دبي" في مركز الكرامة للأعمال (KBC) إعداداً متكاملاً لملفات التقاضي الإلكتروني، وصياغة لوائح الدعاوى والمذكرات الجوابية، والترجمة القانونية المحلفة لحوافظ المستندات، والقيد الرسمي على بوابة محاكم دبي الإلكترونية ومركز فض المنازعات الإيجارية (RDC). سواء كنت موظفاً أو صاحب عمل تقيد دعوى عمالية محالة من وزارة الموارد البشرية (للمطالبة بالأجور المتأخرة ومكافأة نهاية الخدمة والفصل التعسفي)، أو شركة تقيد دعوى تجارية لمطالبة مالية أو تنفيذ شيكات مرتجعة، أو مؤجراً/مستأجراً يقيد دعوى إخلاء أو تحديد أجرة، يضمن خبراؤنا الدقة الإجرائية التامة.',
+      'تقدم خدمة "قيد ومتابعة الدعاوى العمالية والمدنية والتجارية والمنازعات الإيجارية بمحاكم دبي" في مركز الإمارات للأعمال إعداداً متكاملاً لملفات التقاضي الإلكتروني، وصياغة لوائح الدعاوى والمذكرات الجوابية، والترجمة القانونية المحلفة لحوافظ المستندات، والقيد الرسمي على بوابة محاكم دبي الإلكترونية ومركز فض المنازعات الإيجارية (RDC). سواء كنت موظفاً أو صاحب عمل تقيد دعوى عمالية محالة من وزارة الموارد البشرية (للمطالبة بالأجور المتأخرة ومكافأة نهاية الخدمة والفصل التعسفي)، أو شركة تقيد دعوى تجارية لمطالبة مالية أو تنفيذ شيكات مرتجعة، أو مؤجراً/مستأجراً يقيد دعوى إخلاء أو تحديد أجرة، يضمن خبراؤنا الدقة الإجرائية التامة.',
     legalFrameworkEn:
       'Executed under UAE Federal Decree-Law No. 42 of 2022 Promulgating the Civil Procedure Code, Federal Decree-Law No. 33 of 2021 (UAE Labour Law Article 54), and Dubai Decree No. 26 of 2013 on the Rental Disputes Center (RDC).',
     legalFrameworkAr:
@@ -1220,8 +1220,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'المرابع العربية دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Registered our Mirror Wills and child guardianship clauses with Dubai Courts through Karama Business Center. Everything including MOJ legal translation was handled in-house transparently.',
-        commentAr: 'سجلنا وصيتينا المتبادلتين وبنود الوصاية على أطفالنا لدى محاكم دبي عبر مركز الكرامة للأعمال. تم إنجاز الصياغة والترجمة القانونية والتوثيق بشفافية واحترافية عالية.',
+        commentEn: 'Registered our Mirror Wills and child guardianship clauses with Dubai Courts through Emirates Business Center. Everything including MOJ legal translation was handled in-house transparently.',
+        commentAr: 'سجلنا وصيتينا المتبادلتين وبنود الوصاية على أطفالنا لدى محاكم دبي عبر مركز الإمارات للأعمال. تم إنجاز الصياغة والترجمة القانونية والتوثيق بشفافية واحترافية عالية.',
       },
     ],
     targetKeywords: {
@@ -1246,9 +1246,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   // ============================================================================
   'typing-moj-certified-legal-translation': {
     detailedOverviewEn:
-      'Ministry of Justice (MOJ) Sworn Legal Translation at Karama Business Center (KBC) provides officially stamped and certified translations recognized by 100% of UAE courts, Notary Public offices, the UAE Ministry of Foreign Affairs (MOFA), GDRFA Amer, DET, Dubai Land Department, Ministry of Education, and all foreign embassies and consulates. Under UAE Federal Law No. 6 of 2012 Regulating the Translation Profession, no foreign-language document may be admitted before a UAE judicial or ministerial authority unless translated into Arabic by a Sworn Legal Translator licensed by the UAE Ministry of Justice. Our in-house translation desk operates across 30+ language pairs (Arabic, English, Russian, French, German, Spanish, Italian, Chinese, Hindi, Urdu, Farsi, Tagalog, Portuguese, Dutch, Turkish, and more) at the transparent official rate of AED 38 per page.',
+      'Ministry of Justice (MOJ) Sworn Legal Translation at Emirates Business Center provides officially stamped and certified translations recognized by 100% of UAE courts, Notary Public offices, the UAE Ministry of Foreign Affairs (MOFA), GDRFA Amer, DET, Dubai Land Department, Ministry of Education, and all foreign embassies and consulates. Under UAE Federal Law No. 6 of 2012 Regulating the Translation Profession, no foreign-language document may be admitted before a UAE judicial or ministerial authority unless translated into Arabic by a Sworn Legal Translator licensed by the UAE Ministry of Justice. Our in-house translation desk operates across 30+ language pairs (Arabic, English, Russian, French, German, Spanish, Italian, Chinese, Hindi, Urdu, Farsi, Tagalog, Portuguese, Dutch, Turkish, and more) at the transparent official rate of AED 38 per page.',
     detailedOverviewAr:
-      'توفر خدمة "الترجمة القانونية المحلفة والمعتمدة من وزارة العدل الإماراتية (MOJ)" في مركز الكرامة للأعمال (KBC) ترجمات رسمية ممهورة بختم وتوقيع المترجم القانوني المرخص ومقبولة بنسبة 100% لدى محاكم دبي والكاتب العدل ووزارة الخارجية (MOFA) وإقامة دبي واقتصادية دبي ودائرة الأراضي والأملاك ووزارة التربية والتعليم وكافة السفارات والقنصليات. فبموجب القانون الاتحادي رقم 6 لسنة 2012 بشأن تنظيم مهنة الترجمة، لا يُعتد بأي مستند محرر بلغة أجنبية أمام القضاء أو الوزارات إلا إذا كان مترجماً إلى اللغة العربية من قِبل مترجم قانوني محلف مقيد بجدول وزارة العدل. ويغطي مكتبنا أكثر من 30 لغة عالمية بالتعرفة الرسمية الشفافة البالغة 38 درهماً للصفحة.',
+      'توفر خدمة "الترجمة القانونية المحلفة والمعتمدة من وزارة العدل الإماراتية (MOJ)" في مركز الإمارات للأعمال ترجمات رسمية ممهورة بختم وتوقيع المترجم القانوني المرخص ومقبولة بنسبة 100% لدى محاكم دبي والكاتب العدل ووزارة الخارجية (MOFA) وإقامة دبي واقتصادية دبي ودائرة الأراضي والأملاك ووزارة التربية والتعليم وكافة السفارات والقنصليات. فبموجب القانون الاتحادي رقم 6 لسنة 2012 بشأن تنظيم مهنة الترجمة، لا يُعتد بأي مستند محرر بلغة أجنبية أمام القضاء أو الوزارات إلا إذا كان مترجماً إلى اللغة العربية من قِبل مترجم قانوني محلف مقيد بجدول وزارة العدل. ويغطي مكتبنا أكثر من 30 لغة عالمية بالتعرفة الرسمية الشفافة البالغة 38 درهماً للصفحة.',
     legalFrameworkEn:
       'Executed strictly under UAE Federal Law No. 6 of 2012 Regulating the Translation Profession and UAE Ministry of Justice Sworn Legal Translator licensing directives.',
     legalFrameworkAr:
@@ -1295,8 +1295,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
     ],
     faqs: [
       {
-        questionEn: 'What is the official price per page for Ministry of Justice certified legal translation at Karama Business Center?',
-        questionAr: 'كم يبلغ السعر الرسمي للصفحة الواحدة للترجمة القانونية المعتمدة من وزارة العدل في مركز الكرامة للأعمال؟',
+        questionEn: 'What is the official price per page for Ministry of Justice certified legal translation at Emirates Business Center?',
+        questionAr: 'كم يبلغ السعر الرسمي للصفحة الواحدة للترجمة القانونية المعتمدة من وزارة العدل في مركز الإمارات للأعمال؟',
         answerEn: 'According to our official price schedule, standard Arabic-English certified legal translation is AED 38 per page (250 words), inclusive of the official Ministry of Justice licensed translator stamp and signature.',
         answerAr: 'وفق قائمة الأسعار الرسمية المعتمدة بمركزنا، تبلغ تكلفة الترجمة القانونية المحلفة (عربي/إنجليزي) 38 درهماً للصفحة الواحدة، شاملة ختم وتوقيع المترجم القانوني المرخص من وزارة العدل.',
       },
@@ -1310,8 +1310,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'الملا للمحاماة والاستشارات القانونية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Our law firm relies on Karama Business Center for urgent MOJ sworn translations for Dubai Courts filings. Accurate legal Arabic terminology, zero typos, and unbeatable AED 38/page rate.',
-        commentAr: 'يعتمد مكتبنا للمحاماة على مركز الكرامة للأعمال في الترجمات القانونية المحلفة العاجلة لمحاكم دبي. دقة متناهية في المصطلحات القانونية وسعر رسمي تنافسي 38 درهماً للصفحة.',
+        commentEn: 'Our law firm relies on Emirates Business Center for urgent MOJ sworn translations for Dubai Courts filings. Accurate legal Arabic terminology, zero typos, and unbeatable AED 38/page rate.',
+        commentAr: 'يعتمد مكتبنا للمحاماة على مركز الإمارات للأعمال في الترجمات القانونية المحلفة العاجلة لمحاكم دبي. دقة متناهية في المصطلحات القانونية وسعر رسمي تنافسي 38 درهماً للصفحة.',
       },
     ],
     targetKeywords: {
@@ -1333,9 +1333,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'typing-government-noc-letters-petitions': {
     detailedOverviewEn:
-      'Official Arabic/English NOC Letters, Humanitarian Mercy Appeals & Ministerial Petitions Typing at Karama Business Center (KBC) provides authoritative, eloquent Arabic and bilingual correspondence tailored for UAE ministries, judicial committees, immigration boards, and police departments. Many government applications—such as GDRFA/ICP overstay fine reduction petitions, humanitarian residency exemptions (for elderly parents, widows, or divorced mothers), sponsor No-Objection Certificates (NOCs) for work permits or business activities, Dubai Police traffic/criminal petition letters, and municipal penalty appeals—succeed or fail based on the precision and formal Arabic legal phrasing of the explanatory petition letter. Our veteran Arabic legal scribes draft persuasive, regulation-backed letters in 30 minutes.',
+      'Official Arabic/English NOC Letters, Humanitarian Mercy Appeals & Ministerial Petitions Typing at Emirates Business Center provides authoritative, eloquent Arabic and bilingual correspondence tailored for UAE ministries, judicial committees, immigration boards, and police departments. Many government applications—such as GDRFA/ICP overstay fine reduction petitions, humanitarian residency exemptions (for elderly parents, widows, or divorced mothers), sponsor No-Objection Certificates (NOCs) for work permits or business activities, Dubai Police traffic/criminal petition letters, and municipal penalty appeals—succeed or fail based on the precision and formal Arabic legal phrasing of the explanatory petition letter. Our veteran Arabic legal scribes draft persuasive, regulation-backed letters in 30 minutes.',
     detailedOverviewAr:
-      'تقدم خدمة "صياغة وطباعة خطابات عدم الممانعة (NOC)، والتماسات الاسترحام وتخفيض الغرامات، والعرائض الحكومية الرسمية" في مركز الكرامة للأعمال (KBC) صياغة قانونية وإدارية رصينة باللغة العربية الفصحى والإنجليزية موجهة إلى كافة الوزارات واللجان القضائية والإنسانية وإدارات الإقامة والشرطة في دولة الإمارات. فالكثير من المعاملات الحكومية الاستثنائية—مثل طلبات الإعفاء وتخفيض غرامات الإقامة لدى إقامة دبي والهيئة الاتحادية، وطلبات الاستثناء الإنساني لكفالة الوالدين أو المطلقات والأرامل، وخطابات عدم الممانعة للعمل أو لتعديل الرخص، والتماسات النيابة العامة والشرطة والبلدية—تعتمد في قبولها بشكل رئيسي على قوة الصياغة القانونية للخطاب المرفق واستناده إلى القرارات الوزارية الصحيحة، وهو ما ينجزه كتابنا المختصون خلال 30 دقيقة.',
+      'تقدم خدمة "صياغة وطباعة خطابات عدم الممانعة (NOC)، والتماسات الاسترحام وتخفيض الغرامات، والعرائض الحكومية الرسمية" في مركز الإمارات للأعمال صياغة قانونية وإدارية رصينة باللغة العربية الفصحى والإنجليزية موجهة إلى كافة الوزارات واللجان القضائية والإنسانية وإدارات الإقامة والشرطة في دولة الإمارات. فالكثير من المعاملات الحكومية الاستثنائية—مثل طلبات الإعفاء وتخفيض غرامات الإقامة لدى إقامة دبي والهيئة الاتحادية، وطلبات الاستثناء الإنساني لكفالة الوالدين أو المطلقات والأرامل، وخطابات عدم الممانعة للعمل أو لتعديل الرخص، والتماسات النيابة العامة والشرطة والبلدية—تعتمد في قبولها بشكل رئيسي على قوة الصياغة القانونية للخطاب المرفق واستناده إلى القرارات الوزارية الصحيحة، وهو ما ينجزه كتابنا المختصون خلال 30 دقيقة.',
     legalFrameworkEn:
       'Drafted in compliance with UAE Federal and Dubai Government official administrative correspondence protocols and Ministerial Grievance Committee submission standards.',
     legalFrameworkAr:
@@ -1422,9 +1422,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'typing-corporate-pro-resolutions-contracts': {
     detailedOverviewEn:
-      'Corporate Board Resolutions, Legal Contracts & Golden Visa Dossier Typing at Karama Business Center (KBC) serves company founders, CEOs, PROs, and high-net-worth investors requiring executive-grade corporate documentation. Whether you are preparing a Board of Directors Resolution to open a corporate bank account (Emirates NBD, FAB, ADCB, Mashreq, Wio), drafting a bilateral Commercial Agency, Consultancy, or Joint Venture Agreement, compiling a complete 10-Year UAE Golden Visa nomination dossier (for investors, real estate owners, doctors, engineers, or executives), or preparing specimen signature cards and UBO (Ultimate Beneficial Owner) declarations, our corporate typing desk delivers flawless bilingual documents in under 60 minutes.',
+      'Corporate Board Resolutions, Legal Contracts & Golden Visa Dossier Typing at Emirates Business Center serves company founders, CEOs, PROs, and high-net-worth investors requiring executive-grade corporate documentation. Whether you are preparing a Board of Directors Resolution to open a corporate bank account (Emirates NBD, FAB, ADCB, Mashreq, Wio), drafting a bilateral Commercial Agency, Consultancy, or Joint Venture Agreement, compiling a complete 10-Year UAE Golden Visa nomination dossier (for investors, real estate owners, doctors, engineers, or executives), or preparing specimen signature cards and UBO (Ultimate Beneficial Owner) declarations, our corporate typing desk delivers flawless bilingual documents in under 60 minutes.',
     detailedOverviewAr:
-      'تخدم خدمة "صياغة وطباعة قرارات مجالس الإدارة، العقود التجارية، وملفات ترشيح الإقامة الذهبية" في مركز الكرامة للأعمال (KBC) أصحاب الشركات، الرؤساء التنفيذيين، مندوبي العلاقات الحكومية (PRO)، والمستثمرين الباحثين عن وثائق مؤسسية عالية الاحترافية. سواء كنت تجهز قرار شركاء أو مجلس إدارة لفتح حساب بنكي للشركة، أو تصوغ عقد شراكة أو استشارات أو توريد تجاري ثنائي اللغة، أو تعد ملفاً متكاملاً لترشيح الإقامة الذهبية لمدة 10 سنوات (للمستثمرين وملاك العقارات والأطباء والمهندسين والمديرين التنفيذيين)، أو تجهز إقرارات المستفيد الحقيقي (UBO)، ينجز مكتبنا المستندات بدقة قانونية تامة خلال أقل من 60 دقيقة.',
+      'تخدم خدمة "صياغة وطباعة قرارات مجالس الإدارة، العقود التجارية، وملفات ترشيح الإقامة الذهبية" في مركز الإمارات للأعمال أصحاب الشركات، الرؤساء التنفيذيين، مندوبي العلاقات الحكومية (PRO)، والمستثمرين الباحثين عن وثائق مؤسسية عالية الاحترافية. سواء كنت تجهز قرار شركاء أو مجلس إدارة لفتح حساب بنكي للشركة، أو تصوغ عقد شراكة أو استشارات أو توريد تجاري ثنائي اللغة، أو تعد ملفاً متكاملاً لترشيح الإقامة الذهبية لمدة 10 سنوات (للمستثمرين وملاك العقارات والأطباء والمهندسين والمديرين التنفيذيين)، أو تجهز إقرارات المستفيد الحقيقي (UBO)، ينجز مكتبنا المستندات بدقة قانونية تامة خلال أقل من 60 دقيقة.',
     legalFrameworkEn:
       'Aligned with UAE Federal Decree-Law No. 32 of 2021 on Commercial Companies, Central Bank of the UAE Corporate KYC/UBO rules, and ICP Golden Visa nomination standards.',
     legalFrameworkAr:
@@ -1488,7 +1488,7 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'نوفاك للتكنولوجيا المالية',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Prepared our bilingual Board Resolution for Emirates NBD corporate account opening and compiled my Executive Golden Visa nomination file in one hour at Karama Business Center.',
+        commentEn: 'Prepared our bilingual Board Resolution for Emirates NBD corporate account opening and compiled my Executive Golden Visa nomination file in one hour at Emirates Business Center.',
         commentAr: 'جهزوا لنا قرار مجلس الإدارة ثنائي اللغة لفتح حساب الشركة في بنك الإمارات دبي الوطني، وأعدوا ملف ترشيحي للإقامة الذهبية لفئة المديرين التنفيذيين خلال ساعة واحدة.',
       },
     ],
@@ -1511,9 +1511,9 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
 
   'typing-embassy-consulate-visa-dockets': {
     detailedOverviewEn:
-      'Embassy Attestation Dockets, MOJ E-Forms & Vital Record Typing at Karama Business Center (KBC) bridges the gap between raw personal/academic certificates and strict diplomatic portal gatekeepers. Before submitting degrees, marriage certificates, birth records, or commercial agencies to the UAE Ministry of Foreign Affairs (MOFA), the UAE Ministry of Justice (MOJ), or foreign embassies and consulates in Dubai (including the Indian Consulate IVS Global / BLS forms, UK, USA, Philippine, Pakistan, Egyptian, and Schengen consular portals), every seal, serial number, and party name must be indexed onto electronic pre-registration forms. Our specialists prepare error-free digital dockets, schedule consular appointments, and attach sworn translations in one visit.',
+      'Embassy Attestation Dockets, MOJ E-Forms & Vital Record Typing at Emirates Business Center bridges the gap between raw personal/academic certificates and strict diplomatic portal gatekeepers. Before submitting degrees, marriage certificates, birth records, or commercial agencies to the UAE Ministry of Foreign Affairs (MOFA), the UAE Ministry of Justice (MOJ), or foreign embassies and consulates in Dubai (including the Indian Consulate IVS Global / BLS forms, UK, USA, Philippine, Pakistan, Egyptian, and Schengen consular portals), every seal, serial number, and party name must be indexed onto electronic pre-registration forms. Our specialists prepare error-free digital dockets, schedule consular appointments, and attach sworn translations in one visit.',
     detailedOverviewAr:
-      'تعمل خدمة "تجهيز وطباعة ملفات واستمارات تصديق السفارات والقنصليات ووزارة العدل والخارجية" في مركز الكرامة للأعمال (KBC) كحلقة وصل دقيقة بين وثائقكم الأصلية وبوابات التدقيق الإلكتروني الدبلوماسية. فقبل تقديم الشهادات الجامعية أو عقود الزواج أو شهادات الميلاد أو الوكالات التجارية إلى وزارة الخارجية الإماراتية (MOFA) أو وزارة العدل (MOJ) أو القنصليات والسفارات الأجنبية في دبي (مثل استمارات القنصلية الهندية BLS/IVS، والفلبينية، والمصرية، والبريطانية، والأمريكية، وملفات تأشيرات شنغن)، يجب فهرسة كافة الأختام والأرقام المتسلسلة والأسماء في الاستمارات الإلكترونية المسبقة. ويتولى فريقنا تجهيز الملف الكامل وحجز المواعيد القنصلية وإرفاق الترجمة المعتمدة في زيارة واحدة.',
+      'تعمل خدمة "تجهيز وطباعة ملفات واستمارات تصديق السفارات والقنصليات ووزارة العدل والخارجية" في مركز الإمارات للأعمال كحلقة وصل دقيقة بين وثائقكم الأصلية وبوابات التدقيق الإلكتروني الدبلوماسية. فقبل تقديم الشهادات الجامعية أو عقود الزواج أو شهادات الميلاد أو الوكالات التجارية إلى وزارة الخارجية الإماراتية (MOFA) أو وزارة العدل (MOJ) أو القنصليات والسفارات الأجنبية في دبي (مثل استمارات القنصلية الهندية BLS/IVS، والفلبينية، والمصرية، والبريطانية، والأمريكية، وملفات تأشيرات شنغن)، يجب فهرسة كافة الأختام والأرقام المتسلسلة والأسماء في الاستمارات الإلكترونية المسبقة. ويتولى فريقنا تجهيز الملف الكامل وحجز المواعيد القنصلية وإرفاق الترجمة المعتمدة في زيارة واحدة.',
     legalFrameworkEn:
       'Compliant with UAE Ministry of Foreign Affairs (MOFAIC) Smart Attestation portal rules, UAE Ministry of Justice E-Services standards, and Foreign Consular Mission docket specifications.',
     legalFrameworkAr:
@@ -1577,8 +1577,8 @@ export const LEGAL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
         companyAr: 'مجموعة أستر للرعاية الصحية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Prepared my entire MoE Equivalency, DataFlow, and Consulate attestation docket at Karama Business Center in 30 minutes. Every single form was accepted on the first try.',
-        commentAr: 'جهزت ملف معادلة الشهادة وداتا فلو واستمارات تصديق القنصلية بالكامل في مركز الكرامة للأعمال خلال 30 دقيقة، وتم قبول جميع النماذج من أول مرة.',
+        commentEn: 'Prepared my entire MoE Equivalency, DataFlow, and Consulate attestation docket at Emirates Business Center in 30 minutes. Every single form was accepted on the first try.',
+        commentAr: 'جهزت ملف معادلة الشهادة وداتا فلو واستمارات تصديق القنصلية بالكامل في مركز الإمارات للأعمال خلال 30 دقيقة، وتم قبول جميع النماذج من أول مرة.',
       },
     ],
     targetKeywords: {

@@ -1,6 +1,6 @@
 /**
  * Official verified operating hours and schedules for the 6 primary government
- * and medical centers located at Karama Business Center / Emirates Secretarial Services (ESS).
+ * and medical centers located at Emirates Business Center / Emirates Secretarial Services (ESS).
  */
 
 export interface DaySchedule {
@@ -148,7 +148,7 @@ export const CENTER_TIMINGS: CenterTiming[] = [
   {
     id: 'ded',
     nameEn: 'DED | DUBAI ECONOMY | KARAMA CENTER | أقتصادية دبي',
-    nameAr: 'اقتصادية دبي | مركز الكرامة للأعمال (DET)',
+    nameAr: 'اقتصادية دبي | مركز الإمارات للأعمال (DET)',
     shortName: 'DED Karama Center',
     summaryBadgeEn: 'Mon–Sat: 8:00 AM – 10:00 PM | Sun: Closed',
     summaryBadgeAr: 'الإثنين–السبت: 8:00 ص – 10:00 م | الأحد: مغلق',

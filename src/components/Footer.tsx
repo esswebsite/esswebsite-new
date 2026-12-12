@@ -228,8 +228,8 @@ export const Footer: React.FC<FooterProps> = ({
                 <a
                   href={getWhatsAppUrl(
                     isAr
-                      ? 'مرحباً، أود التواصل مع خدمة العملاء والاستفسار عن المعاملات في مركز كرامة للأعمال.'
-                      : 'Hello, I would like to contact customer support regarding transactions at Karama Business Center.'
+                      ? 'مرحباً، أود التواصل مع خدمة العملاء والاستفسار عن المعاملات في مركز الكرامة للياقة الطبية والإمارات لخدمات السكرتارية.'
+                      : 'Hello, I would like to contact customer support regarding transactions at Emirates Secretarial Services / Karama Medical Fitness Center.'
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

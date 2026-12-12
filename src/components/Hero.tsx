@@ -44,7 +44,7 @@ export const Hero: React.FC<HeroProps> = ({
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
         <img
           src={mainBannerBgImg}
-          alt="Karama Business Center & Emirates Secretarial Services Authentic Grand Reception & Service Hall in Dubai"
+          alt="Emirates Business Center & Emirates Secretarial Services Authentic Grand Reception & Service Hall in Dubai"
           className="w-full h-full object-cover object-[center_35%]"
           loading="eager"
         />
@@ -185,7 +185,7 @@ export const Hero: React.FC<HeroProps> = ({
             <div className="mt-7 sm:mt-8 flex flex-wrap items-center gap-3 sm:gap-4">
               {/* WhatsApp Instant Desk (Prominent Green) */}
               <a
-                href={getWhatsAppUrl('Hello Karama Business Center & Emirates Secretarial Services, I would like information on Dubai government services')}
+                href={getWhatsAppUrl('Hello Emirates Business Center & Emirates Secretarial Services, I would like information on Dubai government services')}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-5 py-3.5 text-sm font-bold text-white bg-[#25D366] hover:bg-[#20bd5a] rounded-xl transition-all shadow-md hover:shadow-lg cursor-pointer flex items-center gap-2 active:scale-[0.98]"
@@ -229,7 +229,7 @@ export const Hero: React.FC<HeroProps> = ({
                 <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none select-none">
                   <iframe
                     src="https://www.youtube-nocookie.com/embed/HI-stCCfY6s?autoplay=1&mute=1&loop=1&playlist=HI-stCCfY6s&controls=0&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&disablekb=1&fs=0&playsinline=1&vq=hd1080&hd=1"
-                    title="Karama Business Center & Emirates Secretarial Services Walkthrough"
+                    title="Emirates Business Center & Emirates Secretarial Services Walkthrough"
                     className="w-full h-full inset-0 absolute pointer-events-none border-0"
                     allow="autoplay; encrypted-media"
                     loading="eager"

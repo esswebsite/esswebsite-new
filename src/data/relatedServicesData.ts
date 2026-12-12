@@ -24,7 +24,7 @@ export interface RelatedServicesConfig {
 }
 
 /**
- * Curated Contextual Clusters of Genuine Services Offered at KBC & ESS
+ * Curated Contextual Clusters of Genuine Services Offered at Emirates Business Center & ESS
  * All IDs match real entries in SERVICES or DEPARTMENTS
  */
 
@@ -469,9 +469,9 @@ export function getContextualRelatedServices(options: {
   let eyebrowEn = 'EXPLORE OUR SERVICES';
   let eyebrowAr = 'استكشف خدماتنا';
   let descriptionEn =
-    'Explore related government services and application support available through Karama Business Center and Emirates Secretarial Services.';
+    'Explore related government services and application support available through Emirates Business Center and Emirates Secretarial Services.';
   let descriptionAr =
-    'استكشف الخدمات الحكومية المرتبطة والدعم الإجرائي المتوفر عبر مركز الكرامة للأعمال وخدمات مركز الإمارات.';
+    'استكشف الخدمات الحكومية المرتبطة والدعم الإجرائي المتوفر عبر مركز الإمارات للأعمال وخدمات مركز الإمارات.';
 
   // 1. Determine Contextual Cluster by Service or Department
   if (
@@ -512,9 +512,9 @@ export function getContextualRelatedServices(options: {
     headingEn = 'Related Business & Licensing Services';
     headingAr = 'خدمات تأسيس الأعمال والتراخيص المرتبطة';
     descriptionEn =
-      'Explore commercial licensing, tenancy registration (Ejari), and corporate labour files integrated at Karama Business Center.';
+      'Explore commercial licensing, tenancy registration (Ejari), and corporate labour files integrated at Emirates Business Center.';
     descriptionAr =
-      'استكشف التراخيص التجارية، وتوثيق عقود إيجاري، وملفات المنشآت العمالية المعتمدة في مركز الكرامة للأعمال.';
+      'استكشف التراخيص التجارية، وتوثيق عقود إيجاري، وملفات المنشآت العمالية المعتمدة في مركز الإمارات للأعمال.';
     items = [...BUSINESS_SETUP_CLUSTER];
   } else if (
     departmentId === 'attestation' ||

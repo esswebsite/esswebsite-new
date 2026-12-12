@@ -265,7 +265,7 @@ export const DEPARTMENTS: Department[] = [
     officialGovUrl: 'https://services.dha.gov.ae/sheryan/',
     officialGovPortalNameEn: 'Dubai Health Salem Mobile System',
     officialGovPortalNameAr: 'نظام سالم المتنقل - صحة دبي',
-    descriptionEn: 'Luxury Mercedes Sprinter mobile doorstep government van dispatched anywhere in Dubai, private executive VIP Majlis suites at Karama Business Center, and corporate boardroom on-site delegations.',
+    descriptionEn: 'Luxury Mercedes Sprinter mobile doorstep government van dispatched anywhere in Dubai, private executive VIP Majlis suites at Emirates Business Center, and corporate boardroom on-site delegations.',
     descriptionAr: 'حافلة مرسيدس الرئاسية المتنقلة لسعادة المتعاملين تصل لعتبة بابك بدبي، مجلس كبار الشخصيات الفاخر بمركز الكرامة، ووفد المعاملات الحكومية الميداني لقاعات مجالس إدارة الشركات.'
   }
 ];
@@ -801,7 +801,7 @@ const RAW_SERVICES: ServiceItem[] = [
     keyBenefitsEn: [
       'Immediate receipt of ministerial SMS and one-time password (OTP) codes',
       'Uninterrupted access to UAE Pass and GDRFA Dubai mobile applications',
-      'Processed in minutes at our Karama Business Center customer happiness desks'
+      'Processed in minutes at our Emirates Business Center customer happiness desks'
     ],
     keyBenefitsAr: [
       'استلام فوري لرسائل الوزارة ورموز التحقق الثنائية (OTP)',
@@ -1006,12 +1006,12 @@ const RAW_SERVICES: ServiceItem[] = [
     keyBenefitsEn: [
       'Long-term 10-year professional stability with premier executive status',
       'Automatic renewal upon meeting ongoing qualifying criteria',
-      'Dedicated concierge processing at Karama Business Center VIP Majlis'
+      'Dedicated concierge processing at Emirates Business Center VIP Majlis'
     ],
     keyBenefitsAr: [
       'استقرار مهني طويل الأمد لمدة 10 سنوات بمكانة تنفيذية مرموقة',
       'تجديد تلقائي عند استمرار توافر شروط الترشيح',
-      'خدمة خاصة وسريعة في مجلس كبار الشخصيات بمركز الكرامة للأعمال'
+      'خدمة خاصة وسريعة في مجلس كبار الشخصيات بمركز الإمارات للأعمال'
     ],
     isPopular: true,
     isVipEligible: true
@@ -1477,7 +1477,7 @@ const RAW_SERVICES: ServiceItem[] = [
     ],
     keyBenefitsEn: [
       'Stops recurring annual license fees, Chamber dues, and FTA tax penalties permanently',
-      'All clearances (Amer, Tasheel, Ejari, Notary, Newspaper Ads) handled under one roof at KBC',
+      'All clearances (Amer, Tasheel, Ejari, Notary, Newspaper Ads) handled under one roof at Emirates Business Center',
       'Official DET Final Deregistration Certificate protecting shareholders from future liability'
     ],
     keyBenefitsAr: [
@@ -1887,12 +1887,12 @@ const RAW_SERVICES: ServiceItem[] = [
       'صورة شخصية حديثة بخلفية بيضاء مطابقة لمعايير الهيئة الاتحادية'
     ],
     keyBenefitsEn: [
-      'Complete DHA Medical Test (KMFC), Emirates ID Typing, and Biometrics at Karama Business Center',
+      'Complete DHA Medical Test (KMFC), Emirates ID Typing, and Biometrics at Emirates Business Center',
       'Instant Digital Emirates ID activated on UAE Pass as soon as residency visa stamps',
       'Children under 15 years old are 100% exempt from biometric fingerprinting'
     ],
     keyBenefitsAr: [
-      'إنجاز الفحص الطبي (KMFC) وطباعة الهوية والبصمة في مجمع مركز الكرامة للأعمال',
+      'إنجاز الفحص الطبي (KMFC) وطباعة الهوية والبصمة في مجمع مركز الإمارات للأعمال',
       'تفعيل فوري للنسخة الرقمية من الهوية على تطبيق UAE Pass بمجرد تثبيت الإقامة',
       'إعفاء كامل للأطفال دون سن 15 عاماً من الحضور لإجراء البصمة البيومترية'
     ],
@@ -1977,7 +1977,7 @@ const RAW_SERVICES: ServiceItem[] = [
     titleEn: 'Urgent Biometric Fingerprint Appointment & Rescheduling',
     titleAr: 'حجز وتقريب مواعيد البصمة البيومترية العاجلة للهوية',
     category: 'residency',
-    shortDescEn: 'Priority booking and early slot rescheduling for mandatory 10-finger ICP biometric scans at Karama Central Post Office (adjacent to KBC), Al Ghazal, and Al Barsha.',
+    shortDescEn: 'Priority booking and early slot rescheduling for mandatory 10-finger ICP biometric scans at Karama Central Post Office (adjacent to Emirates Business Center), Al Ghazal, and Al Barsha.',
     shortDescAr: 'حجز وتقديم مواعيد البصمة العشرية وبصمة العين في مراكز الهوية الاتحادية (بريد الكرامة المركزي الملاصق لمركزنا، الغزال، والبرشاء) لتفادي تأخير الإقامة.',
     govFee: 0,
     serviceFee: 0,
@@ -2213,7 +2213,7 @@ const RAW_SERVICES: ServiceItem[] = [
     requiredDocumentsEn: [
       'Valid DET Trade License (Restaurant, Café, Catering, or Foodstuff Trading) and Ejari',
       'Arabic/English food packaging artwork showing ingredients, nutrition facts & shelf-life (for FIRS)',
-      'Approved DM Pest Control contract and staff Occupational Health Cards (OHC — issued on-site at KBC!)'
+      'Approved DM Pest Control contract and staff Occupational Health Cards (OHC — issued on-site at Emirates Business Center!)'
     ],
     requiredDocumentsAr: [
       'رخصة تجارية سارية (مطعم، مقهى، تموين، أو تجارة مواد غذائية) وعقد إيجاري',
@@ -2946,8 +2946,8 @@ const RAW_SERVICES: ServiceItem[] = [
     vipFastTrackFee: 60,
     processingTimeEn: 'Instant / 45 Minutes',
     processingTimeAr: 'فوري / 45 دقيقة',
-    authorityEn: 'Karama Business Center Corporate Typing Desk',
-    authorityAr: 'مركز الكرامة للأعمال - قسم الطباعة المؤسسية',
+    authorityEn: 'Emirates Business Center Corporate Typing Desk',
+    authorityAr: 'مركز الإمارات للأعمال - قسم الطباعة المؤسسية',
     requiredDocumentsEn: [
       'DED or Free Zone Trade License and Memorandum of Association (MOA)',
       'Signatory Emirates ID / passport details and bank compliance checklist',
@@ -3133,11 +3133,11 @@ const RAW_SERVICES: ServiceItem[] = [
     authorityAr: 'صحة دبي - مسار فحص السيارات بالكرامة (سالم)',
     requiredDocumentsEn: [
       'Original Passport, visa copy, and Emirates ID form',
-      'Vehicle arrival at Karama Business Center drive-through bay'
+      'Vehicle arrival at Emirates Business Center drive-through bay'
     ],
     requiredDocumentsAr: [
       'جواز السفر الأصلي وتأشيرة الإقامة واستمارة الهوية',
-      'الوصول بالمركبة للمسار المخصص بمركز الكرامة للأعمال'
+      'الوصول بالمركبة للمسار المخصص بمركز الإمارات للأعمال'
     ],
     keyBenefitsEn: [
       'Zero waiting room visits: perfect for executives, pregnant mothers, and elderly family members',
@@ -3463,12 +3463,12 @@ const RAW_SERVICES: ServiceItem[] = [
     keyBenefitsEn: [
       'Interactive lectures delivered in 10+ languages (Urdu, Hindi, Tagalog, Bengali, etc.)',
       'Instant electronic Tawjeeh Certificate upload required for residence visa stamping',
-      'Comfortable state-of-the-art training auditoriums at Karama Business Center'
+      'Comfortable state-of-the-art training auditoriums at Emirates Business Center'
     ],
     keyBenefitsAr: [
       'محاضرات تفاعلية متعددة اللغات (الأردية، الهندية، التاغالوغ، البنغالية، وغيرها)',
       'إصدار فوري لشهادة توجيه الرقمية الإلزامية لاستكمال تثبيت تأشيرة الإقامة',
-      'قاعات تدريب وتوعية حديثة ومجهزة بالكامل بمركز الكرامة للأعمال'
+      'قاعات تدريب وتوعية حديثة ومجهزة بالكامل بمركز الإمارات للأعمال'
     ],
     isPopular: true
   },
@@ -3485,8 +3485,8 @@ const RAW_SERVICES: ServiceItem[] = [
     vipFastTrackFee: 40,
     processingTimeEn: 'Same Day / 24 Hours',
     processingTimeAr: 'نفس اليوم / 24 ساعة',
-    authorityEn: 'Zajel Courier / Karama Business Center',
-    authorityAr: 'بريد زاجل / مركز الكرامة للأعمال',
+    authorityEn: 'Zajel Courier / Emirates Business Center',
+    authorityAr: 'بريد زاجل / مركز الإمارات للأعمال',
     requiredDocumentsEn: [
       'Government application transaction tracking token or airway bill (AWB)',
       'Valid recipient phone number and delivery physical address in UAE'
@@ -3735,17 +3735,17 @@ const RAW_SERVICES: ServiceItem[] = [
     id: 'vip-majlis-executive-lounge',
     departmentId: 'vip-mobile',
     titleEn: 'Private Executive VIP Majlis Concierge Suite',
-    titleAr: 'مجلس كبار الشخصيات والاستقبال التنفيذي الخاص (مركز الكرامة للأعمال)',
+    titleAr: 'مجلس كبار الشخصيات والاستقبال التنفيذي الخاص (مركز الإمارات للأعمال)',
     category: 'vip',
-    shortDescEn: 'Ultra-exclusive private hospitality majlis suite at Karama Business Center with reserved valet parking, personal senior case manager, and expedited executive processing for Golden Visas and corporate deeds.',
-    shortDescAr: 'جناح الضيافة والمجلس الفاخر الخاص لكبار الشخصيات بمركز الكرامة للأعمال مع مواقف خاصة، خدمة صف السيارات، ومستشار حكومي مخصص لإنجاز المعاملات بأعلى درجات الرفاهية.',
+    shortDescEn: 'Ultra-exclusive private hospitality majlis suite at Emirates Business Center with reserved valet parking, personal senior case manager, and expedited executive processing for Golden Visas and corporate deeds.',
+    shortDescAr: 'جناح الضيافة والمجلس الفاخر الخاص لكبار الشخصيات بمركز الإمارات للأعمال مع مواقف خاصة، خدمة صف السيارات، ومستشار حكومي مخصص لإنجاز المعاملات بأعلى درجات الرفاهية.',
     govFee: 500,
     serviceFee: 0,
     vipFastTrackFee: 0,
     processingTimeEn: 'Express Concierge Processing',
     processingTimeAr: 'إنجاز فوري استثنائي',
-    authorityEn: 'Karama Business Center VIP Desk',
-    authorityAr: 'مكتب كبار الشخصيات - مركز الكرامة للأعمال',
+    authorityEn: 'Emirates Business Center VIP Desk',
+    authorityAr: 'مكتب كبار الشخصيات - مركز الإمارات للأعمال',
     requiredDocumentsEn: [
       'Valid identity documents for the intended government transactions',
       'VIP booking reservation reference'

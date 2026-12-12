@@ -166,18 +166,18 @@ export const WhyChooseUs: React.FC<WhyChooseUsProps> = ({
               <span>{isAr ? 'التميز والاعتماد المؤسسي' : 'Sovereign Excellence & Governance'}</span>
             </div>
 
-            {/* Heading with "Karama Business Center" highlighted in brand green */}
+            {/* Heading with "Emirates Business Center" highlighted in brand green */}
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight leading-snug">
               {isAr ? (
                 <>
                   ستة أسباب تجعل{' '}
-                  <span className="text-[#128B94] font-black">مركز الكرامة للأعمال</span>{' '}
+                  <span className="text-[#128B94] font-black">مركز الإمارات للأعمال</span>{' '}
                   وجهتك الحكومية الأولى
                 </>
               ) : (
                 <>
                   Why Dubai Chooses{' '}
-                  <span className="text-[#128B94] font-black">Karama Business Center</span>
+                  <span className="text-[#128B94] font-black">Emirates Business Center</span>
                 </>
               )}
             </h2>

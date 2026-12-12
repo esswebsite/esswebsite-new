@@ -101,7 +101,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              {isAr ? 'تواصل معنا وزيارة مركز الكرامة للأعمال' : 'Contact Karama Business Center & ESS'}
+              {isAr ? 'تواصل معنا وزيارة مركز الإمارات للأعمال' : 'Contact Emirates Business Center & ESS'}
             </h1>
 
             <p className="text-sm sm:text-base text-teal-50/90 leading-relaxed">
@@ -148,7 +148,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                     {isAr ? 'المقر الرئيسي · دبي' : 'Flagship Center · Dubai'}
                   </h3>
                   <p className="text-xs text-slate-500">
-                    {isAr ? 'مركز الكرامة للأعمال والإمارات لخدمات رجال الأعمال' : 'Karama Business Center & Emirates Secretarial Services'}
+                    {isAr ? 'مركز الإمارات للأعمال والإمارات لخدمات رجال الأعمال' : 'Emirates Business Center & Emirates Secretarial Services'}
                   </p>
                 </div>
               </div>

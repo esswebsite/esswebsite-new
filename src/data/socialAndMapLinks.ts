@@ -1,17 +1,17 @@
 /**
  * Official verified social media channels, Google Business Profile, and Google Maps embed configuration
- * for Karama Business Center (KBC) & Emirates Secretarial Services (ESS) / KMFC.
+ * for Karama Medical Fitness Center (KMFC) & Emirates Secretarial Services (ESS) / Emirates Business Center.
  */
 
 export const OFFICIAL_SOCIAL_LINKS = {
-  instagram: 'https://www.instagram.com/karamacenter.ae/',
-  facebook: 'https://www.facebook.com/karamabusiness.ae/',
-  linkedin: 'https://www.linkedin.com/company/karamacenter-ae/posts/?viewAsMember=true',
-  tiktok: 'https://www.tiktok.com/@karamabusinesscenter',
+  instagram: 'https://www.instagram.com/karamamedicalfitnesscenter/',
+  facebook: 'https://www.facebook.com/KaramaMedicalFitnessCenter',
+  linkedin: 'https://www.linkedin.com/company/karamamedicalfitnesscenter/',
+  tiktok: 'https://www.tiktok.com/@karamamedicalcenter.kmfc',
 } as const;
 
 export const OFFICIAL_MAPS = {
-  shareUrl: 'https://share.google/Ya8WtwPIaBYSwUKQ7',
+  shareUrl: 'https://share.google/ZfP0R890gVJxn7aG0',
   embedIframeUrl:
     'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3716.823654789384!2d55.309525!3d25.2453731!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f42d5daeab927%3A0xfdc87d85f9e5af4e!2sKarama%20Medical%20Fitness%20Express%20service%20Center%20-%20KMFC!5e1!3m2!1sen!2sae!4v1792662438593!5m2!1sen!2sae',
   placeName: 'Karama Medical Fitness Express service Center - KMFC',

@@ -423,8 +423,8 @@ export const BlogPage: React.FC<BlogPageProps> = ({
               <div>
                 <h3 className="text-sm sm:text-base font-bold text-slate-900 mb-1">
                   {isAr
-                    ? 'مركز الكرامة للأعمال (KBC) وإمارات سكرتاريال سيرفيسز ش.ذ.م.م'
-                    : 'Karama Business Center (KBC) & Emirates Secretarial Services LLC'}
+                    ? 'مركز الإمارات للأعمال وإمارات سكرتاريال سيرفيسز ش.ذ.م.م'
+                    : 'Emirates Business Center & Emirates Secretarial Services LLC'}
                 </h3>
                 <p className="text-xs text-slate-600 leading-relaxed max-w-2xl">
                   {isAr

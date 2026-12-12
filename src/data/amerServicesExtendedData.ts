@@ -33,8 +33,8 @@ export interface ServiceRichDetails {
 const COMMON_GALLERY: GalleryImage[] = [
   {
     url: heroCenterImage,
-    titleEn: 'Authorized Amer Center Hall at Karama Business Center',
-    titleAr: 'صالة مركز آمر المعتمد في مركز الكرامة للأعمال',
+    titleEn: 'Authorized Amer Center Hall at Emirates Business Center',
+    titleAr: 'صالة مركز آمر المعتمد في مركز الإمارات للأعمال',
     captionEn: 'Main government transaction hall handling Dubai residency, employment visas, and entry permits with direct GDRFA connectivity.',
     captionAr: 'منصات الخدمة الرئيسية لإنجاز معاملات الإقامة وأذونات الدخول بربط إلكتروني مباشر مع إقامة دبي.',
   },
@@ -66,12 +66,12 @@ export const AMER_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   // 1. RESIDENCY VISA (NEW) - Inside & Outside UAE
   // =========================================================================
   'amer-residency-visa-new': {
-    detailedOverviewEn: `Applying for a new UAE residency visa in Dubai is a formal sovereign procedure governed by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an end-to-end, fully transparent service for issuing new employment visas, partner/investor visas, and private corporate residencies.
+    detailedOverviewEn: `Applying for a new UAE residency visa in Dubai is a formal sovereign procedure governed by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP). At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an end-to-end, fully transparent service for issuing new employment visas, partner/investor visas, and private corporate residencies.
 
 Whether the applicant is currently inside the UAE on an entry permit, tourist visa, or cancelled status, or arriving fresh from overseas, our dedicated immigration department coordinates every milestone seamlessly. Our flagship facility in Al Karama (conveniently situated next to the Karama Post Office) directly houses the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric fingerprint capture desks. This unique integrated facility means applicants do not need to commute across multiple government departments in Dubai. In one streamlined visit, you can complete document pre-auditing, entry permit issuance, in-country status change, urgent venous blood testing, digital chest X-ray screening, and Emirates ID biometric registration.
 
 Every single application undergoes a strict three-tier verification protocol conducted by senior Amer consultants to ensure complete conformity with Ministry of Human Resources and Emiratisation (MoHRE) occupational skill matrices and Dubai Department of Economy and Tourism (DET) commercial mandates. We eliminate rejection risks and unexpected delays through complete document pre-audit: both Inside UAE and Outside UAE packages encompass entry permits, status change, Emirates ID typing, DHA medical fitness testing, and visa stamping under official GDRFA authority. For business founders, executive directors, and corporate teams with urgent onboarding deadlines, our private VIP Majlis fast-track lane provides expedited priority processing and streamlined delivery.`,
-    detailedOverviewAr: `تعتبر معالجة وإصدار تأشيرة الإقامة الجديدة في دبي إجراءً قانونياً سيادياً يتبع للإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) والهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP). ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر حلاً حكومياً متكاملاً وشاملاً لإصدار وتثبيت الإقامات الجديدة للموظفين والشركاء والمستثمرين.
+    detailedOverviewAr: `تعتبر معالجة وإصدار تأشيرة الإقامة الجديدة في دبي إجراءً قانونياً سيادياً يتبع للإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) والهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP). ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر حلاً حكومياً متكاملاً وشاملاً لإصدار وتثبيت الإقامات الجديدة للموظفين والشركاء والمستثمرين.
 
 سواء كان المتعامل متواجداً داخل الدولة بتأشيرة زيارة وسياحة أو قادماً من خارج الإمارات، يتولى فريقنا المتخصص إنجاز كافة المراحل الإجرائية تحت سقف واحد. يتميز مقرنا في الكرامة (بجوار بريد الكرامة) باحتضان مركز الكرامة للياقة الطبية السريعة (KMFC) — المعروف شعبياً في دبي بمركز الكرامة الطبي — إلى جانب منصات البصمة البيومترية المعتمدة للهيئة الاتحادية. هذا التكامل الفريد يوفر على الشركات والمتعاملين عناء التنقل بين الدوائر، ويتيح إنجاز تدقيق المستندات، إصدار إذن الدخول، تعديل الوضع، الفحص الطبي السريع وبصمة الهوية في زيارة واحدة منسقة.
 
@@ -139,12 +139,12 @@ Every single application undergoes a strict three-tier verification protocol con
       {
         questionEn: 'Do I need to visit separate centers for medical testing and fingerprinting?',
         questionAr: 'هل يلزم زيارة مراكز منفصلة لإجراء الفحص الطبي وبصمة الهوية؟',
-        answerEn: 'No. At Karama Business Center (KBC), we integrate authorized Amer Center services with the on-site Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) and ICP biometrics. You can accomplish your medical examination, blood test, chest X-ray, and biometric fingerprinting at our single location next to Karama Post Office.',
-        answerAr: 'لا، يتميز مركز الكرامة للأعمال (KBC) باحتضان خدمات مركز آمر الرسمية مع مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات بصمة الهوية الاتحادية في نفس المبنى بجوار بريد الكرامة، مما يتيح لك إنجاز كافة المراحل في زيارة واحدة.',
+        answerEn: 'No. At Emirates Business Center, we integrate authorized Amer Center services with the on-site Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) and ICP biometrics. You can accomplish your medical examination, blood test, chest X-ray, and biometric fingerprinting at our single location next to Karama Post Office.',
+        answerAr: 'لا، يتميز مركز الإمارات للأعمال باحتضان خدمات مركز آمر الرسمية مع مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات بصمة الهوية الاتحادية في نفس المبنى بجوار بريد الكرامة، مما يتيح لك إنجاز كافة المراحل في زيارة واحدة.',
       },
       {
-        questionEn: 'How long does the new residence visa process take at Karama Business Center?',
-        questionAr: 'كم يستغرق إنجاز تأشيرة الإقامة الجديدة في مركز الكرامة للأعمال؟',
+        questionEn: 'How long does the new residence visa process take at Emirates Business Center?',
+        questionAr: 'كم يستغرق إنجاز تأشيرة الإقامة الجديدة في مركز الإمارات للأعمال؟',
         answerEn: 'Standard processing takes 24 to 48 working hours from initial entry permit lodgement to final electronic residence approval. If you choose our VIP Majlis express lane, medical results are expedited in 2 to 4 hours and your residency is stamped on the very same day.',
         answerAr: 'يستغرق المسار العادي من 24 إلى 48 ساعة عمل من تاريخ التقديم حتى اعتماد الإقامة الإلكترونية. وفي حال اختيار مسار VIP بمجلس كبار الشخصيات، تظهر نتيجة الفحص الطبي خلال ساعتين إلى 4 ساعات ويتم اعتماد الإقامة في نفس اليوم.',
       },
@@ -164,8 +164,8 @@ Every single application undergoes a strict three-tier verification protocol con
         companyAr: 'المنصور للخدمات اللوجستية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Handled residency visas for 8 of our incoming European engineers. Having Amer services, DHA medical testing, and ICP biometrics right inside Karama Business Center saved our company days of transit time. Completely seamless execution.',
-        commentAr: 'أنجزوا إقامات 8 مهندسين جدد لشركتنا. وجود مركز آمر وفحص الكرامة الطبي وبصمة الهوية في نفس مبنى مركز الكرامة للأعمال وفر علينا أياماً طويلة من التنقل. خدمة حكومية نموذجية.',
+        commentEn: 'Handled residency visas for 8 of our incoming European engineers. Having Amer services, DHA medical testing, and ICP biometrics right inside Emirates Business Center saved our company days of transit time. Completely seamless execution.',
+        commentAr: 'أنجزوا إقامات 8 مهندسين جدد لشركتنا. وجود مركز آمر وفحص الكرامة الطبي وبصمة الهوية في نفس مبنى مركز الإمارات للأعمال وفر علينا أياماً طويلة من التنقل. خدمة حكومية نموذجية.',
       },
       {
         name: 'Dr. Rebecca Vance',
@@ -175,13 +175,13 @@ Every single application undergoes a strict three-tier verification protocol con
         companyAr: 'ميد لايف للرعاية الصحية',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'The VIP Majlis service at Karama Business Center is outstanding. My blood test at Karama Medical Center was done in minutes, biometrics completed down the hall, and my residence approval arrived on my phone that evening.',
-        commentAr: 'خدمة المجلس VIP في مركز الكرامة للأعمال راقية جداً. تم سحب الدم في مركز الكرامة الطبي خلال دقائق وبصمة الهوية بنفس الممر، ووصلت موافقة الإقامة إلى هاتفي في نفس المساء.',
+        commentEn: 'The VIP Majlis service at Emirates Business Center is outstanding. My blood test at Karama Medical Center was done in minutes, biometrics completed down the hall, and my residence approval arrived on my phone that evening.',
+        commentAr: 'خدمة المجلس VIP في مركز الإمارات للأعمال راقية جداً. تم سحب الدم في مركز الكرامة الطبي خلال دقائق وبصمة الهوية بنفس الممر، ووصلت موافقة الإقامة إلى هاتفي في نفس المساء.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Karama Medical Center',
         'Karama Medical Fitness Express KMFC',
         'Amer Center Dubai',
@@ -190,7 +190,7 @@ Every single application undergoes a strict three-tier verification protocol con
         'GDRFA Dubai Visa Typing',
       ],
       longTail: [
-        'how to apply for new residency visa at Karama Business Center',
+        'how to apply for new residency visa at Emirates Business Center',
         'cost of inside UAE residency visa Amer center Dubai',
         'Karama medical fitness test timings for employment visa',
         'best Amer center with on site medical fitness Karama',
@@ -199,8 +199,8 @@ Every single application undergoes a strict three-tier verification protocol con
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Karama Business Center Main Amer Processing Hall & Integrated Medical Wing',
-      captionAr: 'الصالة الرئيسية لمركز آمر المعتمد وجناح الفحص الطبي في مركز الكرامة للأعمال',
+      captionEn: 'Emirates Business Center Main Amer Processing Hall & Integrated Medical Wing',
+      captionAr: 'الصالة الرئيسية لمركز آمر المعتمد وجناح الفحص الطبي في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -210,12 +210,12 @@ Every single application undergoes a strict three-tier verification protocol con
   // 2. RESIDENCY VISA (RENEWAL) - 2-Year & 3-Year
   // =========================================================================
   'amer-residency-visa-renewal': {
-    detailedOverviewEn: `Renewing your UAE residency visa in Dubai is a critical legal and regulatory compliance requirement that must be undertaken before your existing permit expires or within the statutory 30-day grace period granted by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an effortless, high-speed residency renewal service for company employees, private investors, business partners, and sponsored family dependents.
+    detailedOverviewEn: `Renewing your UAE residency visa in Dubai is a critical legal and regulatory compliance requirement that must be undertaken before your existing permit expires or within the statutory 30-day grace period granted by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an effortless, high-speed residency renewal service for company employees, private investors, business partners, and sponsored family dependents.
 
 Our comprehensive renewal protocol is specifically engineered to eliminate late submission fines, administrative rejections, and unnecessary trips across Dubai. Because our flagship government campus in Al Karama (situated right next to the Karama Post Office) directly accommodates the Karama Medical Fitness Express Service Center (KMFC) — widely searched and recognized across Dubai as Karama Medical Center — you can complete every mandatory statutory step in a single visit. Upon arrival, our authorized immigration typists conduct an immediate document pre-audit, lodge your Emirates ID renewal application through the ICP federal gateway, and escort you directly to the medical wing for urgent venous blood sampling and digital chest radiography.
 
 Through our direct ministerial server connectivity with both GDRFA Dubai and the Dubai Health Authority (DHA Salem portal), renewal clearances that previously took days are processed within hours. Our transparent official procedure follows strict government standards with immediate receipts for all statutory typing and clearances. Clients requiring expedited turnaround can leverage our VIP Majlis lounge, where medical fitness test results from Karama Medical Center are fast-tracked within 2 hours or 6 hours, enabling same-day residency renewal approval. From updated salary certificates and valid Ejari contracts to domestic staff clearances, our dedicated case officers oversee your file through to the instant digital residency issuance synced directly with your UAE Pass application. We ensure full compliance with the latest immigration directives, protecting you from unexpected overstay penalties and keeping your official status in Dubai completely secure and up to date.`,
-    detailedOverviewAr: `يعد تجديد تأشيرة الإقامة في دبي خطوة قانونية بالغة الأهمية يتعين بدؤها قبل انتهاء الإقامة الحالية أو خلال فترة السماح الرسمية المحددة بثلاثين يوماً من إقامة دبي (GDRFA). ومن خلال مركز الكرامة للأعمال (KBC) الحاصل على ترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تجديد سريعة ومضمونة لإقامات العمل والاستثمار والأسرة.
+    detailedOverviewAr: `يعد تجديد تأشيرة الإقامة في دبي خطوة قانونية بالغة الأهمية يتعين بدؤها قبل انتهاء الإقامة الحالية أو خلال فترة السماح الرسمية المحددة بثلاثين يوماً من إقامة دبي (GDRFA). ومن خلال مركز الإمارات للأعمال الحاصل على ترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تجديد سريعة ومضمونة لإقامات العمل والاستثمار والأسرة.
 
 تم تصميم منظومة التجديد لدينا لتفادي غرامات التأخير وتصفير البيروقراطية والتنقل بين الدوائر في دبي. يضم مجمعنا الحكومي المتكامل في الكرامة (بجوار بريد الكرامة) مركز الكرامة للياقة الطبية السريعة (KMFC) — المعروف شعبياً في دبي بمركز الكرامة الطبي — مما يمكنك من إنجاز تجديد الهوية الإماراتية عبر بوابة الهوية والجنسية، وطباعة الفحص الطبي، وإجراء فحص الدم والأشعة في نفس اللحظة تحت سقف واحد.
 
@@ -281,16 +281,16 @@ Through our direct ministerial server connectivity with both GDRFA Dubai and the
         answerAr: 'وفقاً لأنظمة إقامة دبي، يمكنك تجديد الإقامة حتى 6 أشهر قبل تاريخ انتهائها دون الحاجة لأي موافقة استثنائية. وفي حال انتهائها، تمنحك الحكومة فترة سماح لمدة 30 يوماً للتجديد دون غرامات.',
       },
       {
-        questionEn: 'Can I complete medical test and ID renewal at Karama Business Center together?',
-        questionAr: 'هل يمكن إنجاز الفحص الطبي وتجديد الهوية في مركز الكرامة للأعمال معاً؟',
-        answerEn: 'Yes. Karama Business Center (KBC) directly houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) alongside authorized ICP Emirates ID counters. You can complete both requirements in one visit.',
-        answerAr: 'نعم بالتأكيد. يضم مركز الكرامة للأعمال (KBC) مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) مع منصات الهوية الاتحادية، مما يمكنك من إنجازهما في زيارة واحدة.',
+        questionEn: 'Can I complete medical test and ID renewal at Emirates Business Center together?',
+        questionAr: 'هل يمكن إنجاز الفحص الطبي وتجديد الهوية في مركز الإمارات للأعمال معاً؟',
+        answerEn: 'Yes. Emirates Business Center directly houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) alongside authorized ICP Emirates ID counters. You can complete both requirements in one visit.',
+        answerAr: 'نعم بالتأكيد. يضم مركز الإمارات للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) مع منصات الهوية الاتحادية، مما يمكنك من إنجازهما في زيارة واحدة.',
       },
       {
         questionEn: 'What happens if my residency expired beyond the 30-day grace period?',
         questionAr: 'ماذا يحدث إذا تجاوزت فترة السماح البالغة 30 يوماً بعد انتهاء الإقامة؟',
-        answerEn: 'Overstay fines accrue at AED 50 per day after the grace period ends. Our Amer Center desk at Karama Business Center can calculate your exact fines, submit an official fine waiver petition to GDRFA, and clear the file prior to renewal.',
-        answerAr: 'تُحتسب غرامات تأخير بقيمة 50 درهماً عن كل يوم بعد انتهاء فترة السماح. ويمكن لمكتب آمر في مركز الكرامة للأعمال احتساب الغرامات وتقديم طلب استرحام وتخفيض رسمي لاعتماده قبل التجديد.',
+        answerEn: 'Overstay fines accrue at AED 50 per day after the grace period ends. Our Amer Center desk at Emirates Business Center can calculate your exact fines, submit an official fine waiver petition to GDRFA, and clear the file prior to renewal.',
+        answerAr: 'تُحتسب غرامات تأخير بقيمة 50 درهماً عن كل يوم بعد انتهاء فترة السماح. ويمكن لمكتب آمر في مركز الإمارات للأعمال احتساب الغرامات وتقديم طلب استرحام وتخفيض رسمي لاعتماده قبل التجديد.',
       },
       {
         questionEn: 'How fast can I get medical test results for my residency renewal?',
@@ -308,8 +308,8 @@ Through our direct ministerial server connectivity with both GDRFA Dubai and the
         companyAr: 'مؤسسة الخليج للتجارة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed my partner visa and 4 employee visas at Karama Business Center. The speed was unbelievable — blood test at Karama Medical Center at 9:00 AM, VIP results by 11:30 AM, and all 5 renewals stamped by 3:00 PM. Highly professional team at ESS.',
-        commentAr: 'جددت إقامتي كشريك وإقامات 4 موظفين في مركز الكرامة للأعمال. السرعة مذهلة — فحص الدم في مركز الكرامة الطبي الساعة 9 صباحاً، والنتيجة VIP الساعة 11:30، واعتمدت الإقامات الخمس الساعة 3 عصراً. فريق ممتاز في ESS.',
+        commentEn: 'Renewed my partner visa and 4 employee visas at Emirates Business Center. The speed was unbelievable — blood test at Karama Medical Center at 9:00 AM, VIP results by 11:30 AM, and all 5 renewals stamped by 3:00 PM. Highly professional team at ESS.',
+        commentAr: 'جددت إقامتي كشريك وإقامات 4 موظفين في مركز الإمارات للأعمال. السرعة مذهلة — فحص الدم في مركز الكرامة الطبي الساعة 9 صباحاً، والنتيجة VIP الساعة 11:30، واعتمدت الإقامات الخمس الساعة 3 عصراً. فريق ممتاز في ESS.',
       },
       {
         name: 'Fatima Al-Zahra',
@@ -319,13 +319,13 @@ Through our direct ministerial server connectivity with both GDRFA Dubai and the
         companyAr: 'مستثمر مستقل',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'No waiting lines and zero stress. The VIP lounge at Karama Business Center handled my Emirates ID typing and guided me right into Karama Medical Center. Renewal approved before I even got home.',
-        commentAr: 'بدون أي طوابير انتظار أو إرهاق. استقبلوني في صالة VIP بمركز الكرامة للأعمال وطبعوا الهوية ورافقوني لمركز الكرامة الطبي. تم اعتماد التجديد قبل وصولي للمنزل.',
+        commentEn: 'No waiting lines and zero stress. The VIP lounge at Emirates Business Center handled my Emirates ID typing and guided me right into Karama Medical Center. Renewal approved before I even got home.',
+        commentAr: 'بدون أي طوابير انتظار أو إرهاق. استقبلوني في صالة VIP بمركز الإمارات للأعمال وطبعوا الهوية ورافقوني لمركز الكرامة الطبي. تم اعتماد التجديد قبل وصولي للمنزل.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Karama Medical Center Renewal',
         'Karama Medical Fitness Express KMFC',
         'Dubai Residence Visa Renewal',
@@ -334,7 +334,7 @@ Through our direct ministerial server connectivity with both GDRFA Dubai and the
         'Emirates ID Renewal Dubai',
       ],
       longTail: [
-        'how to renew residence visa in Karama Business Center',
+        'how to renew residence visa in Emirates Business Center',
         'Karama medical fitness renewal test timing and cost',
         'fastest residency renewal Amer center Dubai 24 hours',
         'Dubai visa renewal cost breakdown inside UAE Amer',
@@ -343,8 +343,8 @@ Through our direct ministerial server connectivity with both GDRFA Dubai and the
     },
     featuredFacilityImage: {
       url: smartDeskImage,
-      captionEn: 'Integrated Medical Fitness & Emirates ID Typing Desks at Karama Business Center',
-      captionAr: 'منصات طباعة الفحص الطبي وبطاقة الهوية المدمجة في مركز الكرامة للأعمال',
+      captionEn: 'Integrated Medical Fitness & Emirates ID Typing Desks at Emirates Business Center',
+      captionAr: 'منصات طباعة الفحص الطبي وبطاقة الهوية المدمجة في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -356,12 +356,12 @@ Through our direct ministerial server connectivity with both GDRFA Dubai and the
   'amer-residency-visa-cancellation': {
     detailedOverviewEn: `Cancelling a UAE residence visa in Dubai is a formal regulatory procedure governed by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Ministry of Human Resources and Emiratisation (MoHRE). Whether an employee is transitioning to a new employer, an expatriate family is relocating, or an investor is restructuring commercial entities, formal visa cancellation must be executed accurately to secure official departure clearances and prevent late overstay penalties.
 
-At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), our dedicated immigration officers handle complete residence visa cancellations with maximum speed and zero friction. Located centrally in Al Karama (Ground Floor, Al Fajer Building, opposite the Central Karama Post Office), our team conducts a thorough pre-audit of all statutory clearance documents—including electronic labor card cancellations, partner share liquidations, or family file sequencing (ensuring dependent family visas are cancelled before the principal sponsor's file is closed).
+At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), our dedicated immigration officers handle complete residence visa cancellations with maximum speed and zero friction. Located centrally in Al Karama (Ground Floor, Al Fajer Building, opposite the Central Karama Post Office), our team conducts a thorough pre-audit of all statutory clearance documents—including electronic labor card cancellations, partner share liquidations, or family file sequencing (ensuring dependent family visas are cancelled before the principal sponsor's file is closed).
 
 Upon submission through our direct ministerial link to GDRFA Dubai, official cancellation permits are approved within 2 to 24 hours. Following cancellation, applicants receive their official GDRFA Cancellation Clearance Certificate, activating their statutory grace period (ranging from 30 up to 180 days depending on the professional skill level, investor category, or Golden Visa classification). During this grace window, our on-site team assists you in transitioning to a new residency visa, issuing a visit visa, or finalizing legal exit protocols without fines.`,
     detailedOverviewAr: `يعد إلغاء تأشيرة الإقامة في دبي إجراءً قانونياً تنظيمياً يخضع لضوابط الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) ووزارة الموارد البشرية والتوطين (MoHRE). وسواء كان الإلغاء بهدف الانتقال إلى صاحب عمل جديد، أو مغادرة الدولة، أو إعادة هيكلة الشركات للمستثمرين، فإن الإلغاء القانوني الدقيق يضمن استخراج براءة الذمة الرسمية وتفادي غرامات التأخير.
 
-ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، يتولى فريقنا المختص إنجاز معاملات إلغاء الإقامة بأعلى درجات السرعة والدقة. في مقرنا الاستراتيجي بمنطقة الكرامة (الطابق الأرضي، بناية الفجر، مقابل بريد الكرامة المركزي)، نقوم بالتدقيق المسبق لكافة المتطلبات—بما في ذلك إلغاء بطاقة وتصريح العمل للموظفين، وتنازل الشركاء، وإلغاء إقامات أفراد الأسرة المكفولين مسبقاً قبل إلغاء إقامة الكفيل الرئيسي.
+ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، يتولى فريقنا المختص إنجاز معاملات إلغاء الإقامة بأعلى درجات السرعة والدقة. في مقرنا الاستراتيجي بمنطقة الكرامة (الطابق الأرضي، بناية الفجر، مقابل بريد الكرامة المركزي)، نقوم بالتدقيق المسبق لكافة المتطلبات—بما في ذلك إلغاء بطاقة وتصريح العمل للموظفين، وتنازل الشركاء، وإلغاء إقامات أفراد الأسرة المكفولين مسبقاً قبل إلغاء إقامة الكفيل الرئيسي.
 
 وبفضل الربط الإلكتروني المباشر مع خوادم إقامة دبي، تصدر موافقة الإلغاء خلال 2 إلى 24 ساعة مع تسليم شهادة الإلغاء الرسمية وتفعيل فترة السماح القانونية (من 30 إلى 180 يوماً بحسب المستوى المهني وفئة التأشيرة). ويتيح لك مركزنا الاستفادة من هذه الفترة لتعديل الوضع على كفيل جديد أو تأشيرة سياحية دون مغادرة الدولة.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022 on Residence Regulations, and GDRFA Dubai Visa Cancellation & Grace Period Directives.`,
@@ -463,8 +463,8 @@ Upon submission through our direct ministerial link to GDRFA Dubai, official can
         companyAr: 'برايم ستار العقارية',
         rating: 5,
         date: 'February 2026',
-        commentEn: 'Very organized team at Karama Business Center opposite the Post Office. Cancelled my dependent visas and transferred immediately to my new company sponsor.',
-        commentAr: 'فريق منظم جداً في مركز الكرامة للأعمال مقابل البريد المركزي. ألغيت إقامات الأسرة ونقلتها مباشرة إلى كفيلي الجديد بكل احترافية.',
+        commentEn: 'Very organized team at Emirates Business Center opposite the Post Office. Cancelled my dependent visas and transferred immediately to my new company sponsor.',
+        commentAr: 'فريق منظم جداً في مركز الإمارات للأعمال مقابل البريد المركزي. ألغيت إقامات الأسرة ونقلتها مباشرة إلى كفيلي الجديد بكل احترافية.',
       },
     ],
     targetKeywords: {
@@ -486,7 +486,7 @@ Upon submission through our direct ministerial link to GDRFA Dubai, official can
     featuredFacilityImage: {
       url: heroCenterImage,
       captionEn: 'Authorized Amer Center Immigration Stamping & Cancellation Counter',
-      captionAr: 'منصات إلغاء وتثبيت الإقامات بمركز آمر المعتمد في مركز الكرامة للأعمال',
+      captionAr: 'منصات إلغاء وتثبيت الإقامات بمركز آمر المعتمد في مركز الإمارات للأعمال',
       locationBadgeEn: 'Ground Floor, Al Fajer Building, Al Karama, Dubai',
       locationBadgeAr: 'الطابق الأرضي، بناية الفجر، الكرامة، دبي',
     },
@@ -496,12 +496,12 @@ Upon submission through our direct ministerial link to GDRFA Dubai, official can
   // 4. GOLDEN VISA (10-YEAR UAE RESIDENCY)
   // =========================================================================
   'golden-visa-10yr': {
-    detailedOverviewEn: `The UAE Golden Visa is a premier 10-year self-sponsored residency program enacted by the UAE Federal Government to attract and retain global investors, entrepreneurs, exceptional talents, scientists, senior executives, and real estate owners. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we operate a specialized executive concierge desk dedicated exclusively to Dubai Golden Visa nominations, background audits, and GDRFA/ICP issuance.
+    detailedOverviewEn: `The UAE Golden Visa is a premier 10-year self-sponsored residency program enacted by the UAE Federal Government to attract and retain global investors, entrepreneurs, exceptional talents, scientists, senior executives, and real estate owners. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we operate a specialized executive concierge desk dedicated exclusively to Dubai Golden Visa nominations, background audits, and GDRFA/ICP issuance.
 
 Unlike conventional visas requiring a local corporate employer or national sponsor, the Golden Visa grants you 100% self-sponsored residency, complete flexibility to reside outside the UAE for unlimited periods without visa invalidation, and comprehensive sponsorship privileges for your spouse, children of any age, and domestic staff. Our government facility in Al Karama (located next to Karama Post Office) directly houses the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside high-security ICP biometric terminals. This infrastructure allows our VIP clients to undergo comprehensive file evaluation, title deed verification with Dubai Land Department (DLD), specialized medical fitness screening, and biometric capture within a private, confidential executive environment.
 
 Whether you qualify under the Real Estate Investor track (property ownership valued at AED 2,000,000 or above, including mortgaged properties with bank clearance letters), the Senior Executive track (holding an attested bachelor degree, valid Dubai employment contract, and verified monthly salary of AED 30,000+), or as an Entrepreneur, Inventor, or Medical Specialist, our senior legal advisors conduct a meticulous document pre-audit. We provide comprehensive concierge typing, title deed verification, nomination vetting, and priority medical screening at Karama Medical Center with rapid card dispatch. Our dedicated case managers coordinate every single touchpoint from initial file submission to final card delivery, ensuring total peace of mind for you and your family.`,
-    detailedOverviewAr: `تعتبر الإقامة الذهبية لدولة الإمارات العربية المتحدة برنامج إقامة سيادية ذاتية لمدة 10 سنوات أقرته القيادة الرشيدة لجذب واستبقاء المستثمرين العالميين، ورواد الأعمال، والمديرين التنفيذيين، والأطباء، والعلماء، والمواهب الاستثنائية، وملاك العقار. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر قسماً تنفيذياً متخصصاً في تدقيق وترشيح وإصدار الإقامات الذهبية عبر إقامة دبي والهيئة الاتحادية.
+    detailedOverviewAr: `تعتبر الإقامة الذهبية لدولة الإمارات العربية المتحدة برنامج إقامة سيادية ذاتية لمدة 10 سنوات أقرته القيادة الرشيدة لجذب واستبقاء المستثمرين العالميين، ورواد الأعمال، والمديرين التنفيذيين، والأطباء، والعلماء، والمواهب الاستثنائية، وملاك العقار. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر قسماً تنفيذياً متخصصاً في تدقيق وترشيح وإصدار الإقامات الذهبية عبر إقامة دبي والهيئة الاتحادية.
 
 تمنحك الإقامة الذهبية تملكاً وإقامة ذاتية بنسبة 100% دون الحاجة لكفيل أو ضامن محلي، مع حرية تامة في الإقامة خارج الدولة لأي مدة دون إلغاء الإقامة، وحق كفالة الأسرة والأبناء دون سقف للعمر، والعمالة المساعدة. ويتميز مركزنا في الكرامة (بجوار بريد الكرامة) باحتضان مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومنصات البصمة البيومترية ومجلس كبار الشخصيات الفاخر، مما يتيح إنجاز كافة الفحوصات والتحقق من صكوك دائرة الأراضي والأملاك في جلسة واحدة تتسم بأعلى درجات الخصوصية والراحة.
 
@@ -542,7 +542,7 @@ Whether you qualify under the Real Estate Investor track (property ownership val
       },
       {
         stepNumber: 3,
-        titleEn: 'VIP Medical Fitness & Biometrics at KBC',
+        titleEn: 'VIP Medical Fitness & Biometrics at Emirates Business Center',
         titleAr: 'الفحص الطبي والبصمة بمجلس VIP بالمركز',
         descEn: 'Fast-track medical fitness test at co-located Karama Medical Center (KMFC) with 2-hour result turnaround and VIP biometric capture.',
         descAr: 'فحص طبي عاجل في مركز الكرامة الطبي (KMFC) في نفس المبنى بنتائج خلال ساعتين والتقاط البصمة البيومترية لكبار الشخصيات.',
@@ -579,8 +579,8 @@ Whether you qualify under the Real Estate Investor track (property ownership val
         answerAr: 'نعم، يمتلك حامل الإقامة الذهبية امتيازات كفالة واسعة لكفالة الزوجة، الأبناء الذكور لأي عمر، البنات، الوالدين، والعمالة المساعدة لنفس مدة العشر سنوات.',
       },
       {
-        questionEn: 'How long does the entire Golden Visa process take at Karama Business Center?',
-        questionAr: 'كم يستغرق إنجاز ملف الإقامة الذهبية بالكامل في مركز الكرامة للأعمال؟',
+        questionEn: 'How long does the entire Golden Visa process take at Emirates Business Center?',
+        questionAr: 'كم يستغرق إنجاز ملف الإقامة الذهبية بالكامل في مركز الإمارات للأعمال؟',
         answerEn: 'From initial document submission to final approval, executive Golden Visa files typically take 48 to 72 hours. With our VIP Majlis express service, medical fitness at Karama Medical Center is expedited in 2 hours for immediate electronic stamping.',
         answerAr: 'يستغرق الملف من 48 إلى 72 ساعة من وقت تقديم المستندات حتى الاعتماد النهائي. وعبر مسار VIP بمجلس كبار الشخصيات، تصدر نتيجة الفحص من مركز الكرامة الطبي خلال ساعتين لتثبيت الإقامة فوراً.',
       },
@@ -594,8 +594,8 @@ Whether you qualify under the Real Estate Investor track (property ownership val
         companyAr: 'بيتروف كابيتال القابضة',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Flawless 10-year Golden Visa execution. Karama Business Center verified my Dubai Land Department title deeds, took my medical screening at Karama Medical Center, and handled everything with white-glove executive care in their private Majlis. Delivered my card within 3 days.',
-        commentAr: 'إنجاز لا تشوبه شائبة للإقامة الذهبية 10 سنوات. دقق مركز الكرامة للأعمال صكوك الملكية، وأجروا الفحص في مركز الكرامة الطبي، واعتنوا بكافة التفاصيل في مجلس VIP الفاخر. استلمت بطاقتي خلال 3 أيام.',
+        commentEn: 'Flawless 10-year Golden Visa execution. Emirates Business Center verified my Dubai Land Department title deeds, took my medical screening at Karama Medical Center, and handled everything with white-glove executive care in their private Majlis. Delivered my card within 3 days.',
+        commentAr: 'إنجاز لا تشوبه شائبة للإقامة الذهبية 10 سنوات. دقق مركز الإمارات للأعمال صكوك الملكية، وأجروا الفحص في مركز الكرامة الطبي، واعتنوا بكافة التفاصيل في مجلس VIP الفاخر. استلمت بطاقتي خلال 3 أيام.',
       },
       {
         name: 'Dr. Soraya Al-Hashemi',
@@ -605,13 +605,13 @@ Whether you qualify under the Real Estate Investor track (property ownership val
         companyAr: 'فينتك نيكسوس دبي',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Applied under the executive track. ESS typists at Karama Business Center cross-checked my MoHRE salary records and degree equivalency before lodgement. Zero hassle and total transparency. Outstanding government center.',
-        commentAr: 'قدمت عبر مسار المديرين التنفيذيين. دقق مستشارو ESS في مركز الكرامة للأعمال بيانات راتبي ومعادلة شهادتي قبل التقديم. دقة متناهية وبدون أي تعقيد. أفضل مركز حكومي في دبي.',
+        commentEn: 'Applied under the executive track. ESS typists at Emirates Business Center cross-checked my MoHRE salary records and degree equivalency before lodgement. Zero hassle and total transparency. Outstanding government center.',
+        commentAr: 'قدمت عبر مسار المديرين التنفيذيين. دقق مستشارو ESS في مركز الإمارات للأعمال بيانات راتبي ومعادلة شهادتي قبل التقديم. دقة متناهية وبدون أي تعقيد. أفضل مركز حكومي في دبي.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Golden Visa 10 Years',
         'Karama Medical Center Golden Visa',
         'Amer Center Golden Visa',
@@ -620,19 +620,19 @@ Whether you qualify under the Real Estate Investor track (property ownership val
         'Real Estate Golden Visa Dubai',
       ],
       longTail: [
-        'how to get 10 year golden visa at Karama Business Center',
+        'how to get 10 year golden visa at Emirates Business Center',
         'property golden visa requirements Amer center Dubai',
         'fast track golden visa medical test Karama medical center',
         'executive salary 30k golden visa requirements Dubai',
-        'cost of Dubai golden visa processing at Karama business center',
+        'cost of Dubai golden visa processing at emirates business center',
       ],
     },
     featuredFacilityImage: {
       url: vipMajlisImage,
-      captionEn: 'Private Executive VIP Majlis for Golden Visa Clients at Karama Business Center',
-      captionAr: 'مجلس كبار الشخصيات الفاخر لمعاملات الإقامة الذهبية في مركز الكرامة للأعمال',
-      locationBadgeEn: 'Executive Wing, Karama Business Center, Dubai',
-      locationBadgeAr: 'الجناح التنفيذي، مركز الكرامة للأعمال، دبي',
+      captionEn: 'Private Executive VIP Majlis for Golden Visa Clients at Emirates Business Center',
+      captionAr: 'مجلس كبار الشخصيات الفاخر لمعاملات الإقامة الذهبية في مركز الإمارات للأعمال',
+      locationBadgeEn: 'Executive Wing, Emirates Business Center, Dubai',
+      locationBadgeAr: 'الجناح التنفيذي، مركز الإمارات للأعمال، دبي',
     },
   },
 
@@ -640,12 +640,12 @@ Whether you qualify under the Real Estate Investor track (property ownership val
   // 4. FAMILY SPONSORSHIP VISA (Spouse & Children)
   // =========================================================================
   'amer-family-sponsorship-visa': {
-    detailedOverviewEn: `Sponsoring your family members in Dubai is one of the most rewarding milestones for UAE residents, and ensuring a smooth, welcoming transition for your loved ones requires rigorous adherence to the guidelines of the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Karama Business Center (KBC), operating under official Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete, family-centered sponsorship assistance covering your spouse, newborn infants, and dependent children up to 25 years old.
+    detailedOverviewEn: `Sponsoring your family members in Dubai is one of the most rewarding milestones for UAE residents, and ensuring a smooth, welcoming transition for your loved ones requires rigorous adherence to the guidelines of the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Emirates Business Center, operating under official Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete, family-centered sponsorship assistance covering your spouse, newborn infants, and dependent children up to 25 years old.
 
-The complete family sponsorship process encompasses several administrative and statutory phases: electronic file opening with immigration, family entry permit generation, in-country status regularization (if your dependents are already inside Dubai on visit or tourist visas), mandatory DHA medical fitness screening, and Emirates ID biometric processing followed by official 2-year residence visa stamping. What makes Karama Business Center the preferred destination for expatriate families across Dubai is our unified, co-located facility in Al Karama (conveniently positioned right next to the Karama Post Office). Our campus directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — widely referred to by Dubai residents as Karama Medical Center — alongside authorized ICP biometric registration desks. This eliminates the hardship of traveling with young children across multiple testing clinics and typing shops in the city.
+The complete family sponsorship process encompasses several administrative and statutory phases: electronic file opening with immigration, family entry permit generation, in-country status regularization (if your dependents are already inside Dubai on visit or tourist visas), mandatory DHA medical fitness screening, and Emirates ID biometric processing followed by official 2-year residence visa stamping. What makes Emirates Business Center the preferred destination for expatriate families across Dubai is our unified, co-located facility in Al Karama (conveniently positioned right next to the Karama Post Office). Our campus directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — widely referred to by Dubai residents as Karama Medical Center — alongside authorized ICP biometric registration desks. This eliminates the hardship of traveling with young children across multiple testing clinics and typing shops in the city.
 
 Our experienced family immigration officers review all essential prerequisites in advance, including sponsor salary criteria (minimum monthly salary of AED 4,000 or AED 3,000 with accommodation), certified Ejari tenancy contracts, and attested marriage and birth certificates legalized by the UAE Ministry of Foreign Affairs (MOFA). Families desiring maximum comfort can access our executive VIP Majlis, where blood tests and digital X-rays at Karama Medical Center are completed in complete comfort and privacy with results expedited within 2 hours.`,
-    detailedOverviewAr: `تعتبر كفالة الأسرة (الزوجة والأبناء) في دبي من أهم الخطوات التي يسعى المقيمون لإنجازها بيسر وسرعة، وتخضع لاشتراطات الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم دعماً عائلياً شاملاً لكفالة الزوجة والمواليد والأبناء حتى عمر 25 سنة.
+    detailedOverviewAr: `تعتبر كفالة الأسرة (الزوجة والأبناء) في دبي من أهم الخطوات التي يسعى المقيمون لإنجازها بيسر وسرعة، وتخضع لاشتراطات الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم دعماً عائلياً شاملاً لكفالة الزوجة والمواليد والأبناء حتى عمر 25 سنة.
 
 تشمل معاملة كفالة الأسرة فتح ملف الكفالة، إصدار إذن الدخول، تعديل الوضع الداخلي في حال التواجد داخل الدولة، إجراء الفحص الطبي، وطباعة الهوية وتثبيت الإقامة. يتميز مركزنا بالكرامة (بجوار بريد الكرامة) باحتضان مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية في نفس المكان، مما يوفر على العائلات عناء التنقل مع الأطفال بين المراكز المختلفة.
 
@@ -707,8 +707,8 @@ Our experienced family immigration officers review all essential prerequisites i
       {
         questionEn: 'Can a female resident sponsor her husband and children in Dubai?',
         questionAr: 'هل يمكن للمقيمة (المرأة العاملة) كفالة زوجها وأبنائها في دبي؟',
-        answerEn: 'Yes. Under updated UAE immigration directives, female residents holding professional, engineering, medical, or managerial occupations earning a monthly salary of AED 4,000 or above (or AED 3,000 + housing) can sponsor their husband and children through Amer at Karama Business Center.',
-        answerAr: 'نعم، وفقاً للوائح المحدثة، يحق للمرأة العاملة في المهن التخصصية أو الإدارية براتب شهري 4,000 درهم فما فوق كفالة زوجها وأبنائها عبر مكتب آمر في مركز الكرامة للأعمال.',
+        answerEn: 'Yes. Under updated UAE immigration directives, female residents holding professional, engineering, medical, or managerial occupations earning a monthly salary of AED 4,000 or above (or AED 3,000 + housing) can sponsor their husband and children through Amer at Emirates Business Center.',
+        answerAr: 'نعم، وفقاً للوائح المحدثة، يحق للمرأة العاملة في المهن التخصصية أو الإدارية براتب شهري 4,000 درهم فما فوق كفالة زوجها وأبنائها عبر مكتب آمر في مركز الإمارات للأعمال.',
       },
       {
         questionEn: 'Do young children require a medical fitness test in Dubai?',
@@ -723,10 +723,10 @@ Our experienced family immigration officers review all essential prerequisites i
         answerAr: 'وفقاً لأحدث القوانين، يمكن للوالدين كفالة الأبناء الذكور غير المتزوجين حتى سن 25 عاماً دون اشتراط إثبات الدراسة، والبنات غير المتزوجات دون أي حد أقصى للعمر.',
       },
       {
-        questionEn: 'Why should I do my family visa at Karama Business Center?',
-        questionAr: 'لماذا يفضل إنجاز تأشيرة الأسرة في مركز الكرامة للأعمال؟',
-        answerEn: 'Because Karama Business Center incorporates Amer immigration services with Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) and ICP biometrics in one building, saving your family the stress of navigating between scattered offices.',
-        answerAr: 'لأن مركز الكرامة للأعمال يجمع بين خدمات آمر وإجراءات مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) وبصمة الهوية في مبنى واحد، مما يجنب عائلتك مشقة التنقل.',
+        questionEn: 'Why should I do my family visa at Emirates Business Center?',
+        questionAr: 'لماذا يفضل إنجاز تأشيرة الأسرة في مركز الإمارات للأعمال؟',
+        answerEn: 'Because Emirates Business Center incorporates Amer immigration services with Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) and ICP biometrics in one building, saving your family the stress of navigating between scattered offices.',
+        answerAr: 'لأن مركز الإمارات للأعمال يجمع بين خدمات آمر وإجراءات مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) وبصمة الهوية في مبنى واحد، مما يجنب عائلتك مشقة التنقل.',
       },
     ],
     reviews: [
@@ -738,8 +738,8 @@ Our experienced family immigration officers review all essential prerequisites i
         companyAr: 'مستشفى دبي التخصصي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Sponsoring my wife and three children was completely seamless at Karama Business Center. The team audited our MOFA attested certificates, arranged my wife’s medical test at Karama Medical Center in 10 minutes, and delivered all visas in 24 hours. Incredible professionalism.',
-        commentAr: 'كانت كفالة زوجتي وأطفالي الثلاثة في غاية السهولة في مركز الكرامة للأعمال. دقق الفريق شهاداتنا المصدقة، وأنجزوا فحص زوجتي في مركز الكرامة الطبي خلال 10 دقائق، وصدرت الإقامات في 24 ساعة. احترافية منقطعة النظير.',
+        commentEn: 'Sponsoring my wife and three children was completely seamless at Emirates Business Center. The team audited our MOFA attested certificates, arranged my wife’s medical test at Karama Medical Center in 10 minutes, and delivered all visas in 24 hours. Incredible professionalism.',
+        commentAr: 'كانت كفالة زوجتي وأطفالي الثلاثة في غاية السهولة في مركز الإمارات للأعمال. دقق الفريق شهاداتنا المصدقة، وأنجزوا فحص زوجتي في مركز الكرامة الطبي خلال 10 دقائق، وصدرت الإقامات في 24 ساعة. احترافية منقطعة النظير.',
       },
       {
         name: 'Elena Rostova',
@@ -749,13 +749,13 @@ Our experienced family immigration officers review all essential prerequisites i
         companyAr: 'ديجيتال إيدج ميديا',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Very family-friendly environment. We used the VIP Majlis at Karama Business Center, and the staff made sure our toddler was comfortable while our papers were processed. Amer and Karama Medical Center under one roof is a lifesaver.',
-        commentAr: 'بيئة مريحة جداً للعائلات. جلسنا في صالة VIP بمركز الكرامة للأعمال وكان الموظفون ودودين للغاية مع طفلي الصغير أثناء إنجاز المعاملة. جمع آمر ومركز الكرامة الطبي تحت سقف واحد ميزة استثنائية.',
+        commentEn: 'Very family-friendly environment. We used the VIP Majlis at Emirates Business Center, and the staff made sure our toddler was comfortable while our papers were processed. Amer and Karama Medical Center under one roof is a lifesaver.',
+        commentAr: 'بيئة مريحة جداً للعائلات. جلسنا في صالة VIP بمركز الإمارات للأعمال وكان الموظفون ودودين للغاية مع طفلي الصغير أثناء إنجاز المعاملة. جمع آمر ومركز الكرامة الطبي تحت سقف واحد ميزة استثنائية.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Family Visa Sponsoring',
         'Karama Medical Center Family Test',
         'Amer Center Family Visa',
@@ -764,7 +764,7 @@ Our experienced family immigration officers review all essential prerequisites i
         'Wife and Children Visa Dubai',
       ],
       longTail: [
-        'how to sponsor wife and child in Karama Business Center',
+        'how to sponsor wife and child in Emirates Business Center',
         'family visa cost breakdown Amer center Dubai 2026',
         'Karama medical fitness test for spouse visa timing',
         'documents needed for child residence visa Amer Karama',
@@ -773,8 +773,8 @@ Our experienced family immigration officers review all essential prerequisites i
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Family Waiting Lounge and Document Advisory Desks at Karama Business Center',
-      captionAr: 'صالة انتظار العائلات ومكاتب استشارات المستندات في مركز الكرامة للأعمال',
+      captionEn: 'Family Waiting Lounge and Document Advisory Desks at Emirates Business Center',
+      captionAr: 'صالة انتظار العائلات ومكاتب استشارات المستندات في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -784,12 +784,12 @@ Our experienced family immigration officers review all essential prerequisites i
   // 5. PARENTS SPONSORSHIP VISA (Father & Mother)
   // =========================================================================
   'amer-parents-sponsorship-visa': {
-    detailedOverviewEn: `Bringing your parents to live with you in Dubai under your personal sponsorship is a cherished aspiration for many UAE residents, and executing this humanitarian process requires specialized immigration coordination under the regulatory oversight of the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide a compassionate, end-to-end parents sponsorship service designed to ensure immediate approval and absolute legal compliance.
+    detailedOverviewEn: `Bringing your parents to live with you in Dubai under your personal sponsorship is a cherished aspiration for many UAE residents, and executing this humanitarian process requires specialized immigration coordination under the regulatory oversight of the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide a compassionate, end-to-end parents sponsorship service designed to ensure immediate approval and absolute legal compliance.
 
 Sponsoring parents in the UAE is governed by specific statutory conditions: sponsors must generally sponsor both parents together (unless legal documentation proves death, divorce, or medical dependency), hold a minimum verified monthly salary of AED 20,000 (or AED 19,000 plus two-bedroom accommodation verified by an official Ejari tenancy contract), and provide proof of dependency. Our dedicated Amer immigration desk conducts an exhaustive preliminary legal audit of all foreign civil documents, including MOFA-attested birth certificates, custody certificates, and consular declarations, preventing costly application rejections or file delays.
 
-What sets Karama Business Center apart is our co-located, fully integrated infrastructure in Al Karama (conveniently located next to the Karama Post Office). Because elderly parents often experience fatigue when traveling to multiple clinics across the city, our campus directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — known widely throughout Dubai as Karama Medical Center — alongside high-comfort ICP biometric desks and our executive VIP Majlis. Your parents can complete their senior-friendly venous blood draw, digital radiography, and biometric fingerprinting in one peaceful, air-conditioned visit without enduring queues. Our dedicated case officers handle the entire file with deep respect and personal care, ensuring that senior medical insurance is bound and official residency permits are delivered seamlessly to your home.`,
-    detailedOverviewAr: `تعتبر كفالة واستقدام الوالدين للإقامة في دبي خطوة إنسانية رفيعة تحرص عليها الأسر المقيمة، وتخضع لضوابط تنظيمية دقيقة بإشراف الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر رعاية شاملة وتدقيقاً قانونياً مسبقاً لملفات كفالة الوالدين لضمان سرعة الاعتماد.
+What sets Emirates Business Center apart is our co-located, fully integrated infrastructure in Al Karama (conveniently located next to the Karama Post Office). Because elderly parents often experience fatigue when traveling to multiple clinics across the city, our campus directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — known widely throughout Dubai as Karama Medical Center — alongside high-comfort ICP biometric desks and our executive VIP Majlis. Your parents can complete their senior-friendly venous blood draw, digital radiography, and biometric fingerprinting in one peaceful, air-conditioned visit without enduring queues. Our dedicated case officers handle the entire file with deep respect and personal care, ensuring that senior medical insurance is bound and official residency permits are delivered seamlessly to your home.`,
+    detailedOverviewAr: `تعتبر كفالة واستقدام الوالدين للإقامة في دبي خطوة إنسانية رفيعة تحرص عليها الأسر المقيمة، وتخضع لضوابط تنظيمية دقيقة بإشراف الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر رعاية شاملة وتدقيقاً قانونياً مسبقاً لملفات كفالة الوالدين لضمان سرعة الاعتماد.
 
 تشترط اللوائح كفالة الوالدين معاً (الأب والأم) إلا في حالات الوفاة أو الطلاق المثبتة رسمياً، براتب شهري لا يقل عن 20,000 درهم (أو 19,000 درهم مع سكن غرفتين وصالة موثق بعقد إيجاري مصدق). ويقوم كبار مستشارينا بفحص شهادات الميلاد العائلية المصدقة من وزارة الخارجية وإعداد ملف الإعالة القانوني بدقة بالغة.
 
@@ -867,8 +867,8 @@ What sets Karama Business Center apart is our co-located, fully integrated infra
         answerAr: 'نعم، تشترط لوائح هيئة الصحة بدبي وثيقة تأمين صحي معتمدة تغطي كبار السن لاعتماد الإقامة، ويوفر مكتب التأمين في مركزنا أفضل الباقات المعتمدة فوراً.',
       },
       {
-        questionEn: 'Why choose Karama Business Center for parents visa processing?',
-        questionAr: 'لماذا مركز الكرامة للأعمال هو الخيار الأفضل لإقامات الوالدين؟',
+        questionEn: 'Why choose Emirates Business Center for parents visa processing?',
+        questionAr: 'لماذا مركز الإمارات للأعمال هو الخيار الأفضل لإقامات الوالدين؟',
         answerEn: 'Because our integrated facility combines Amer services with Karama Medical Center (KMFC) and VIP Majlis seating, eliminating the exhaustion of taking elderly parents to separate blood testing centers across town.',
         answerAr: 'لأن مركزنا يدمج خدمات آمر مع مركز الكرامة الطبي (KMFC) وصالة VIP الفاخرة، مما يجنب الوالدين كبار السن مشقة الذهاب لمراكز فحص منفصلة ويوفر لهم أقصى درجات الراحة.',
       },
@@ -882,8 +882,8 @@ What sets Karama Business Center apart is our co-located, fully integrated infra
         companyAr: 'بركات للاستشارات الهندسية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Processed sponsorship for my elderly parents. The VIP Majlis at Karama Business Center made the experience so comfortable for them. The nurse from Karama Medical Center took their blood samples right there, and visas were issued the next day. Beyond grateful.',
-        commentAr: 'أنجزت كفالة والديّ المسنين. صالة VIP في مركز الكرامة للأعمال جعلت التجربة مريحة جداً لهما. تم سحب عينات الدم لفحص مركز الكرامة الطبي بهدوء تام، وصدرت التأشيرات في اليوم التالي. شكراً جزيلاً لفريق ESS.',
+        commentEn: 'Processed sponsorship for my elderly parents. The VIP Majlis at Emirates Business Center made the experience so comfortable for them. The nurse from Karama Medical Center took their blood samples right there, and visas were issued the next day. Beyond grateful.',
+        commentAr: 'أنجزت كفالة والديّ المسنين. صالة VIP في مركز الإمارات للأعمال جعلت التجربة مريحة جداً لهما. تم سحب عينات الدم لفحص مركز الكرامة الطبي بهدوء تام، وصدرت التأشيرات في اليوم التالي. شكراً جزيلاً لفريق ESS.',
       },
       {
         name: 'Pooja Agarwal',
@@ -893,13 +893,13 @@ What sets Karama Business Center apart is our co-located, fully integrated infra
         companyAr: 'جلوبال كوموديتيز',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Exceptional service for parents visas. The typists at Karama Business Center caught a small discrepancy in my translated birth certificate before submission and corrected it on the spot. Highly recommended.',
-        commentAr: 'خدمة استثنائية لإقامات الوالدين. اكتشف مستشارو مركز الكرامة للأعمال ملاحظة في ترجمة شهادة ميلادي وقاموا بتعديلها فوراً قبل الإرسال لتفادي أي رفض. مركز مميز جداً.',
+        commentEn: 'Exceptional service for parents visas. The typists at Emirates Business Center caught a small discrepancy in my translated birth certificate before submission and corrected it on the spot. Highly recommended.',
+        commentAr: 'خدمة استثنائية لإقامات الوالدين. اكتشف مستشارو مركز الإمارات للأعمال ملاحظة في ترجمة شهادة ميلادي وقاموا بتعديلها فوراً قبل الإرسال لتفادي أي رفض. مركز مميز جداً.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Parents Visa Sponsoring',
         'Karama Medical Center Parents Test',
         'Amer Center Parents Visa',
@@ -908,7 +908,7 @@ What sets Karama Business Center apart is our co-located, fully integrated infra
         'Father and Mother Visa Dubai',
       ],
       longTail: [
-        'how to sponsor parents in Dubai at Karama Business Center',
+        'how to sponsor parents in Dubai at Emirates Business Center',
         'salary requirement to sponsor parents Amer center Dubai',
         'senior citizen medical fitness test Karama medical center',
         'documents required for parents residency visa Dubai 2026',
@@ -917,10 +917,10 @@ What sets Karama Business Center apart is our co-located, fully integrated infra
     },
     featuredFacilityImage: {
       url: vipMajlisImage,
-      captionEn: 'Executive VIP Hospitality Majlis for Senior Parents at Karama Business Center',
-      captionAr: 'مجلس كبار الشخصيات المخصص لاستقبال وراحة الوالدين في مركز الكرامة للأعمال',
-      locationBadgeEn: 'VIP Suite, Karama Business Center, Dubai',
-      locationBadgeAr: 'جناح كبار الشخصيات، مركز الكرامة للأعمال، دبي',
+      captionEn: 'Executive VIP Hospitality Majlis for Senior Parents at Emirates Business Center',
+      captionAr: 'مجلس كبار الشخصيات المخصص لاستقبال وراحة الوالدين في مركز الإمارات للأعمال',
+      locationBadgeEn: 'VIP Suite, Emirates Business Center, Dubai',
+      locationBadgeAr: 'جناح كبار الشخصيات، مركز الإمارات للأعمال، دبي',
     },
   },
 
@@ -928,16 +928,16 @@ What sets Karama Business Center apart is our co-located, fully integrated infra
   // 6. TOURIST & VISIT VISA EXTENSION (30 Days & 60 Days)
   // =========================================================================
   'amer-tourist-visit-visa': {
-    detailedOverviewEn: `Extending your tourist or visit visa inside Dubai without the burdensome necessity of leaving the country or performing airport visa runs is a highly convenient legal facility established by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instant, 100% digital in-country visa extension service for tourists, commercial visitors, and visiting relatives.
+    detailedOverviewEn: `Extending your tourist or visit visa inside Dubai without the burdensome necessity of leaving the country or performing airport visa runs is a highly convenient legal facility established by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instant, 100% digital in-country visa extension service for tourists, commercial visitors, and visiting relatives.
 
 Under the latest UAE immigration framework, visitors on standard 30-day or 60-day tourist visas can extend their legal stay for an additional 30 consecutive days directly from within the UAE. This in-country extension process allows visitors to continue their holiday, conduct extended corporate negotiations, or finalize local employment and residency interviews without departing Dubai international airports or crossing overland border checkpoints. Our central location in Al Karama (conveniently positioned next to the Karama Post Office) provides immediate, direct access to the GDRFA immigration server, allowing our certified Amer typists to process your renewal application within 30 to 60 minutes.
 
-Beyond standard tourist visa extensions, Karama Business Center is an integrated multi-departmental government hub. Because our building directly accommodates the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — visitors who secure local employment contracts or decide to transition into residency or investor status can immediately complete their in-country status regularization, DHA medical screening, and Emirates ID biometric capture in the exact same facility. For visitors whose visas have already expired, our specialists calculate overstay balances accurately and arrange immediate waivers and renewals to restore full legal compliance, allowing you to enjoy your stay in Dubai with total peace of mind.`,
-    detailedOverviewAr: `يعد تمديد تأشيرة الزيارة والسياحة داخل دبي دون الحاجة لمغادرة أراضي الدولة أو السفر للحدود من أكثر الخدمات طلباً وراحة، وتخضع للوائح الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تمديد فورية وإلكترونية بنسبة 100% للسياح وزوار الأعمال وأقارب المقيمين.
+Beyond standard tourist visa extensions, Emirates Business Center is an integrated multi-departmental government hub. Because our building directly accommodates the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — visitors who secure local employment contracts or decide to transition into residency or investor status can immediately complete their in-country status regularization, DHA medical screening, and Emirates ID biometric capture in the exact same facility. For visitors whose visas have already expired, our specialists calculate overstay balances accurately and arrange immediate waivers and renewals to restore full legal compliance, allowing you to enjoy your stay in Dubai with total peace of mind.`,
+    detailedOverviewAr: `يعد تمديد تأشيرة الزيارة والسياحة داخل دبي دون الحاجة لمغادرة أراضي الدولة أو السفر للحدود من أكثر الخدمات طلباً وراحة، وتخضع للوائح الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تمديد فورية وإلكترونية بنسبة 100% للسياح وزوار الأعمال وأقارب المقيمين.
 
 تتيح التعديلات التنفيذية لحاملي تأشيرات السياحة (30 يوماً أو 60 يوماً) تمديد إقامتهم القانونية لمدة 30 يوماً إضافية من داخل الدولة دون مغادرة المطارات أو المنافذ البرية. ويتميز مركزنا في الكرامة (بجوار بريد الكرامة) بالربط الرقمي اللحظي مع خوادم إقامة دبي، مما يمكننا من إنجاز تمديد التأشيرة واستخراج التصريح الجديد خلال 30 إلى 60 دقيقة فقط.
 
-كما يتميز مركز الكرامة للأعمال بكونه مجمعاً حكومياً متكاملاً؛ حيث يضم مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فإذا حصل الزائر على عرض عمل جديد أو رغب في تعديل وضعه إلى إقامة مستثمر، يمكنه إنجاز تعديل الوضع والفحص الطبي في نفس المبنى فوراً مع خدمة تسوية وتخفيض غرامات التأخير في حال انتهاء التأشيرة.`,
+كما يتميز مركز الإمارات للأعمال بكونه مجمعاً حكومياً متكاملاً؛ حيث يضم مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فإذا حصل الزائر على عرض عمل جديد أو رغب في تعديل وضعه إلى إقامة مستثمر، يمكنه إنجاز تعديل الوضع والفحص الطبي في نفس المبنى فوراً مع خدمة تسوية وتخفيض غرامات التأخير في حال انتهاء التأشيرة.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai In-Country Tourist Visa Regulations.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، ولوائح إقامة دبي لتمديد تأشيرات الزيارة الداخلية.`,
     eligibilityEn: [
@@ -995,8 +995,8 @@ Beyond standard tourist visa extensions, Karama Business Center is an integrated
       {
         questionEn: 'Can I extend my tourist visa without leaving Dubai?',
         questionAr: 'هل يمكن تمديد تأشيرة السياحة بدون مغادرة دبي؟',
-        answerEn: 'Yes. Under GDRFA regulations, visitors can extend their tourist visa for 30 days while remaining inside Dubai without leaving the airport or travelling to the border, processed in 30 minutes at Karama Business Center.',
-        answerAr: 'نعم، وفقاً لأنظمة إقامة دبي، يحق للزائر تمديد تأشيرة السياحة لمدة 30 يوماً وهو داخل دبي دون الحاجة لمغادرة المطار أو الذهاب للحدود، ويتم إنجازها خلال 30 دقيقة في مركز الكرامة للأعمال.',
+        answerEn: 'Yes. Under GDRFA regulations, visitors can extend their tourist visa for 30 days while remaining inside Dubai without leaving the airport or travelling to the border, processed in 30 minutes at Emirates Business Center.',
+        answerAr: 'نعم، وفقاً لأنظمة إقامة دبي، يحق للزائر تمديد تأشيرة السياحة لمدة 30 يوماً وهو داخل دبي دون الحاجة لمغادرة المطار أو الذهاب للحدود، ويتم إنجازها خلال 30 دقيقة في مركز الإمارات للأعمال.',
       },
       {
         questionEn: 'How many times can a tourist visa be extended inside the UAE?',
@@ -1011,10 +1011,10 @@ Beyond standard tourist visa extensions, Karama Business Center is an integrated
         answerAr: 'تبلغ غرامة التأخير 50 درهماً عن كل يوم بعد انتهاء صلاحية التأشيرة أو فترة السماح. ويمكن لمكتب آمر في مركزنا احتساب الغرامات وتقديم طلب تخفيض في الحالات المؤهلة.',
       },
       {
-        questionEn: 'Can I switch from a tourist visa to a residency visa at Karama Business Center?',
-        questionAr: 'هل يمكنني التحويل من تأشيرة سياحة إلى إقامة في مركز الكرامة للأعمال؟',
-        answerEn: 'Yes. Because Karama Business Center houses Amer services and Karama Medical Center (KMFC) under one roof, you can complete your entry permit, internal status change, medical test, and biometrics in a single visit.',
-        answerAr: 'نعم بالتأكيد، بفضل احتضان مركز الكرامة للأعمال لخدمات آمر ومركز الكرامة الطبي (KMFC) تحت سقف واحد، يمكنك استخراج إذن الدخول، تعديل الوضع، الفحص الطبي، وبصمة الهوية في زيارة واحدة.',
+        questionEn: 'Can I switch from a tourist visa to a residency visa at Emirates Business Center?',
+        questionAr: 'هل يمكنني التحويل من تأشيرة سياحة إلى إقامة في مركز الإمارات للأعمال؟',
+        answerEn: 'Yes. Because Emirates Business Center houses Amer services and Karama Medical Center (KMFC) under one roof, you can complete your entry permit, internal status change, medical test, and biometrics in a single visit.',
+        answerAr: 'نعم بالتأكيد، بفضل احتضان مركز الإمارات للأعمال لخدمات آمر ومركز الكرامة الطبي (KMFC) تحت سقف واحد، يمكنك استخراج إذن الدخول، تعديل الوضع، الفحص الطبي، وبصمة الهوية في زيارة واحدة.',
       },
     ],
     reviews: [
@@ -1026,8 +1026,8 @@ Beyond standard tourist visa extensions, Karama Business Center is an integrated
         companyAr: 'أمستردام فيجوالز',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Extended my 60-day Dubai visa by another 30 days at Karama Business Center. Sent them my passport copy on WhatsApp, visited the center in Al Karama, and had my approved visa document in 25 minutes. Exceptionally fast and friendly.',
-        commentAr: 'مددت تأشيرتي في دبي لـ 30 يوماً إضافية في مركز الكرامة للأعمال. أرسلت صورة الجواز عبر الواتساب ومررت بالمركز بالكرامة، واستلمت التأشيرة المعتمدة خلال 25 دقيقة. سرعة مذهلة ومعاملة ودودة.',
+        commentEn: 'Extended my 60-day Dubai visa by another 30 days at Emirates Business Center. Sent them my passport copy on WhatsApp, visited the center in Al Karama, and had my approved visa document in 25 minutes. Exceptionally fast and friendly.',
+        commentAr: 'مددت تأشيرتي في دبي لـ 30 يوماً إضافية في مركز الإمارات للأعمال. أرسلت صورة الجواز عبر الواتساب ومررت بالمركز بالكرامة، واستلمت التأشيرة المعتمدة خلال 25 دقيقة. سرعة مذهلة ومعاملة ودودة.',
       },
       {
         name: 'Maria Santos',
@@ -1037,13 +1037,13 @@ Beyond standard tourist visa extensions, Karama Business Center is an integrated
         companyAr: 'مسافر مستقل',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'My tourist visa was 2 days from expiring. ESS at Karama Business Center sorted the extension immediately without any airport travel. Professional and transparent service with official receipts.',
-        commentAr: 'كانت تأشيرتي ستنتهي خلال يومين. قام فريق ESS في مركز الكرامة للأعمال بتمديدها فوراً دون الحاجة للسفر أو الذهاب للمطار. خدمة احترافية وشفافة مع إيصالات رسمية.',
+        commentEn: 'My tourist visa was 2 days from expiring. ESS at Emirates Business Center sorted the extension immediately without any airport travel. Professional and transparent service with official receipts.',
+        commentAr: 'كانت تأشيرتي ستنتهي خلال يومين. قام فريق ESS في مركز الإمارات للأعمال بتمديدها فوراً دون الحاجة للسفر أو الذهاب للمطار. خدمة احترافية وشفافة مع إيصالات رسمية.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Tourist Visa Extension',
         'In Country Visa Extension Dubai',
         'Amer Center Visa Renewal',
@@ -1052,7 +1052,7 @@ Beyond standard tourist visa extensions, Karama Business Center is an integrated
         'Visit Visa Extension Karama',
       ],
       longTail: [
-        'how to extend tourist visa inside Dubai Karama Business Center',
+        'how to extend tourist visa inside Dubai Emirates Business Center',
         'cost of 30 days tourist visa extension Amer Dubai',
         'extend visit visa without exiting UAE Amer center',
         'switch tourist visa to employment visa Karama medical center',
@@ -1061,26 +1061,26 @@ Beyond standard tourist visa extensions, Karama Business Center is an integrated
     },
     featuredFacilityImage: {
       url: smartDeskImage,
-      captionEn: 'Express Electronic Visa Typing and Extension Counter at Karama Business Center',
-      captionAr: 'منصة طباعة وتمديد التأشيرات الإلكترونية السريعة في مركز الكرامة للأعمال',
-      locationBadgeEn: 'Ground Floor, Karama Business Center, Dubai',
-      locationBadgeAr: 'الطابق الأرضي، مركز الكرامة للأعمال، دبي',
+      captionEn: 'Express Electronic Visa Typing and Extension Counter at Emirates Business Center',
+      captionAr: 'منصة طباعة وتمديد التأشيرات الإلكترونية السريعة في مركز الإمارات للأعمال',
+      locationBadgeEn: 'Ground Floor, Emirates Business Center, Dubai',
+      locationBadgeAr: 'الطابق الأرضي، مركز الإمارات للأعمال، دبي',
     },
   },
   // =========================================================================
   // 7. JOB SEEKER VISA (60, 90 & 120 Days)
   // =========================================================================
   'amer-job-seeker-visa': {
-    detailedOverviewEn: `The UAE Job Seeker Visa is an innovative sovereign entry permit created under updated federal immigration reforms to allow talented professionals, recent university graduates, and skilled workers to enter Dubai and explore employment opportunities without requiring an upfront local host or corporate sponsor. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete guidance and instant application lodgement for 60-day, 90-day, and 120-day job seeker visas through GDRFA Dubai.
+    detailedOverviewEn: `The UAE Job Seeker Visa is an innovative sovereign entry permit created under updated federal immigration reforms to allow talented professionals, recent university graduates, and skilled workers to enter Dubai and explore employment opportunities without requiring an upfront local host or corporate sponsor. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete guidance and instant application lodgement for 60-day, 90-day, and 120-day job seeker visas through GDRFA Dubai.
 
 Unlike traditional tourist visas that prohibit legal employment interviews and recruitment onboarding, the Job Seeker Visa officially authorizes foreign professionals to attend corporate interviews, undergo assessment tests, and finalize labour contracts with prospective Dubai employers. To qualify, applicants must hold a recognized bachelor degree or higher (conforming to Ministry of Human Resources and Emiratisation Skill Levels 1, 2, or 3) from one of the top 500 universities globally or an accredited higher education institution, alongside a standard security financial deposit. Our experienced typists review your academic attestations, curriculum vitae, and passport validity to ensure complete conformity with GDRFA criteria.
 
-A tremendous strategic advantage of choosing Karama Business Center is our centralized, multi-departmental campus in Al Karama (conveniently situated next to the Karama Post Office). Because our facility directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — recognized locally as Karama Medical Center — alongside Tasheel labour counters and authorized ICP biometric fingerprint terminals, successful job applicants do not need to roam between distant departments once they secure an employment offer. Within our single campus, you can transition smoothly from your Job Seeker Visa into a full 2-year employment residency, completing your MoHRE electronic contract, in-country status adjustment, urgent medical blood test, and Emirates ID in a coordinated fashion.`,
-    detailedOverviewAr: `تعتبر تأشيرة استكشاف فرص العمل (Job Seeker Visa) في الإمارات إحدى أهم المبادرات الحكومية التي تتيح للكفاءات والخريجين والمهنيين دخول دبي للبحث عن عمل دون الحاجة لكفيل أو مستضيف محلي، وتخضع لضوابط إقامة دبي (GDRFA). ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر تدقيقاً قانونياً وطباعة فورية لتأشيرات البحث عن عمل لمدد 60 و90 و120 يوماً.
+A tremendous strategic advantage of choosing Emirates Business Center is our centralized, multi-departmental campus in Al Karama (conveniently situated next to the Karama Post Office). Because our facility directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — recognized locally as Karama Medical Center — alongside Tasheel labour counters and authorized ICP biometric fingerprint terminals, successful job applicants do not need to roam between distant departments once they secure an employment offer. Within our single campus, you can transition smoothly from your Job Seeker Visa into a full 2-year employment residency, completing your MoHRE electronic contract, in-country status adjustment, urgent medical blood test, and Emirates ID in a coordinated fashion.`,
+    detailedOverviewAr: `تعتبر تأشيرة استكشاف فرص العمل (Job Seeker Visa) في الإمارات إحدى أهم المبادرات الحكومية التي تتيح للكفاءات والخريجين والمهنيين دخول دبي للبحث عن عمل دون الحاجة لكفيل أو مستضيف محلي، وتخضع لضوابط إقامة دبي (GDRFA). ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر تدقيقاً قانونياً وطباعة فورية لتأشيرات البحث عن عمل لمدد 60 و90 و120 يوماً.
 
 تتميز هذه التأشيرة بالسماح القانوني الكامل للمهني بإجراء مقابلات العمل وتوقيع العقود مع كبرى الشركات. وتشترط اللوائح أن يكون المتقدم من خريجي أفضل 500 جامعة في العالم أو حاملاً لمؤهل جامعي مصدق ضمن المستويات المهارية المعتمدة (الأول أو الثاني أو الثالث).
 
-وتتمثل الميزة الاستثنائية لمركز الكرامة للأعمال (بجوار بريد الكرامة) في احتوائه على مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومكاتب تسهيل وبصمة الهوية، فبمجرد حصول الباحث عن عمل على عرض وظيفي، يمكنه الانتقال فوراً إلى إصدار تصريح العمل وتعديل الوضع والفحص الطبي وبصمة الهوية في نفس المركز دون الحاجة للتنقل بين الدوائر.`,
+وتتمثل الميزة الاستثنائية لمركز الإمارات للأعمال (بجوار بريد الكرامة) في احتوائه على مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومكاتب تسهيل وبصمة الهوية، فبمجرد حصول الباحث عن عمل على عرض وظيفي، يمكنه الانتقال فوراً إلى إصدار تصريح العمل وتعديل الوضع والفحص الطبي وبصمة الهوية في نفس المركز دون الحاجة للتنقل بين الدوائر.`,
     legalFrameworkEn: `UAE Cabinet Resolution No. 65 of 2022 regarding Executive Regulations of the Federal Decree-Law on Entry and Residence of Foreigners, and GDRFA Dubai Job Exploration Directives.`,
     legalFrameworkAr: `قرار مجلس الوزراء رقم (65) لسنة 2022 بشأن اللائحة التنفيذية لقانون دخول وإقامة الأجانب، وضوابط إقامة دبي لتأشيرات استكشاف فرص العمل.`,
     eligibilityEn: [
@@ -1144,14 +1144,14 @@ A tremendous strategic advantage of choosing Karama Business Center is our centr
       {
         questionEn: 'What happens to the security deposit once I find a job in Dubai?',
         questionAr: 'ماذا يحدث للضمان المالي بمجرد الحصول على عمل وتعديل الوضع؟',
-        answerEn: 'Once your new employer issues your employment residence permit and status change at Karama Business Center, the financial security deposit is fully refunded back to your account through the GDRFA system.',
-        answerAr: 'بمجرد أن تقوم الشركة الجديدة بإصدار إقامة العمل وتعديل الوضع في مركز الكرامة للأعمال، يتم استرداد مبلغ الضمان المالي بالكامل عبر نظام إقامة دبي.',
+        answerEn: 'Once your new employer issues your employment residence permit and status change at Emirates Business Center, the financial security deposit is fully refunded back to your account through the GDRFA system.',
+        answerAr: 'بمجرد أن تقوم الشركة الجديدة بإصدار إقامة العمل وتعديل الوضع في مركز الإمارات للأعمال، يتم استرداد مبلغ الضمان المالي بالكامل عبر نظام إقامة دبي.',
       },
       {
-        questionEn: 'Can I do my medical fitness test at Karama Business Center when I get hired?',
-        questionAr: 'هل يمكنني إجراء الفحص الطبي في مركز الكرامة للأعمال عند توظيفي؟',
-        answerEn: 'Yes. Karama Business Center houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) directly inside the building, so you can do your urgent 2-hour medical test right on the spot.',
-        answerAr: 'نعم بالتأكيد، يضم مركز الكرامة للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) داخل المبنى، مما يتيح لك إجراء الفحص الطبي السريع فور توظيفك.',
+        questionEn: 'Can I do my medical fitness test at Emirates Business Center when I get hired?',
+        questionAr: 'هل يمكنني إجراء الفحص الطبي في مركز الإمارات للأعمال عند توظيفي؟',
+        answerEn: 'Yes. Emirates Business Center houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) directly inside the building, so you can do your urgent 2-hour medical test right on the spot.',
+        answerAr: 'نعم بالتأكيد، يضم مركز الإمارات للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) داخل المبنى، مما يتيح لك إجراء الفحص الطبي السريع فور توظيفك.',
       },
       {
         questionEn: 'What are the available durations for the UAE Job Seeker Visa?',
@@ -1169,8 +1169,8 @@ A tremendous strategic advantage of choosing Karama Business Center is our centr
         companyAr: 'متقدم مستقل',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Applied for a 90-day Job Seeker Visa at Karama Business Center. The team verified my German degree equivalency, processed the application, and within 48 hours I had my visa. Two months later I got hired and they handled my employment visa and medical test at Karama Medical Center all in one day. Brilliant hub.',
-        commentAr: 'قدمت على تأشيرة استكشاف عمل 90 يوماً في مركز الكرامة للأعمال. دقق الفريق شهادتي الألمانية وصدرت التأشيرة خلال 48 ساعة. وبعد شهرين حصلت على وظيفة وأنجزوا لي إقامة العمل والفحص في مركز الكرامة الطبي في نفس اليوم. مجمع حكومي متكامل.',
+        commentEn: 'Applied for a 90-day Job Seeker Visa at Emirates Business Center. The team verified my German degree equivalency, processed the application, and within 48 hours I had my visa. Two months later I got hired and they handled my employment visa and medical test at Karama Medical Center all in one day. Brilliant hub.',
+        commentAr: 'قدمت على تأشيرة استكشاف عمل 90 يوماً في مركز الإمارات للأعمال. دقق الفريق شهادتي الألمانية وصدرت التأشيرة خلال 48 ساعة. وبعد شهرين حصلت على وظيفة وأنجزوا لي إقامة العمل والفحص في مركز الكرامة الطبي في نفس اليوم. مجمع حكومي متكامل.',
       },
       {
         name: 'Amina Mansouri',
@@ -1180,13 +1180,13 @@ A tremendous strategic advantage of choosing Karama Business Center is our centr
         companyAr: 'شبكة الكفاءات دبي',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Very knowledgeable staff who explain the exact GDRFA requirements. The process was transparent with all official fee receipts provided. Highly recommend ESS at Karama Business Center.',
-        commentAr: 'فريق عمل ذو خبرة عالية يشرح اشتراطات إقامة دبي بدقة. كانت الإجراءات شفافة للغاية واستلمت كافة الإيصالات الرسمية. أنصح بشدة بمركز الكرامة للأعمال.',
+        commentEn: 'Very knowledgeable staff who explain the exact GDRFA requirements. The process was transparent with all official fee receipts provided. Highly recommend ESS at Emirates Business Center.',
+        commentAr: 'فريق عمل ذو خبرة عالية يشرح اشتراطات إقامة دبي بدقة. كانت الإجراءات شفافة للغاية واستلمت كافة الإيصالات الرسمية. أنصح بشدة بمركز الإمارات للأعمال.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Job Seeker Visa',
         'Job Exploration Visa UAE',
         'Amer Center Job Seeker',
@@ -1195,7 +1195,7 @@ A tremendous strategic advantage of choosing Karama Business Center is our centr
         'GDRFA Job Visa Dubai',
       ],
       longTail: [
-        'how to apply for job seeker visa in Dubai Karama Business Center',
+        'how to apply for job seeker visa in Dubai Emirates Business Center',
         'requirements for 90 days job seeker visa Amer Dubai',
         'convert job seeker visa to employment visa Karama medical center',
         'cost of job seeker visa in Dubai Amer center 2026',
@@ -1204,8 +1204,8 @@ A tremendous strategic advantage of choosing Karama Business Center is our centr
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Amer Center Professional Visa Processing Counter at Karama Business Center',
-      captionAr: 'منصة معالجة تأشيرات المهنيين والعمل في مركز الكرامة للأعمال',
+      captionEn: 'Amer Center Professional Visa Processing Counter at Emirates Business Center',
+      captionAr: 'منصة معالجة تأشيرات المهنيين والعمل في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -1215,16 +1215,16 @@ A tremendous strategic advantage of choosing Karama Business Center is our centr
   // 8. WORK ENTRY PERMIT (Employment eVisa Issuance)
   // =========================================================================
   'amer-work-entry-permit': {
-    detailedOverviewEn: `The Work Entry Permit (often called an Employment eVisa) is the foundational statutory authorization issued by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) in collaboration with the Ministry of Human Resources and Emiratisation (MoHRE) that legally authorizes a prospective employee to enter or remain in Dubai for corporate onboarding. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an expedited, zero-error typing and lodgement service for private sector, free zone, and domestic employment permits.
+    detailedOverviewEn: `The Work Entry Permit (often called an Employment eVisa) is the foundational statutory authorization issued by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) in collaboration with the Ministry of Human Resources and Emiratisation (MoHRE) that legally authorizes a prospective employee to enter or remain in Dubai for corporate onboarding. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an expedited, zero-error typing and lodgement service for private sector, free zone, and domestic employment permits.
 
 Securing a Work Entry Permit requires precise administrative synchronization: our senior typists verify that the employer's MoHRE electronic quota is active, the electronic job offer (ST-number) is signed and accepted by the candidate, the initial work approval is granted, and the candidate’s foreign passport copy is completely legible and free of naming discrepancies. For candidates currently residing abroad, the Work Entry Permit allows legal travel to Dubai international airports. For candidates already inside the UAE on tourist, visit, or cancelled visas, our Amer department arranges the in-country status change immediately upon permit issuance, avoiding unnecessary airport exits or overland border runs.
 
-The undeniable advantage of utilizing Karama Business Center is our fully co-located government campus in Al Karama (located immediately adjacent to the Karama Post Office). Because our campus hosts the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric fingerprint capture terminals, newly arriving employees can complete their required DHA medical fitness test and Emirates ID capture on the very same day they arrive or regularize their status.`,
-    detailedOverviewAr: `يعتبر إذن دخول العمل (تصريح العمل المبدئي / فيزا العمل الإلكترونية) الترخيص القانوني السيادي الصادر عن إقامة دبي (GDRFA) بالتنسيق مع وزارة الموارد البشرية والتوطين (MoHRE) للسماح للموظف الجديد بالدخول إلى الدولة أو توفيق وضعه للبدء في إجراءات الإقامة. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة طباعة وتدقيق فائقة السرعة وخالية من الأخطاء لكافة تصاريح العمل في دبي.
+The undeniable advantage of utilizing Emirates Business Center is our fully co-located government campus in Al Karama (located immediately adjacent to the Karama Post Office). Because our campus hosts the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric fingerprint capture terminals, newly arriving employees can complete their required DHA medical fitness test and Emirates ID capture on the very same day they arrive or regularize their status.`,
+    detailedOverviewAr: `يعتبر إذن دخول العمل (تصريح العمل المبدئي / فيزا العمل الإلكترونية) الترخيص القانوني السيادي الصادر عن إقامة دبي (GDRFA) بالتنسيق مع وزارة الموارد البشرية والتوطين (MoHRE) للسماح للموظف الجديد بالدخول إلى الدولة أو توفيق وضعه للبدء في إجراءات الإقامة. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة طباعة وتدقيق فائقة السرعة وخالية من الأخطاء لكافة تصاريح العمل في دبي.
 
 يتطلب إصدار إذن دخول العمل تدقيقاً إلكترونياً دقيقاً لكوتة المنشأة، وعرض العمل الإلكتروني المعتمد، وجواز سفر الموظف. ويسمح التصريح للقادمين من الخارج بدخول الدولة قانونياً، بينما يتيح للمتواجدين داخل الدولة تعديل الوضع الداخلي فوراً دون مغادرة أراضي الإمارات أو السفر للحدود.
 
-وتبرز القوة التشغيلية لمركز الكرامة للأعمال (بجوار بريد الكرامة) في احتضانه لـ مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومنصات البصمة البيومترية للهيئة الاتحادية، مما يمكن الموظف من إنجاز فحص الدم والأشعة وبصمة الهوية في نفس يوم إصدار إذن الدخول.`,
+وتبرز القوة التشغيلية لمركز الإمارات للأعمال (بجوار بريد الكرامة) في احتضانه لـ مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومنصات البصمة البيومترية للهيئة الاتحادية، مما يمكن الموظف من إنجاز فحص الدم والأشعة وبصمة الهوية في نفس يوم إصدار إذن الدخول.`,
     legalFrameworkEn: `Federal Decree-Law No. 33 of 2021 regarding Regulation of Labour Relations, Federal Decree-Law No. 29 of 2021, and GDRFA Dubai Employment Entry Permit Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (33) لسنة 2021 بشأن تنظيم علاقات العمل، والمرسوم بقانون اتحادي رقم (29) لسنة 2021، ولوائح إقامة دبي لأذونات دخول العمل.`,
     eligibilityEn: [
@@ -1288,14 +1288,14 @@ The undeniable advantage of utilizing Karama Business Center is our fully co-loc
       {
         questionEn: 'Can an employee already inside Dubai change status on a work entry permit?',
         questionAr: 'هل يمكن للموظف المتواجد داخل دبي تعديل وضعه على إذن دخول العمل؟',
-        answerEn: 'Yes. Through our Amer electronic link at Karama Business Center, we process in-country status adjustments immediately upon work entry permit issuance without the applicant having to exit the UAE border.',
-        answerAr: 'نعم بالتأكيد، من خلال الربط الإلكتروني لمركز آمر في مركز الكرامة للأعمال، ننجز تعديل الوضع الداخلي فور صدور إذن العمل دون حاجة الموظف لمغادرة الدولة.',
+        answerEn: 'Yes. Through our Amer electronic link at Emirates Business Center, we process in-country status adjustments immediately upon work entry permit issuance without the applicant having to exit the UAE border.',
+        answerAr: 'نعم بالتأكيد، من خلال الربط الإلكتروني لمركز آمر في مركز الإمارات للأعمال، ننجز تعديل الوضع الداخلي فور صدور إذن العمل دون حاجة الموظف لمغادرة الدولة.',
       },
       {
         questionEn: 'Do employees need to visit a hospital for medical test after getting entry permit?',
         questionAr: 'هل يحتاج الموظف للذهاب إلى مستشفى لإجراء الفحص الطبي بعد إذن الدخول؟',
-        answerEn: 'No. Karama Business Center houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) directly in our building, so employees complete their DHA medical test right here with results in 2 to 24 hours.',
-        answerAr: 'لا، يضم مركز الكرامة للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) في نفس المبنى، مما يتيح إنجاز فحص هيئة الصحة فوراً واستلام النتائج خلال ساعتين إلى 24 ساعة.',
+        answerEn: 'No. Emirates Business Center houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) directly in our building, so employees complete their DHA medical test right here with results in 2 to 24 hours.',
+        answerAr: 'لا، يضم مركز الإمارات للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) في نفس المبنى، مما يتيح إنجاز فحص هيئة الصحة فوراً واستلام النتائج خلال ساعتين إلى 24 ساعة.',
       },
       {
         questionEn: 'How fast can a company get a work entry permit approved through Amer?',
@@ -1313,8 +1313,8 @@ The undeniable advantage of utilizing Karama Business Center is our fully co-loc
         companyAr: 'مجموعة النعيمي للمقاولات',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We onboarded 15 new civil engineers this month. ESS at Karama Business Center handled all work entry permits in record time and escorted the entire cohort through Karama Medical Center for rapid blood tests and biometrics in a single morning. Truly exceptional partner.',
-        commentAr: 'وظفنا 15 مهندساً هذا الشهر. أنجز فريق ESS بمركز الكرامة للأعمال كافة أذونات دخول العمل في وقت قياسي ورافقوا الفريق في مركز الكرامة الطبي لإجراء الفحوصات والبصمة في صباح واحد. شريك حكومي استثنائي.',
+        commentEn: 'We onboarded 15 new civil engineers this month. ESS at Emirates Business Center handled all work entry permits in record time and escorted the entire cohort through Karama Medical Center for rapid blood tests and biometrics in a single morning. Truly exceptional partner.',
+        commentAr: 'وظفنا 15 مهندساً هذا الشهر. أنجز فريق ESS بمركز الإمارات للأعمال كافة أذونات دخول العمل في وقت قياسي ورافقوا الفريق في مركز الكرامة الطبي لإجراء الفحوصات والبصمة في صباح واحد. شريك حكومي استثنائي.',
       },
       {
         name: 'Cheryl Fernandez',
@@ -1330,7 +1330,7 @@ The undeniable advantage of utilizing Karama Business Center is our fully co-loc
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Work Entry Permit',
         'Employment eVisa Dubai',
         'Amer Center Work Visa',
@@ -1339,7 +1339,7 @@ The undeniable advantage of utilizing Karama Business Center is our fully co-loc
         'GDRFA Work Permit Typing',
       ],
       longTail: [
-        'how to issue work entry permit at Karama Business Center',
+        'how to issue work entry permit at Emirates Business Center',
         'work entry permit cost breakdown Amer Dubai',
         'fast track employment visa with medical test Karama',
         'change tourist visa to work entry permit inside UAE',
@@ -1348,8 +1348,8 @@ The undeniable advantage of utilizing Karama Business Center is our fully co-loc
     },
     featuredFacilityImage: {
       url: smartDeskImage,
-      captionEn: 'Corporate Immigration and Work Entry Permit Desk at Karama Business Center',
-      captionAr: 'منصة معاملات الشركات وأذونات عمل الموظفين في مركز الكرامة للأعمال',
+      captionEn: 'Corporate Immigration and Work Entry Permit Desk at Emirates Business Center',
+      captionAr: 'منصة معاملات الشركات وأذونات عمل الموظفين في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -1359,16 +1359,16 @@ The undeniable advantage of utilizing Karama Business Center is our fully co-loc
   // 9. IN-COUNTRY VISA STATUS CHANGE (Without Exiting UAE)
   // =========================================================================
   'amer-visa-status-change': {
-    detailedOverviewEn: `The In-Country Visa Status Change (formally designated as Status Regularization or Amendment) is an indispensable legal process administered by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) that enables foreign nationals to modify their residency category inside the UAE without the expense, disruption, or hazard of having to exit the country border or board an airport flight. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instantaneous, 100% digital status adjustment service.
+    detailedOverviewEn: `The In-Country Visa Status Change (formally designated as Status Regularization or Amendment) is an indispensable legal process administered by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) that enables foreign nationals to modify their residency category inside the UAE without the expense, disruption, or hazard of having to exit the country border or board an airport flight. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instantaneous, 100% digital status adjustment service.
 
 This critical procedure applies to a wide spectrum of scenarios: individuals transitioning from tourist or visit visas to employment or investor residencies, expatriates whose previous corporate contracts were cancelled and who are moving to a new employer, dependent family members regularizing their file under a spouse or parent, or investors activating a 10-year Golden Visa. Through our direct algorithmic integration with the GDRFA Dubai immigration mainframe, our certified Amer typists lodge the status change petition instantly upon generation of your new entry permit, activating legal status within 30 to 60 minutes and generating the official GDRFA status change confirmation certificate.
 
-The preeminent advantage of executing your status change at Karama Business Center is our comprehensive one-stop campus located in Al Karama (right next to the Karama Post Office). Because status regularization is merely the gateway to medical testing and Emirates ID registration, our campus directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric fingerprint capture desks. The moment your status change clears, you walk directly into our medical clinic for rapid venous blood testing and digital chest radiography.`,
-    detailedOverviewAr: `يعد تعديل الوضع الداخلي (تغيير وتوفيق الوضع القانوني للتأشيرة) إجراءً سيادياً لا غنى عنه تنظمه الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) لتمكين المقيمين والزوار من تحويل صفتهم القانونية داخل الدولة دون الحاجة لتحمل تكاليف ومخاطر السفر للحدود أو رحلات الطيران لتغيير التأشيرة. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تعديل وضع إلكترونية فورية خلال دقائق.
+The preeminent advantage of executing your status change at Emirates Business Center is our comprehensive one-stop campus located in Al Karama (right next to the Karama Post Office). Because status regularization is merely the gateway to medical testing and Emirates ID registration, our campus directly incorporates the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric fingerprint capture desks. The moment your status change clears, you walk directly into our medical clinic for rapid venous blood testing and digital chest radiography.`,
+    detailedOverviewAr: `يعد تعديل الوضع الداخلي (تغيير وتوفيق الوضع القانوني للتأشيرة) إجراءً سيادياً لا غنى عنه تنظمه الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) لتمكين المقيمين والزوار من تحويل صفتهم القانونية داخل الدولة دون الحاجة لتحمل تكاليف ومخاطر السفر للحدود أو رحلات الطيران لتغيير التأشيرة. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تعديل وضع إلكترونية فورية خلال دقائق.
 
 تنطبق هذه الخدمة على التحويل من تأشيرة سياحة إلى إقامة عمل أو استثمار، وتغيير الكفيل بعد إلغاء الإقامة السابقة، وتوفيق أوضاع أفراد الأسرة، أو التفعيل الداخلي للإقامة الذهبية. وبفضل الربط المباشر مع خوادم إقامة دبي، يتم إنجاز المعاملة فور صدور إذن الدخول الجديد وإصدار إشعار تعديل الوضع الرسمي خلال 30 إلى 60 دقيقة.
 
-وتكمن الميزة الفريدة لمركز الكرامة للأعمال (بجوار بريد الكرامة) في جمع كافة الإجراءات اللاحقة في نفس المكان؛ حيث يحتضن المركز مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فبمجرد صدور تعديل الوضع، تنتقل مباشرة للفحص الطبي والبصمة دون أي تأخير.`,
+وتكمن الميزة الفريدة لمركز الإمارات للأعمال (بجوار بريد الكرامة) في جمع كافة الإجراءات اللاحقة في نفس المكان؛ حيث يحتضن المركز مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فبمجرد صدور تعديل الوضع، تنتقل مباشرة للفحص الطبي والبصمة دون أي تأخير.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai In-Country Status Regularization Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، ولوائح إقامة دبي المنظمة لتعديل وتوفيق الأوضاع الداخلية.`,
     eligibilityEn: [
@@ -1424,8 +1424,8 @@ The preeminent advantage of executing your status change at Karama Business Cent
     ],
     faqs: [
       {
-        questionEn: 'Do I have to leave the UAE if I change my visa status at Karama Business Center?',
-        questionAr: 'هل يتوجب عليّ مغادرة دولة الإمارات إذا قمت بتعديل وضعي في مركز الكرامة للأعمال؟',
+        questionEn: 'Do I have to leave the UAE if I change my visa status at Emirates Business Center?',
+        questionAr: 'هل يتوجب عليّ مغادرة دولة الإمارات إذا قمت بتعديل وضعي في مركز الإمارات للأعمال؟',
         answerEn: 'No. The entire purpose of the In-Country Status Change is to regularize your legal residency without having to travel to the airport or border. It is completed 100% digitally inside our center in 30 minutes.',
         answerAr: 'لا على الإطلاق، الهدف الأساسي من خدمة تعديل الوضع الداخلي هو توفيق إقامتك قانونياً دون مغادرة الدولة أو السفر للمطار أو المنافذ، وتنجز إلكترونياً بالكامل في مركزنا خلال 30 دقيقة.',
       },
@@ -1438,8 +1438,8 @@ The preeminent advantage of executing your status change at Karama Business Cent
       {
         questionEn: 'Can I do my medical fitness test immediately after status change?',
         questionAr: 'هل يمكنني إجراء الفحص الطبي فور صدور تعديل الوضع مباشرة؟',
-        answerEn: 'Yes! That is the primary benefit of Karama Business Center. Our campus houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center), so you can walk straight to the medical wing the minute your status clears.',
-        answerAr: 'نعم بالتأكيد! هذه هي الميزة الكبرى لمركز الكرامة للأعمال؛ حيث يضم مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، فتنتقل مباشرة للفحص فور اعتماد تعديل الوضع.',
+        answerEn: 'Yes! That is the primary benefit of Emirates Business Center. Our campus houses the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center), so you can walk straight to the medical wing the minute your status clears.',
+        answerAr: 'نعم بالتأكيد! هذه هي الميزة الكبرى لمركز الإمارات للأعمال؛ حيث يضم مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، فتنتقل مباشرة للفحص فور اعتماد تعديل الوضع.',
       },
       {
         questionEn: 'How long do I have to complete my residency stamping after status change?',
@@ -1457,8 +1457,8 @@ The preeminent advantage of executing your status change at Karama Business Cent
         companyAr: 'فينشر لاب دبي',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Transferred from a visit visa to employment residency. ESS at Karama Business Center executed the status change in 20 minutes flat. Then walked 15 meters to Karama Medical Center for my blood test. Saved me an airport trip and days of headache.',
-        commentAr: 'حولت من تأشيرة زيارة إلى إقامة عمل. أنجز فريق ESS بمركز الكرامة للأعمال تعديل الوضع في 20 دقيقة، ثم مشيت 15 متراً فقط لمركز الكرامة الطبي لإجراء فحص الدم. وفروا علي رحلة للمطار وأياماً من التعب.',
+        commentEn: 'Transferred from a visit visa to employment residency. ESS at Emirates Business Center executed the status change in 20 minutes flat. Then walked 15 meters to Karama Medical Center for my blood test. Saved me an airport trip and days of headache.',
+        commentAr: 'حولت من تأشيرة زيارة إلى إقامة عمل. أنجز فريق ESS بمركز الإمارات للأعمال تعديل الوضع في 20 دقيقة، ثم مشيت 15 متراً فقط لمركز الكرامة الطبي لإجراء فحص الدم. وفروا علي رحلة للمطار وأياماً من التعب.',
       },
       {
         name: 'Olga Shirokova',
@@ -1468,13 +1468,13 @@ The preeminent advantage of executing your status change at Karama Business Cent
         companyAr: 'سيلك واي للتجارة',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Smooth, effortless status change. No long waiting lines and total clarity on fees. The typists at Karama Business Center are truly top tier.',
-        commentAr: 'تعديل وضع سلس وبدون أي تعقيد. لا توجد طوابير انتظار ووضوح كامل في الرسوم. مستشارو مركز الكرامة للأعمال محترفون بدرجة امتياز.',
+        commentEn: 'Smooth, effortless status change. No long waiting lines and total clarity on fees. The typists at Emirates Business Center are truly top tier.',
+        commentAr: 'تعديل وضع سلس وبدون أي تعقيد. لا توجد طوابير انتظار ووضوح كامل في الرسوم. مستشارو مركز الإمارات للأعمال محترفون بدرجة امتياز.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'In Country Status Change Dubai',
         'Visa Status Change Without Exiting',
         'Amer Center Status Change',
@@ -1483,7 +1483,7 @@ The preeminent advantage of executing your status change at Karama Business Cent
         'GDRFA Status Amendment Typing',
       ],
       longTail: [
-        'how to change visa status inside Dubai Karama Business Center',
+        'how to change visa status inside Dubai Emirates Business Center',
         'cost of in country status change Amer Dubai 2026',
         'change tourist visa to residence without leaving UAE Karama',
         'immediate medical test after status change Karama medical center',
@@ -1492,8 +1492,8 @@ The preeminent advantage of executing your status change at Karama Business Cent
     },
     featuredFacilityImage: {
       url: smartDeskImage,
-      captionEn: 'Real-Time GDRFA Status Amendment Terminal at Karama Business Center',
-      captionAr: 'منصة التعديل اللحظي للوضع القانوني مع إقامة دبي في مركز الكرامة للأعمال',
+      captionEn: 'Real-Time GDRFA Status Amendment Terminal at Emirates Business Center',
+      captionAr: 'منصة التعديل اللحظي للوضع القانوني مع إقامة دبي في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -1503,16 +1503,16 @@ The preeminent advantage of executing your status change at Karama Business Cent
   // 10. FAMILY VISA HOLD / UNHOLD (During Sponsor Job Change)
   // =========================================================================
   'amer-visa-hold-unhold': {
-    detailedOverviewEn: `The Family Visa Hold and Unhold service (officially referred to as Dependent Residency Suspension during Sponsor Transfer) is a specialized immigration mechanism administered by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). It empowers expatriate residents who are changing employment or transitioning between companies in Dubai to temporarily suspend (freeze) the active residence visas of their sponsored spouse, children, and domestic helpers instead of undergoing forced, expensive visa cancellations and re-issuance. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete guidance and instant execution for family visa hold and release files.
+    detailedOverviewEn: `The Family Visa Hold and Unhold service (officially referred to as Dependent Residency Suspension during Sponsor Transfer) is a specialized immigration mechanism administered by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). It empowers expatriate residents who are changing employment or transitioning between companies in Dubai to temporarily suspend (freeze) the active residence visas of their sponsored spouse, children, and domestic helpers instead of undergoing forced, expensive visa cancellations and re-issuance. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete guidance and instant execution for family visa hold and release files.
 
 When a sponsor changes jobs, standard immigration rules typically require cancelling all sponsored dependents before the sponsor's work permit can be cancelled and transferred. By applying for an official Family Visa Hold at our Amer Center desk, you place an official temporary bank guarantee deposit with GDRFA Dubai, which holds your family members' residencies in an active suspended state for up to 60 days while your new employment contract and residency are established. Once your new residency is successfully stamped, we file an instant Unhold Petition to release the hold and refund your security deposit in full directly to your bank account, saving your household significant re-application and cancellation costs.
 
-Karama Business Center in Al Karama (conveniently situated right next to the Karama Post Office) is widely regarded as Dubai’s premier facility for managing family visa holds because our campus is fully co-located. Our center houses the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside Tasheel corporate desks and ICP biometrics. You can process your sponsor cancellation, family visa hold, new medical test at Karama Medical Center, and family unhold without ever leaving our campus.`,
-    detailedOverviewAr: `تعتبر خدمة تعليق وفك تعليق إقامات الأسرة (وضع إقامة المعالين قيد الانتظار أثناء تغيير عمل الكفيل) آلية قانونية سيادية توفرها إقامة دبي (GDRFA) لتمكين المقيمين من تجميد إقامات أسرهم (الزوجة، الأبناء، العمالة المساعدة) بشكل مؤقت عند انتقال الكفيل لشركة جديدة، وتجنب إلغائها وإعادة إصدارها بتكاليف باهظة. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر تنفيذاً فورياً لطلبات التعليق وفك التعليق واسترداد الضمان.
+Emirates Business Center in Al Karama (conveniently situated right next to the Karama Post Office) is widely regarded as Dubai’s premier facility for managing family visa holds because our campus is fully co-located. Our center houses the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside Tasheel corporate desks and ICP biometrics. You can process your sponsor cancellation, family visa hold, new medical test at Karama Medical Center, and family unhold without ever leaving our campus.`,
+    detailedOverviewAr: `تعتبر خدمة تعليق وفك تعليق إقامات الأسرة (وضع إقامة المعالين قيد الانتظار أثناء تغيير عمل الكفيل) آلية قانونية سيادية توفرها إقامة دبي (GDRFA) لتمكين المقيمين من تجميد إقامات أسرهم (الزوجة، الأبناء، العمالة المساعدة) بشكل مؤقت عند انتقال الكفيل لشركة جديدة، وتجنب إلغائها وإعادة إصدارها بتكاليف باهظة. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر تنفيذاً فورياً لطلبات التعليق وفك التعليق واسترداد الضمان.
 
 بدلاً من إلغاء إقامات الأسرة، يتيح وضع التعليق مهلة تصل إلى 60 يوماً للموظف لتعديل وضعه ونقل كفالته لشركته الجديدة عبر إيداع ضمان مالي مؤقت ومسترد لدى إقامة دبي. وفور صدور إقامة الكفيل الجديدة، نقوم بفك التعليق واسترداد مبلغ الضمان المالي بالكامل إلى حساب الكفيل البنكي، مما يوفر تكاليف ورسوم الإلغاء والفحص الطبي الجديد ورسوم الهوية.
 
-ويتميز مركز الكرامة للأعمال (بجوار بريد الكرامة) باحتضان مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومكاتب تسهيل وبصمة الهوية، مما يتيح للكفيل إنجاز فحص الإقامة الجديدة وفك تعليق الأسرة تحت سقف واحد.`,
+ويتميز مركز الإمارات للأعمال (بجوار بريد الكرامة) باحتضان مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومكاتب تسهيل وبصمة الهوية، مما يتيح للكفيل إنجاز فحص الإقامة الجديدة وفك تعليق الأسرة تحت سقف واحد.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai Dependent Residence Suspension Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، وضوابط إقامة دبي لتعليق إقامات الأسرة والمعالين.`,
     eligibilityEn: [
@@ -1586,10 +1586,10 @@ Karama Business Center in Al Karama (conveniently situated right next to the Kar
         answerAr: 'لا، أثناء فترة تعليق الإقامة، يجب أن يبقى أفراد الأسرة داخل الدولة؛ حيث إن السفر للخارج خلال التعليق قد يؤدي لإلغاء الإقامة ومصادرة الضمان المالي.',
       },
       {
-        questionEn: 'Why handle family visa hold and sponsor transfer at Karama Business Center?',
-        questionAr: 'لماذا يفضل إنجاز تعليق إقامات الأسرة في مركز الكرامة للأعمال؟',
-        answerEn: 'Because Karama Business Center houses Amer services and Karama Medical Center (KMFC) under one roof, allowing you to complete your sponsor medical fitness test, residency transfer, and family unhold in a single coordinated location.',
-        answerAr: 'لأن مركز الكرامة للأعمال يدمج خدمات آمر مع مركز الكرامة الطبي (KMFC) ومكاتب تسهيل، مما يتيح لك إنجاز فحصك الطبي ونقل إقامتك وفك تعليق الأسرة في مكان واحد.',
+        questionEn: 'Why handle family visa hold and sponsor transfer at Emirates Business Center?',
+        questionAr: 'لماذا يفضل إنجاز تعليق إقامات الأسرة في مركز الإمارات للأعمال؟',
+        answerEn: 'Because Emirates Business Center houses Amer services and Karama Medical Center (KMFC) under one roof, allowing you to complete your sponsor medical fitness test, residency transfer, and family unhold in a single coordinated location.',
+        answerAr: 'لأن مركز الإمارات للأعمال يدمج خدمات آمر مع مركز الكرامة الطبي (KMFC) ومكاتب تسهيل، مما يتيح لك إنجاز فحصك الطبي ونقل إقامتك وفك تعليق الأسرة في مكان واحد.',
       },
     ],
     reviews: [
@@ -1601,8 +1601,8 @@ Karama Business Center in Al Karama (conveniently situated right next to the Kar
         companyAr: 'أبيكس جلوبال',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Changed companies last month and was dreading having to cancel and redo visas for my wife and two daughters. Karama Business Center handled the family hold in 30 minutes, processed my new medical at Karama Medical Center the next day, and released my deposit back to my bank account upon unholding. Saved our household significant expense.',
-        commentAr: 'انتقلت لشركة جديدة الشهر الماضي وكنت قلقاً من تكلفة إلغاء وتجديد إقامات زوجتي وابنتيّ. أنجز مركز الكرامة للأعمال تعليق الإقامات في 30 دقيقة، وفحصي الجديد في مركز الكرامة الطبي في اليوم التالي، وتم فك التعليق واسترجاع الضمان لحسابي بالكامل. وفروا علينا مصاريف باهظة.',
+        commentEn: 'Changed companies last month and was dreading having to cancel and redo visas for my wife and two daughters. Emirates Business Center handled the family hold in 30 minutes, processed my new medical at Karama Medical Center the next day, and released my deposit back to my bank account upon unholding. Saved our household significant expense.',
+        commentAr: 'انتقلت لشركة جديدة الشهر الماضي وكنت قلقاً من تكلفة إلغاء وتجديد إقامات زوجتي وابنتيّ. أنجز مركز الإمارات للأعمال تعليق الإقامات في 30 دقيقة، وفحصي الجديد في مركز الكرامة الطبي في اليوم التالي، وتم فك التعليق واسترجاع الضمان لحسابي بالكامل. وفروا علينا مصاريف باهظة.',
       },
       {
         name: 'Syed Zeeshan Ali',
@@ -1612,13 +1612,13 @@ Karama Business Center in Al Karama (conveniently situated right next to the Kar
         companyAr: 'علي وأولاده للتجارة',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Very smooth execution. ESS at Karama Business Center monitored my 60-day deadline, reminded me to bring the new residence approval, and completed the unhold file immediately. Flawless service.',
-        commentAr: 'إنجاز سلس للغاية. تابع فريق ESS بمركز الكرامة للأعمال مهلة الـ 60 يوماً وذكروني بإحضار الإقامة الجديدة وفكوا التعليق فوراً. خدمة متقنة.',
+        commentEn: 'Very smooth execution. ESS at Emirates Business Center monitored my 60-day deadline, reminded me to bring the new residence approval, and completed the unhold file immediately. Flawless service.',
+        commentAr: 'إنجاز سلس للغاية. تابع فريق ESS بمركز الإمارات للأعمال مهلة الـ 60 يوماً وذكروني بإحضار الإقامة الجديدة وفكوا التعليق فوراً. خدمة متقنة.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Family Visa Hold Dubai',
         'Dependent Visa Freeze Amer',
         'Visa Unhold Service Dubai',
@@ -1627,7 +1627,7 @@ Karama Business Center in Al Karama (conveniently situated right next to the Kar
         'GDRFA Family Hold Typing',
       ],
       longTail: [
-        'how to put family visa on hold in Dubai Karama Business Center',
+        'how to put family visa on hold in Dubai Emirates Business Center',
         'cost and deposit of family visa hold Amer center Dubai',
         'how to get refund of family hold deposit in Dubai',
         'sponsor transfer and medical test Karama medical center',
@@ -1636,8 +1636,8 @@ Karama Business Center in Al Karama (conveniently situated right next to the Kar
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Family Residency and Sponsor Advisory Counters at Karama Business Center',
-      captionAr: 'منصات استشارات إقامات الأسرة والكفلاء في مركز الكرامة للأعمال',
+      captionEn: 'Family Residency and Sponsor Advisory Counters at Emirates Business Center',
+      captionAr: 'منصات استشارات إقامات الأسرة والكفلاء في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -1647,16 +1647,16 @@ Karama Business Center in Al Karama (conveniently situated right next to the Kar
   // 11. ESTABLISHMENT IMMIGRATION CARD (New & Renewal)
   // =========================================================================
   'amer-establishment-card': {
-    detailedOverviewEn: `The Establishment Immigration Card (frequently referred to as the Company Immigration File or Establishment Card) is the mandatory primary legal credential issued by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) that authorizes a commercial, professional, or industrial enterprise to sponsor international workforce, manage investor visas, and process corporate entry permits in Dubai. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete, corporate-grade establishment card issuance, annual renewal, and company profile synchronization services.
+    detailedOverviewEn: `The Establishment Immigration Card (frequently referred to as the Company Immigration File or Establishment Card) is the mandatory primary legal credential issued by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) that authorizes a commercial, professional, or industrial enterprise to sponsor international workforce, manage investor visas, and process corporate entry permits in Dubai. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide complete, corporate-grade establishment card issuance, annual renewal, and company profile synchronization services.
 
 Operating without a valid Establishment Card prevents an enterprise from executing any immigration transaction in Dubai: employee visas cannot be issued, expired residencies cannot be renewed, and tourist entry permits cannot be processed. Our corporate immigration division handles the complete file lifecycle: obtaining commercial trade license validations from the Dubai Department of Economy and Tourism (DET) or relevant Free Zone Authority, verifying corporate leasehold credentials (Ejari), auditing authorized signatories and national sponsor shareholding documents, and submitting the electronic dossier directly into the GDRFA immigration portal for instant card generation.
 
-A unique strategic advantage for Dubai businesses partnering with Karama Business Center in Al Karama (conveniently positioned next to the Karama Post Office) is our comprehensive corporate service integration. In addition to our authorized Amer division, our multi-departmental campus hosts the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside Tasheel Ministry of Human Resources and Emiratisation counters and authorized ICP biometric fingerprint stations. When you establish or renew your corporate file with us, your newly sponsored executives and workforce can immediately undergo their mandatory DHA medical fitness tests and Emirates ID biometrics in the same building.`,
-    detailedOverviewAr: `تعتبر بطاقة المنشأة الصادرة عن الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) الوثيقة القانونية الأساسية الإلزامية التي تخول أي شركة أو مؤسسة تجارية أو صناعية أو مهنية كفالة واستقدام الموظفين وإصدار إقامات الشركاء والمستثمرين في دبي. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة إصدار وتجديد وتحديث بطاقات المنشأة للشركات بكفاءة وسرعة فائقة.
+A unique strategic advantage for Dubai businesses partnering with Emirates Business Center in Al Karama (conveniently positioned next to the Karama Post Office) is our comprehensive corporate service integration. In addition to our authorized Amer division, our multi-departmental campus hosts the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside Tasheel Ministry of Human Resources and Emiratisation counters and authorized ICP biometric fingerprint stations. When you establish or renew your corporate file with us, your newly sponsored executives and workforce can immediately undergo their mandatory DHA medical fitness tests and Emirates ID biometrics in the same building.`,
+    detailedOverviewAr: `تعتبر بطاقة المنشأة الصادرة عن الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) الوثيقة القانونية الأساسية الإلزامية التي تخول أي شركة أو مؤسسة تجارية أو صناعية أو مهنية كفالة واستقدام الموظفين وإصدار إقامات الشركاء والمستثمرين في دبي. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة إصدار وتجديد وتحديث بطاقات المنشأة للشركات بكفاءة وسرعة فائقة.
 
 يترتب على انتهاء بطاقة المنشأة تعليق كافة المعاملات الحكومية للشركة؛ حيث يتعذر إصدار تأشيرات جديدة أو تجديد إقامات الموظفين الحالية. ويتولى قسم خدمات الشركات لدينا تدقيق الرخصة التجارية الصادرة عن اقتصادية دبي أو المناطق الحرة، والتحقق من عقد إيجاري التجاري، واعتماد المفوضين بالتوقيع، وإرسال المعاملة إلكترونياً لإصدار البطاقة فوراً.
 
-وتتمثل القيمة المضافة الكبرى للشركات في مركز الكرامة للأعمال (بجوار بريد الكرامة) في التكامل الميداني التام؛ حيث يضم المركز مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومكاتب تسهيل لوزارة العمل ومحطات البصمة البيومترية، فبمجرد تفعيل بطاقة المنشأة، يمكن للشركة إرسال موظفيها لإجراء الفحص الطبي والبصمة في نفس المبنى.`,
+وتتمثل القيمة المضافة الكبرى للشركات في مركز الإمارات للأعمال (بجوار بريد الكرامة) في التكامل الميداني التام؛ حيث يضم المركز مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومكاتب تسهيل لوزارة العمل ومحطات البصمة البيومترية، فبمجرد تفعيل بطاقة المنشأة، يمكن للشركة إرسال موظفيها لإجراء الفحص الطبي والبصمة في نفس المبنى.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai Corporate Establishment Regulations.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، واللوائح التنفيذية لملفات المنشآت بإقامة دبي.`,
     eligibilityEn: [
@@ -1730,10 +1730,10 @@ A unique strategic advantage for Dubai businesses partnering with Karama Busines
         answerAr: 'يترتب على التأخير فرض غرامات شهرية رسمية من إقامة دبي، وإيقاف تلقائي لملف الشركة، مما يمنع إصدار أو تجديد أي إقامات أو تعديل أوضاع للموظفين حتى السداد والتجديد.',
       },
       {
-        questionEn: 'Can Karama Business Center handle my company’s employee medical fitness tests too?',
-        questionAr: 'هل يمكن لمركز الكرامة للأعمال إنجاز الفحوصات الطبية لموظفي شركتنا أيضاً؟',
-        answerEn: 'Yes! That is our signature advantage. Karama Business Center houses Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center), so your workforce can complete their DHA medical tests in the same building.',
-        answerAr: 'نعم بالتأكيد! هذه هي ميزتنا الاستثنائية؛ حيث يضم مركز الكرامة للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، مما يتيح لكافة موظفيكم إنجاز الفحص الطبي في نفس المبنى.',
+        questionEn: 'Can Emirates Business Center handle my company’s employee medical fitness tests too?',
+        questionAr: 'هل يمكن لمركز الإمارات للأعمال إنجاز الفحوصات الطبية لموظفي شركتنا أيضاً؟',
+        answerEn: 'Yes! That is our signature advantage. Emirates Business Center houses Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center), so your workforce can complete their DHA medical tests in the same building.',
+        answerAr: 'نعم بالتأكيد! هذه هي ميزتنا الاستثنائية؛ حيث يضم مركز الإمارات للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، مما يتيح لكافة موظفيكم إنجاز الفحص الطبي في نفس المبنى.',
       },
     ],
     reviews: [
@@ -1745,8 +1745,8 @@ A unique strategic advantage for Dubai businesses partnering with Karama Busines
         companyAr: 'أبيكس هورايزون للمقاولات',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Renewed our mainland establishment card and updated corporate signatories at Karama Business Center. The team audited our Ejari and commercial license in 15 minutes, and our immigration file was active that afternoon. Seamless corporate service.',
-        commentAr: 'جددنا بطاقة المنشأة للشركة وحدثنا المفوضين بالتوقيع في مركز الكرامة للأعمال. دقق الفريق عقد إيجاري والرخصة في 15 دقيقة وتم تفعيل الملف بعد الظهر. خدمة شركات ممتازة.',
+        commentEn: 'Renewed our mainland establishment card and updated corporate signatories at Emirates Business Center. The team audited our Ejari and commercial license in 15 minutes, and our immigration file was active that afternoon. Seamless corporate service.',
+        commentAr: 'جددنا بطاقة المنشأة للشركة وحدثنا المفوضين بالتوقيع في مركز الإمارات للأعمال. دقق الفريق عقد إيجاري والرخصة في 15 دقيقة وتم تفعيل الملف بعد الظهر. خدمة شركات ممتازة.',
       },
       {
         name: 'Vikram Mehta',
@@ -1756,13 +1756,13 @@ A unique strategic advantage for Dubai businesses partnering with Karama Busines
         companyAr: 'مهتا للصناعات',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'ESS at Karama Business Center is our designated PRO partner. They handle over 50 employee visas every month, and having Karama Medical Center right down the hall makes employee onboarding 3x faster than any other center in Dubai.',
-        commentAr: 'فريق ESS بمركز الكرامة للأعمال هو شريكنا المعتمد للمعاملات الحكومية. ينجزون أكثر من 50 إقامة شهرياً، ووجود مركز الكرامة الطبي في نفس المركز يسرع إنجاز الموظفين 3 أضعاف أي مركز آخر.',
+        commentEn: 'ESS at Emirates Business Center is our designated PRO partner. They handle over 50 employee visas every month, and having Karama Medical Center right down the hall makes employee onboarding 3x faster than any other center in Dubai.',
+        commentAr: 'فريق ESS بمركز الإمارات للأعمال هو شريكنا المعتمد للمعاملات الحكومية. ينجزون أكثر من 50 إقامة شهرياً، ووجود مركز الكرامة الطبي في نفس المركز يسرع إنجاز الموظفين 3 أضعاف أي مركز آخر.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Establishment Card Renewal',
         'Company Immigration Card Amer',
         'Establishment File Opening Dubai',
@@ -1771,7 +1771,7 @@ A unique strategic advantage for Dubai businesses partnering with Karama Busines
         'GDRFA Establishment Typing',
       ],
       longTail: [
-        'how to renew establishment card in Dubai Karama Business Center',
+        'how to renew establishment card in Dubai Emirates Business Center',
         'documents required for company immigration card Amer Dubai',
         'establishment card cost breakdown new and renewal 2026',
         'corporate visa processing and medical test Karama medical center',
@@ -1780,8 +1780,8 @@ A unique strategic advantage for Dubai businesses partnering with Karama Busines
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Corporate Business Affairs & Establishment Card Counters at Karama Business Center',
-      captionAr: 'منصات شؤون الشركات وبطاقات المنشأة في مركز الكرامة للأعمال',
+      captionEn: 'Corporate Business Affairs & Establishment Card Counters at Emirates Business Center',
+      captionAr: 'منصات شؤون الشركات وبطاقات المنشأة في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -1791,16 +1791,16 @@ A unique strategic advantage for Dubai businesses partnering with Karama Busines
   // 12. IMMIGRATION BLOCK REMOVAL & FILE COMPLIANCE
   // =========================================================================
   'amer-establishment-block-removal': {
-    detailedOverviewEn: `Resolving an administrative, judicial, or regulatory block placed on a corporate immigration file by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) is a time-critical legal procedure that demands senior expertise, ministerial coordination, and immediate root-cause remediation. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we operate a specialized corporate immigration compliance desk focused exclusively on auditing, petitioning, and lifting establishment file blocks across Dubai.
+    detailedOverviewEn: `Resolving an administrative, judicial, or regulatory block placed on a corporate immigration file by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) is a time-critical legal procedure that demands senior expertise, ministerial coordination, and immediate root-cause remediation. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we operate a specialized corporate immigration compliance desk focused exclusively on auditing, petitioning, and lifting establishment file blocks across Dubai.
 
 Immigration blocks can paralyze an entire corporate organization: when an establishment file is blocked, no new entry permits can be processed, existing employee residencies cannot be renewed, and foreign business partners are unable to enter the UAE. Common underlying causes include expired commercial trade licenses, unrenewed commercial Ejari lease contracts, pending labour disputes registered with MoHRE, unregularized absconding reports, or judicial execution orders. Our senior legal consultants conduct an exhaustive, real-time diagnostic audit directly on the GDRFA database to pinpoint the exact nature, originating authority, and statutory requirements needed to clear the restriction.
 
-Partnering with Karama Business Center in Al Karama (located immediately adjacent to the Karama Post Office) provides businesses with an authoritative, unified government interface. Because our campus hosts authorized Amer counters, Tasheel labour reconciliation desks, and the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — we can resolve cross-departmental compliance issues in a single location. Whether clearing pending staff medicals, settling statutory fines, or lodging ministerial appeals, our case managers oversee your file until full unrestricted portal access is formally restored. We maintain constant communication with company directors and HR leadership, ensuring that corporate transactions resume smoothly without future compliance risks.`,
-    detailedOverviewAr: `يعد فك ورفع الحظر الإداري أو القضائي المفروض على ملف المنشأة لدى الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) إجراءً قانونياً عاجلاً يتطلب خبرة عميقة وتنسيقاً حكومياً رفيع المستوى لإزالة أسباب الحظر وإعادة سريان معاملات الشركة. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر قسماً متخصصاً لتدقيق وحل مشاكل الحظر على ملفات المنشآت والشركات في دبي.
+Partnering with Emirates Business Center in Al Karama (located immediately adjacent to the Karama Post Office) provides businesses with an authoritative, unified government interface. Because our campus hosts authorized Amer counters, Tasheel labour reconciliation desks, and the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — we can resolve cross-departmental compliance issues in a single location. Whether clearing pending staff medicals, settling statutory fines, or lodging ministerial appeals, our case managers oversee your file until full unrestricted portal access is formally restored. We maintain constant communication with company directors and HR leadership, ensuring that corporate transactions resume smoothly without future compliance risks.`,
+    detailedOverviewAr: `يعد فك ورفع الحظر الإداري أو القضائي المفروض على ملف المنشأة لدى الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) إجراءً قانونياً عاجلاً يتطلب خبرة عميقة وتنسيقاً حكومياً رفيع المستوى لإزالة أسباب الحظر وإعادة سريان معاملات الشركة. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر قسماً متخصصاً لتدقيق وحل مشاكل الحظر على ملفات المنشآت والشركات في دبي.
 
 يؤدي الحظر المفروض على ملف المنشأة إلى شلل تام في حركة الموظفين والشركاء؛ حيث يمنع إصدار أي تأشيرات جديدة أو تجديد الإقامات الحالية أو سفر المسؤولين. وتتعدد أسباب الحظر بين انتهاء الرخصة التجارية أو عقد إيجاري، أو وجود منازعات عمالية معلقة في وزارة العمل، أو بلاغات هروب غير مسواة، أو قرارات تنفيذ قضائية. ويقوم مستشارونا بإجراء فحص تشخيصي لحظي لنظام إقامة دبي لتحديد سبب الحظر والجهة المصدرة بدقة وإعداد مذكرة رفع الحظر الرسمية.
 
-ويتميز مركز الكرامة للأعمال (بجوار بريد الكرامة) بجمعه بين خدمات آمر ومكاتب تسهيل ومركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، مما يتيح معالجة المشكلات المتشابكة وتسوية الغرامات في مقر واحد حتى رفع الحظر واستعادة الصلاحية التشغيلية الكاملة للشركة.`,
+ويتميز مركز الإمارات للأعمال (بجوار بريد الكرامة) بجمعه بين خدمات آمر ومكاتب تسهيل ومركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، مما يتيح معالجة المشكلات المتشابكة وتسوية الغرامات في مقر واحد حتى رفع الحظر واستعادة الصلاحية التشغيلية الكاملة للشركة.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai Judicial Execution and Establishment Block Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، ولوائح إقامة دبي المنظمة للحظر والتعميمات الإدارية والقضائية.`,
     eligibilityEn: [
@@ -1858,8 +1858,8 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
       {
         questionEn: 'How can a business find out why its establishment file was blocked?',
         questionAr: 'كيف يمكن للشركة معرفة سبب الحظر المفروض على ملفها بإقامة دبي؟',
-        answerEn: 'Our senior Amer consultants at Karama Business Center perform an immediate system diagnostic check on the GDRFA network, revealing the exact block code, originating department, and resolution requirements within 15 minutes.',
-        answerAr: 'يقوم كبار مستشاري آمر في مركز الكرامة للأعمال بفحص تشخيصي فوري على خوادم إقامة دبي، مما يوضح سبب الحظر والجهة المصدرة والاشتراطات المطلوبة لإزالته خلال 15 دقيقة.',
+        answerEn: 'Our senior Amer consultants at Emirates Business Center perform an immediate system diagnostic check on the GDRFA network, revealing the exact block code, originating department, and resolution requirements within 15 minutes.',
+        answerAr: 'يقوم كبار مستشاري آمر في مركز الإمارات للأعمال بفحص تشخيصي فوري على خوادم إقامة دبي، مما يوضح سبب الحظر والجهة المصدرة والاشتراطات المطلوبة لإزالته خلال 15 دقيقة.',
       },
       {
         questionEn: 'How long does it take to lift an immigration block on a company?',
@@ -1874,10 +1874,10 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
         answerAr: 'لا، طالما كان الحظر سارياً، يتم تجميد كافة معاملات الإصدار والتجديد وتعديل الوضع لجميع موظفي الشركة، ويتعين رفع الحظر أولاً لاستئناف أي معاملة.',
       },
       {
-        questionEn: 'Why choose Karama Business Center for complex company compliance issues?',
-        questionAr: 'لماذا مركز الكرامة للأعمال هو الخيار الأمثل لحل مشاكل حظر الشركات؟',
-        answerEn: 'Because Karama Business Center houses Amer services, Tasheel labour desks, and Karama Medical Center (KMFC) in one complex, enabling us to resolve inter-departmental issues and clear backlogged staff medicals rapidly.',
-        answerAr: 'لأن مركز الكرامة للأعمال يجمع بين خدمات آمر ومكاتب تسهيل ومركز الكرامة الطبي (KMFC) في مجمع واحد، مما يمكننا من حل المشكلات المشتركة بين الدوائر وإنجاز الفحوصات المعلقة بسرعة فائقة.',
+        questionEn: 'Why choose Emirates Business Center for complex company compliance issues?',
+        questionAr: 'لماذا مركز الإمارات للأعمال هو الخيار الأمثل لحل مشاكل حظر الشركات؟',
+        answerEn: 'Because Emirates Business Center houses Amer services, Tasheel labour desks, and Karama Medical Center (KMFC) in one complex, enabling us to resolve inter-departmental issues and clear backlogged staff medicals rapidly.',
+        answerAr: 'لأن مركز الإمارات للأعمال يجمع بين خدمات آمر ومكاتب تسهيل ومركز الكرامة الطبي (KMFC) في مجمع واحد، مما يمكننا من حل المشكلات المشتركة بين الدوائر وإنجاز الفحوصات المعلقة بسرعة فائقة.',
       },
     ],
     reviews: [
@@ -1889,8 +1889,8 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
         companyAr: 'الزعابي للمقاولات الهندسية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Our establishment file was blocked unexpectedly due to a commercial lease renewal gap, stalling 20 pending worker visas. The corporate team at Karama Business Center identified the exact issue, compiled the rectifying documents, and had the block lifted by GDRFA the very next morning. Saved our construction deadline.',
-        commentAr: 'تم حظر ملف شركتنا فجأة بسبب تأخر توثيق إيجاري التجاري، وتوقفت إقامات 20 عاملاً. قام فريق الشركات بمركز الكرامة للأعمال بتحديد السبب بدقة وتجهيز المستندات ورُفع الحظر من إقامة دبي صباح اليوم التالي. أنقذوا جدول مشروعنا.',
+        commentEn: 'Our establishment file was blocked unexpectedly due to a commercial lease renewal gap, stalling 20 pending worker visas. The corporate team at Emirates Business Center identified the exact issue, compiled the rectifying documents, and had the block lifted by GDRFA the very next morning. Saved our construction deadline.',
+        commentAr: 'تم حظر ملف شركتنا فجأة بسبب تأخر توثيق إيجاري التجاري، وتوقفت إقامات 20 عاملاً. قام فريق الشركات بمركز الإمارات للأعمال بتحديد السبب بدقة وتجهيز المستندات ورُفع الحظر من إقامة دبي صباح اليوم التالي. أنقذوا جدول مشروعنا.',
       },
       {
         name: 'Dharmesh Patel',
@@ -1906,7 +1906,7 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Dubai Immigration Block Removal',
         'Lift Establishment Block Amer',
         'Company File Unblock Dubai',
@@ -1915,7 +1915,7 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
         'GDRFA Block Removal Typing',
       ],
       longTail: [
-        'how to lift company immigration block in Dubai Karama Business Center',
+        'how to lift company immigration block in Dubai Emirates Business Center',
         'reasons for establishment block GDRFA Dubai Amer',
         'cost of removing company immigration ban Amer Dubai',
         'resolve company file suspension next to Karama post office',
@@ -1924,8 +1924,8 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Corporate Legal Compliance & File Audit Counters at Karama Business Center',
-      captionAr: 'منصات الامتثال القانوني وتدقيق ملفات الشركات في مركز الكرامة للأعمال',
+      captionEn: 'Corporate Legal Compliance & File Audit Counters at Emirates Business Center',
+      captionAr: 'منصات الامتثال القانوني وتدقيق ملفات الشركات في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -1934,16 +1934,16 @@ Partnering with Karama Business Center in Al Karama (located immediately adjacen
   // 13. GDRFA PORTAL MOBILE NUMBER & PROFILE UPDATE
   // =========================================================================
   'amer-portal-mobile-update': {
-    detailedOverviewEn: `Updating and authenticating your registered mobile telephone number, email address, and digital identity credentials in the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) databases is an essential administrative requirement for every UAE resident and investor. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instant in-person digital profile update service that synchronizes your official records across all UAE government portals.
+    detailedOverviewEn: `Updating and authenticating your registered mobile telephone number, email address, and digital identity credentials in the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) databases is an essential administrative requirement for every UAE resident and investor. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instant in-person digital profile update service that synchronizes your official records across all UAE government portals.
 
 In the modern UAE digital governance framework, having an outdated or incorrect mobile number linked to your Unified Identification Number (UID) or residency file creates immediate disruptions. All official one-time passwords (OTP), visa approval notifications, entry permit download links, residency renewal reminders, and UAE Pass biometric verifications are dispatched exclusively to the registered mobile number on record. If your number has changed, been disconnected, or was registered under an old company PRO's contact, you become unable to access your digital residency records or authorize essential government procedures.
 
-Karama Business Center in Al Karama (conveniently positioned right next to the Karama Post Office) provides an immediate, foolproof resolution. Because our campus operates high-security biometric authentication terminals linked directly to both GDRFA and ICP mainframes, our authorized typists verify your physical Emirates ID and passport, update your registered contact information in real-time, and execute the automated verification OTP on the spot. Furthermore, because our building houses the Karama Medical Fitness Express Service Center (KMFC) — recognized locally throughout Dubai as Karama Medical Center — updating your contact records here ensures that your future DHA medical test result SMS notifications and electronic fitness certificates will reach your personal phone without delay.`,
-    detailedOverviewAr: `يعد تحديث وتوثيق رقم الهاتف المتحرك والبيانات الشخصية المسجلة لدى الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) والهيئة الاتحادية للهوية والجنسية (ICP) متطلباً أساسياً بالغ الأهمية لكافة المقيمين والشركاء والمستثمرين في دولة الإمارات. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تحديث لحظية للبيانات الرقمية تضمن مطابقة سجلك في كافة البوابات الحكومية.
+Emirates Business Center in Al Karama (conveniently positioned right next to the Karama Post Office) provides an immediate, foolproof resolution. Because our campus operates high-security biometric authentication terminals linked directly to both GDRFA and ICP mainframes, our authorized typists verify your physical Emirates ID and passport, update your registered contact information in real-time, and execute the automated verification OTP on the spot. Furthermore, because our building houses the Karama Medical Fitness Express Service Center (KMFC) — recognized locally throughout Dubai as Karama Medical Center — updating your contact records here ensures that your future DHA medical test result SMS notifications and electronic fitness certificates will reach your personal phone without delay.`,
+    detailedOverviewAr: `يعد تحديث وتوثيق رقم الهاتف المتحرك والبيانات الشخصية المسجلة لدى الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) والهيئة الاتحادية للهوية والجنسية (ICP) متطلباً أساسياً بالغ الأهمية لكافة المقيمين والشركاء والمستثمرين في دولة الإمارات. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تحديث لحظية للبيانات الرقمية تضمن مطابقة سجلك في كافة البوابات الحكومية.
 
 يترتب على تسجيل رقم هاتف قديم أو غير مفعل في نظام الإقامة مشاكل عديدة؛ حيث تُرسل رموز التحقق السري (OTP)، وإشعارات صدور التأشيرات، وتنبيهات تجديد الإقامة، وتفعيلات الهوية الرقمية (UAE Pass) حصرياً إلى الرقم المسجل. وإذا فُقد الرقم أو سُجل برقم مندوب سابق، يتعذر على المقيم متابعة معاملاته.
 
-ويوفر مركز الكرامة للأعمال (بجوار بريد الكرامة) حلاً فورياً؛ حيث نعتمد على محطات التحقق البيومتري المباشر لمطابقة الهوية وتحديث الرقم المعتمد فوراً. كما أن مجمعنا يضم مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، مما يضمن وصول رسائل نتائج الفحص الطبي والشهادات الإلكترونية الصادرة عن هيئة الصحة مباشرة إلى هاتفك دون أي انقطاع مع تفعيل فوري.`,
+ويوفر مركز الإمارات للأعمال (بجوار بريد الكرامة) حلاً فورياً؛ حيث نعتمد على محطات التحقق البيومتري المباشر لمطابقة الهوية وتحديث الرقم المعتمد فوراً. كما أن مجمعنا يضم مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، مما يضمن وصول رسائل نتائج الفحص الطبي والشهادات الإلكترونية الصادرة عن هيئة الصحة مباشرة إلى هاتفك دون أي انقطاع مع تفعيل فوري.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai Electronic Services and Digital Identity Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، ولوائح إقامة دبي للخدمات الرقمية والهوية المعتمدة.`,
     eligibilityEn: [
@@ -2005,8 +2005,8 @@ Karama Business Center in Al Karama (conveniently positioned right next to the K
         answerAr: 'لأن كافة رموز التحقق (OTP)، وموافقات التأشيرات، وأذونات الدخول، وإشعارات التجديد، ودخول الهوية الرقمية تعتمد على هذا الرقم؛ مما يجعل تحديثه شرطاً أساسياً لإنجاز أي معاملة.',
       },
       {
-        questionEn: 'How long does it take to update my number at Karama Business Center?',
-        questionAr: 'كم يستغرق تحديث رقم الهاتف في مركز الكرامة للأعمال؟',
+        questionEn: 'How long does it take to update my number at Emirates Business Center?',
+        questionAr: 'كم يستغرق تحديث رقم الهاتف في مركز الإمارات للأعمال؟',
         answerEn: 'The entire procedure takes only 10 to 15 minutes at our counter. Once the live OTP is entered, your profile updates across all GDRFA systems immediately.',
         answerAr: 'تستغرق المعاملة بالكامل من 10 إلى 15 دقيقة فقط في مكاتبنا، وبمجرد إدخال رمز التحقق، يتم تحديث سجلك في كافة أنظمة إقامة دبي فوراً.',
       },
@@ -2032,8 +2032,8 @@ Karama Business Center in Al Karama (conveniently positioned right next to the K
         companyAr: 'خوري ديزاين ستوديو',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Lost my old UAE SIM card and could not access my UAE Pass or download my new visa. Walked into Karama Business Center, updated my mobile number in 10 minutes, and all my GDRFA approvals synced to my phone on the spot. Lifesaver service.',
-        commentAr: 'فقدت شريحتي القديمة وتعذر علي الدخول لتطبيق الهوية الرقمية أو تحميل تأشيرتي. زرت مركز الكرامة للأعمال، وحدّثوا رقمي في 10 دقائق، ومُوزنت كافة موافقات إقامة دبي على هاتفي فوراً. خدمة إنقاذ سريعة.',
+        commentEn: 'Lost my old UAE SIM card and could not access my UAE Pass or download my new visa. Walked into Emirates Business Center, updated my mobile number in 10 minutes, and all my GDRFA approvals synced to my phone on the spot. Lifesaver service.',
+        commentAr: 'فقدت شريحتي القديمة وتعذر علي الدخول لتطبيق الهوية الرقمية أو تحميل تأشيرتي. زرت مركز الإمارات للأعمال، وحدّثوا رقمي في 10 دقائق، ومُوزنت كافة موافقات إقامة دبي على هاتفي فوراً. خدمة إنقاذ سريعة.',
       },
       {
         name: 'Jessica Taylor',
@@ -2043,13 +2043,13 @@ Karama Business Center in Al Karama (conveniently positioned right next to the K
         companyAr: 'أبيكس جلوبال',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Updated contact numbers for our 3 company directors at once. ESS typists at Karama Business Center were very polite, quick, and verified every OTP smoothly. Great center.',
-        commentAr: 'حدثت أرقام 3 من مديري شركتنا دفعة واحدة. كان موظفو ESS بمركز الكرامة للأعمال في قمة اللباقة والسرعة وأنجزوا التحقق بكل سلاسة. مركز رائع.',
+        commentEn: 'Updated contact numbers for our 3 company directors at once. ESS typists at Emirates Business Center were very polite, quick, and verified every OTP smoothly. Great center.',
+        commentAr: 'حدثت أرقام 3 من مديري شركتنا دفعة واحدة. كان موظفو ESS بمركز الإمارات للأعمال في قمة اللباقة والسرعة وأنجزوا التحقق بكل سلاسة. مركز رائع.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Update Mobile Number GDRFA',
         'Amer Portal Mobile Update',
         'ICP Phone Number Change',
@@ -2058,7 +2058,7 @@ Karama Business Center in Al Karama (conveniently positioned right next to the K
         'Dubai Visa Phone Number Change',
       ],
       longTail: [
-        'how to update registered mobile number in GDRFA Karama Business Center',
+        'how to update registered mobile number in GDRFA Emirates Business Center',
         'cost of updating phone number on Dubai visa Amer center',
         'change mobile number for UAE Pass and residency Karama',
         'Amer center phone update timings next to Karama post office',
@@ -2067,8 +2067,8 @@ Karama Business Center in Al Karama (conveniently positioned right next to the K
     },
     featuredFacilityImage: {
       url: smartDeskImage,
-      captionEn: 'Digital Profile & Biometric Contact Update Terminal at Karama Business Center',
-      captionAr: 'منصة تحديث الملف الرقمي وبيانات الاتصال المعتمدة في مركز الكرامة للأعمال',
+      captionEn: 'Digital Profile & Biometric Contact Update Terminal at Emirates Business Center',
+      captionAr: 'منصة تحديث الملف الرقمي وبيانات الاتصال المعتمدة في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -2078,16 +2078,16 @@ Karama Business Center in Al Karama (conveniently positioned right next to the K
   // 14. OVERSTAY FINE REDUCTION & WAIVER PETITION
   // =========================================================================
   'amer-fine-reduction': {
-    detailedOverviewEn: `Navigating overstay fines and lodging an official petition for financial reduction or humanitarian waiver is a delicate legal procedure administered through the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). Expatriate residents, visitors, and corporate employees who have overstayed their legal visa validity or statutory grace period in Dubai face standardized statutory penalties of AED 50 per day. When extenuating circumstances exist — such as hospitalization, employer absconding disputes, travel flight disruptions, or humanitarian family emergencies — the law permits filing an official Fine Reduction Petition. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an experienced legal drafting and petition submission service that consistently achieves significant fine reductions or full waivers for eligible applicants.
+    detailedOverviewEn: `Navigating overstay fines and lodging an official petition for financial reduction or humanitarian waiver is a delicate legal procedure administered through the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai). Expatriate residents, visitors, and corporate employees who have overstayed their legal visa validity or statutory grace period in Dubai face standardized statutory penalties of AED 50 per day. When extenuating circumstances exist — such as hospitalization, employer absconding disputes, travel flight disruptions, or humanitarian family emergencies — the law permits filing an official Fine Reduction Petition. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an experienced legal drafting and petition submission service that consistently achieves significant fine reductions or full waivers for eligible applicants.
 
 The reduction process requires comprehensive substantiation: our senior Amer consultants audit your exact immigration ledger, calculate the statutory fine breakdown, compile verifiable supporting evidence (such as DHA-attested medical reports, legal dispute certificates from MoHRE, or airline cancellation notices), and prepare an authoritative Arabic legal brief addressed to the GDRFA Special Committee for Humanitarian Approvals. Once submitted, our case officers monitor the committee review daily, ensuring prompt consideration and rapid resolution.
 
-What makes Karama Business Center in Al Karama (located immediately adjacent to the Karama Post Office) the premier venue for fine settlement is our integrated cross-departmental campus. Once the GDRFA committee grants your fine reduction approval and the discounted voucher is settled, our campus directly facilitates your immediate legal regularization. Because our facility incorporates the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric stations, you can immediately proceed to your new residency medical test and Emirates ID typing in the same building, restoring full legal residency status without delay.`,
-    detailedOverviewAr: `تعتبر تسوية غرامات التأخير وتقديم طلبات الاسترحام والتخفيض أو الإعفاء المالي إجراءً قانونياً وإنسانياً مهماً تنظمه الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). يتعرض المقيمون والزوار الذين تجاوزوا فترات البقاء المسموحة أو فترات السماح الرسمية لغرامات قانونية تبلغ 50 درهماً يومياً. ولكن عند وجود أسباب قاهرة كالعلاج بالمستشفيات، أو المنازعات العمالية، أو الظروف الإنسانية، يتيح القانون تقديم طلب استرحام رسمي لتخفيض الغرامات المتراكمة. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم صياغة قانونية محترفة ومتابعة حثيثة لطلبات الاسترحام لتحقيق أعلى نسب التخفيض والإعفاء المعتمدة.
+What makes Emirates Business Center in Al Karama (located immediately adjacent to the Karama Post Office) the premier venue for fine settlement is our integrated cross-departmental campus. Once the GDRFA committee grants your fine reduction approval and the discounted voucher is settled, our campus directly facilitates your immediate legal regularization. Because our facility incorporates the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric stations, you can immediately proceed to your new residency medical test and Emirates ID typing in the same building, restoring full legal residency status without delay.`,
+    detailedOverviewAr: `تعتبر تسوية غرامات التأخير وتقديم طلبات الاسترحام والتخفيض أو الإعفاء المالي إجراءً قانونياً وإنسانياً مهماً تنظمه الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). يتعرض المقيمون والزوار الذين تجاوزوا فترات البقاء المسموحة أو فترات السماح الرسمية لغرامات قانونية تبلغ 50 درهماً يومياً. ولكن عند وجود أسباب قاهرة كالعلاج بالمستشفيات، أو المنازعات العمالية، أو الظروف الإنسانية، يتيح القانون تقديم طلب استرحام رسمي لتخفيض الغرامات المتراكمة. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم صياغة قانونية محترفة ومتابعة حثيثة لطلبات الاسترحام لتحقيق أعلى نسب التخفيض والإعفاء المعتمدة.
 
 يتطلب تقديم الطلب دراسة دقيقة للملف وإرفاق الإثباتات الرسمية كالتقارير الطبية المصدقة من هيئة الصحة، أو كتب وزارة الموارد البشرية، أو مستندات المحاكم، وصياغة مذكرة استرحام موجهة للجنة الإنسانية بإقامة دبي باللغة العربية القانونية.
 
-ويتميز مركز الكرامة للأعمال (بجوار بريد الكرامة) بتمكين المتعامل من تعديل وضعه فور صدور الموافقة وسداد الغرامة المخفضة؛ حيث يحتضن المركز مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فيمكنك الانتقال فوراً للفحص الطبي واستخراج الإقامة الجديدة في نفس اليوم وتفادي تراكم أي غرامات جديدة.`,
+ويتميز مركز الإمارات للأعمال (بجوار بريد الكرامة) بتمكين المتعامل من تعديل وضعه فور صدور الموافقة وسداد الغرامة المخفضة؛ حيث يحتضن المركز مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فيمكنك الانتقال فوراً للفحص الطبي واستخراج الإقامة الجديدة في نفس اليوم وتفادي تراكم أي غرامات جديدة.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and GDRFA Dubai Humanitarian Committee Fine Waiver Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، وقرارات لجنة الاسترحام والمساعدات الإنسانية بإقامة دبي.`,
     eligibilityEn: [
@@ -2157,12 +2157,12 @@ What makes Karama Business Center in Al Karama (located immediately adjacent to 
       {
         questionEn: 'What happens after my overstay fines are reduced and paid?',
         questionAr: 'ما هي الخطوة التالية فور سداد الغرامة المخفضة المعتمدة؟',
-        answerEn: 'Once settled, you are granted a grace clearance period (typically 7 to 14 days) to either exit the UAE without an immigration ban or complete your new residency medical test and status change at Karama Business Center.',
+        answerEn: 'Once settled, you are granted a grace clearance period (typically 7 to 14 days) to either exit the UAE without an immigration ban or complete your new residency medical test and status change at Emirates Business Center.',
         answerAr: 'فور السداد، تمنحك إقامة دبي مهلة رسمية (عادة من 7 إلى 14 يوماً) إما لمغادرة الدولة بدون حرمان أو لتعديل وضعك وإجراء الفحص الطبي وتثبيت إقامتك بمركزنا.',
       },
       {
-        questionEn: 'Why lodge your fine reduction at Karama Business Center?',
-        questionAr: 'لماذا مركز الكرامة للأعمال هو الأنسب لمعاملات تخفيض الغرامات؟',
+        questionEn: 'Why lodge your fine reduction at Emirates Business Center?',
+        questionAr: 'لماذا مركز الإمارات للأعمال هو الأنسب لمعاملات تخفيض الغرامات؟',
         answerEn: 'Because our integrated facility combines Amer legal typists with on-site Karama Medical Center (KMFC) and ICP biometrics, enabling you to settle your fines and complete your new visa medical test in one location before new fines accumulate.',
         answerAr: 'لأن مركزنا يدمج بين خبراء الصياغة القانونية بمركز آمر ومركز الكرامة الطبي (KMFC) وبصمة الهوية، مما يتيح لك تسوية الغرامة وإنجاز الفحص الطبي الجديد في نفس اليوم.',
       },
@@ -2176,8 +2176,8 @@ What makes Karama Business Center in Al Karama (located immediately adjacent to 
         companyAr: 'متقدم مستقل',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Accumulated significant overstay fines after my previous employer shut down during my contract transition. ESS at Karama Business Center compiled my case, drafted an exceptional legal petition to GDRFA, and secured a substantial fine reduction. Then they took my medical test at Karama Medical Center and stamped my new visa. Miraculous help.',
-        commentAr: 'تراكمت علي غرامات كبيرة بسبب إغلاق شركتي السابقة أثناء نقل الكفالة. أعد فريق ESS بمركز الكرامة للأعمال مذكرة استرحام استثنائية لإقامة دبي وتم تخفيض الغرامة بنسبة كبيرة، ثم أجروا لي الفحص بمركز الكرامة الطبي وثبتوا إقامتي الجديدة. خدمة مخلصة وأنقذتني.',
+        commentEn: 'Accumulated significant overstay fines after my previous employer shut down during my contract transition. ESS at Emirates Business Center compiled my case, drafted an exceptional legal petition to GDRFA, and secured a substantial fine reduction. Then they took my medical test at Karama Medical Center and stamped my new visa. Miraculous help.',
+        commentAr: 'تراكمت علي غرامات كبيرة بسبب إغلاق شركتي السابقة أثناء نقل الكفالة. أعد فريق ESS بمركز الإمارات للأعمال مذكرة استرحام استثنائية لإقامة دبي وتم تخفيض الغرامة بنسبة كبيرة، ثم أجروا لي الفحص بمركز الكرامة الطبي وثبتوا إقامتي الجديدة. خدمة مخلصة وأنقذتني.',
       },
       {
         name: 'Amina Nour',
@@ -2193,7 +2193,7 @@ What makes Karama Business Center in Al Karama (located immediately adjacent to 
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Overstay Fine Reduction Dubai',
         'Amer Fine Waiver Petition',
         'GDRFA Fine Discount Dubai',
@@ -2202,7 +2202,7 @@ What makes Karama Business Center in Al Karama (located immediately adjacent to 
         'Visa Fine Reduction Karama',
       ],
       longTail: [
-        'how to reduce overstay fines in Dubai Karama Business Center',
+        'how to reduce overstay fines in Dubai Emirates Business Center',
         'humanitarian fine reduction petition Amer GDRFA',
         'reduce residency fines after grace period Dubai 2026',
         'settle visa fines and do medical test Karama medical center',
@@ -2211,8 +2211,8 @@ What makes Karama Business Center in Al Karama (located immediately adjacent to 
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Legal Petition and Fine Regularization Consultation Desk at Karama Business Center',
-      captionAr: 'منصة الاستشارات القانونية وطلبات تخفيض وتسوية الغرامات في مركز الكرامة للأعمال',
+      captionEn: 'Legal Petition and Fine Regularization Consultation Desk at Emirates Business Center',
+      captionAr: 'منصة الاستشارات القانونية وطلبات تخفيض وتسوية الغرامات في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -2222,16 +2222,16 @@ What makes Karama Business Center in Al Karama (located immediately adjacent to 
   // 15. ABSCONDING REPORT REMOVAL & STATUS RECONCILIATION
   // =========================================================================
   'amer-absconding-removal': {
-    detailedOverviewEn: `Resolving and officially removing an Absconding Report (formally registered under UAE labour and immigration law as an Unexplained Work Absence circular or Escape Report) is an urgent sovereign legal procedure administered jointly by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Ministry of Human Resources and Emiratisation (MoHRE). When an employer files an absconding report against a foreign employee, the employee's legal status is automatically blacklisted across all UAE border security systems, blocking visa renewals, preventing employment transfers, and exposing the individual to detention or administrative deportation orders. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an authoritative legal reconciliation and absconding removal service.
+    detailedOverviewEn: `Resolving and officially removing an Absconding Report (formally registered under UAE labour and immigration law as an Unexplained Work Absence circular or Escape Report) is an urgent sovereign legal procedure administered jointly by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Ministry of Human Resources and Emiratisation (MoHRE). When an employer files an absconding report against a foreign employee, the employee's legal status is automatically blacklisted across all UAE border security systems, blocking visa renewals, preventing employment transfers, and exposing the individual to detention or administrative deportation orders. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an authoritative legal reconciliation and absconding removal service.
 
 Our senior immigration and labour legal advisors conduct a thorough forensic audit of the filed absconding circular to determine its legal validity. Reports filed maliciously (such as when the employee was on approved leave, hospitalized, or had pending unpaid salary complaints registered with MoHRE) can be formally challenged and vacated through statutory withdrawal petitions or judicial labour court clearance certificates. For consensual reconciliation cases, our center facilitates an amicable mutual settlement between the employer and employee, preparing official settlement agreements, processing fine waivers, and withdrawing the circular from both MoHRE and GDRFA databases simultaneously.
 
-Choosing Karama Business Center in Al Karama (conveniently located next to the Karama Post Office) offers a unique institutional advantage. Because our campus houses authorized Amer counters, Tasheel labour reconciliation desks, and the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — we can resolve the complete cross-departmental dispute under one roof. The moment your absconding circular is formally withdrawn and your system record cleared, you can immediately undergo an in-country status adjustment and take your DHA medical fitness test in our clinic to regularize your legal residence without leaving Dubai.`,
-    detailedOverviewAr: `يعد إلغاء وسحب بلاغ الهروب (المسجل رسمياً في أنظمة العمل والإقامة كتعميم انقطاع عن العمل) إجراءً قانونياً سيادياً عاجلاً يختص به كل من وزارة الموارد البشرية والتوطين (MoHRE) والإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). يترتب على بلاغ الهروب إدراج اسم الموظف على القائمة السوداء، وتجميد إقامته، ومنعه من الانتقال لعمل آخر مع تعرضه لغرامات وإجراءات الحرمان. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تسوية قانونية وسحب لبلاغات الهروب الكيدية والتوافقية باحترافية عالية.
+Choosing Emirates Business Center in Al Karama (conveniently located next to the Karama Post Office) offers a unique institutional advantage. Because our campus houses authorized Amer counters, Tasheel labour reconciliation desks, and the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — we can resolve the complete cross-departmental dispute under one roof. The moment your absconding circular is formally withdrawn and your system record cleared, you can immediately undergo an in-country status adjustment and take your DHA medical fitness test in our clinic to regularize your legal residence without leaving Dubai.`,
+    detailedOverviewAr: `يعد إلغاء وسحب بلاغ الهروب (المسجل رسمياً في أنظمة العمل والإقامة كتعميم انقطاع عن العمل) إجراءً قانونياً سيادياً عاجلاً يختص به كل من وزارة الموارد البشرية والتوطين (MoHRE) والإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA). يترتب على بلاغ الهروب إدراج اسم الموظف على القائمة السوداء، وتجميد إقامته، ومنعه من الانتقال لعمل آخر مع تعرضه لغرامات وإجراءات الحرمان. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نقدم خدمة تسوية قانونية وسحب لبلاغات الهروب الكيدية والتوافقية باحترافية عالية.
 
 يقوم مستشارونا القانونيون بدراسة حيثيات البلاغ؛ ففي حال ثبوت كيدية البلاغ (كوجود شكوى عمالية سابقة للأجور أو إجازة موثقة أو ظرف مرضي بالمستشفى)، يتم تقديم تظلم قانوني رسمي لإلغاء البلاغ بقوة القانون. وفي حالات التسوية الودية، ننسق الاتفاق بين الكفيل والمكفول وإتمام إجراءات التنازل وسحب التعميم من نظامي وزارة العمل وإقامة دبي بالتوازي.
 
-وتكمن الميزة الكبرى لمركز الكرامة للأعمال (بجوار بريد الكرامة) في وجود مكاتب آمر وتسهيل ومركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) في نفس المقر، فبمجرد رفع التعميم، يمكنك تعديل وضعك وإجراء فحص الإقامة الجديدة فوراً دون مغادرة المركز.`,
+وتكمن الميزة الكبرى لمركز الإمارات للأعمال (بجوار بريد الكرامة) في وجود مكاتب آمر وتسهيل ومركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) في نفس المقر، فبمجرد رفع التعميم، يمكنك تعديل وضعك وإجراء فحص الإقامة الجديدة فوراً دون مغادرة المركز.`,
     legalFrameworkEn: `Federal Decree-Law No. 33 of 2021 regarding Regulation of Labour Relations, Federal Decree-Law No. 29 of 2021, and GDRFA / MoHRE Joint Directives on Work Absence Circular Withdrawal.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (33) لسنة 2021 بشأن تنظيم علاقات العمل، والمرسوم بقانون اتحادي رقم (29) لسنة 2021، والقرارات الوزارية المشتركة لتنظيم وسحب بلاغات الانقطاع عن العمل.`,
     eligibilityEn: [
@@ -2305,8 +2305,8 @@ Choosing Karama Business Center in Al Karama (conveniently located next to the K
         answerAr: 'نعم، فور شطب التعميم واعتماده رسمياً، يستعيد المتعامل وضعه القانوني الكامل دون أي حرمان، ويمكنه إصدار تأشيرة عمل جديدة وإجراء الفحص الطبي فوراً.',
       },
       {
-        questionEn: 'Why resolve absconding matters at Karama Business Center?',
-        questionAr: 'لماذا مركز الكرامة للأعمال هو الأنسب لحل قضايا بلاغات الهروب؟',
+        questionEn: 'Why resolve absconding matters at Emirates Business Center?',
+        questionAr: 'لماذا مركز الإمارات للأعمال هو الأنسب لحل قضايا بلاغات الهروب؟',
         answerEn: 'Because our campus unites Amer immigration counters, Tasheel labour desks, and Karama Medical Center (KMFC) in one location, allowing us to withdraw the labour report, clear immigration, and complete your new medical test seamlessly.',
         answerAr: 'لأن مركزنا يجمع بين خدمات آمر ومكاتب تسهيل ومركز الكرامة الطبي (KMFC) في مجمع واحد، مما يمكننا من سحب البلاغ من العمل والإقامة وإنجاز فحص إقامتك الجديدة بسلاسة تامة.',
       },
@@ -2320,8 +2320,8 @@ Choosing Karama Business Center in Al Karama (conveniently located next to the K
         companyAr: 'مهني مستقل',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Had an unjust absconding circular lodged against me after a company wage dispute. The legal specialists at Karama Business Center cross-examined my MoHRE complaint records, drafted an irrefutable petition, and had the report vacated by GDRFA in 4 days. Then processed my new medical at Karama Medical Center. They literally saved my life and career.',
-        commentAr: 'سُجل ضدي بلاغ هروب كيدي بسبب نزاع على الرواتب. قام المستشارون بمركز الكرامة للأعمال بمطابقة سجلات شكواي العمالية وصاغوا مذكرة محكمة ورُفع البلاغ من إقامة دبي خلال 4 أيام، ثم أجروا فحصي بمركز الكرامة الطبي. أنقذوا مستقبلي المهني في دبي.',
+        commentEn: 'Had an unjust absconding circular lodged against me after a company wage dispute. The legal specialists at Emirates Business Center cross-examined my MoHRE complaint records, drafted an irrefutable petition, and had the report vacated by GDRFA in 4 days. Then processed my new medical at Karama Medical Center. They literally saved my life and career.',
+        commentAr: 'سُجل ضدي بلاغ هروب كيدي بسبب نزاع على الرواتب. قام المستشارون بمركز الإمارات للأعمال بمطابقة سجلات شكواي العمالية وصاغوا مذكرة محكمة ورُفع البلاغ من إقامة دبي خلال 4 أيام، ثم أجروا فحصي بمركز الكرامة الطبي. أنقذوا مستقبلي المهني في دبي.',
       },
       {
         name: 'Samuel Osei',
@@ -2337,7 +2337,7 @@ Choosing Karama Business Center in Al Karama (conveniently located next to the K
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'Absconding Removal Dubai',
         'Lift Escape Report Amer',
         'MoHRE Absconding Clearance',
@@ -2346,7 +2346,7 @@ Choosing Karama Business Center in Al Karama (conveniently located next to the K
         'Cancel Absconding Circular Karama',
       ],
       longTail: [
-        'how to remove absconding report in Dubai Karama Business Center',
+        'how to remove absconding report in Dubai Emirates Business Center',
         'cost to lift absconding circular Amer MoHRE Dubai',
         'malicious absconding report cancellation procedure 2026',
         'regularize visa status and medical test Karama medical center',
@@ -2355,8 +2355,8 @@ Choosing Karama Business Center in Al Karama (conveniently located next to the K
     },
     featuredFacilityImage: {
       url: heroCenterImage,
-      captionEn: 'Labour Dispute Reconciliation & Legal Petition Counters at Karama Business Center',
-      captionAr: 'منصات تسوية المنازعات العمالية والعرائض القانونية في مركز الكرامة للأعمال',
+      captionEn: 'Labour Dispute Reconciliation & Legal Petition Counters at Emirates Business Center',
+      captionAr: 'منصات تسوية المنازعات العمالية والعرائض القانونية في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -2366,16 +2366,16 @@ Choosing Karama Business Center in Al Karama (conveniently located next to the K
   // 16. UNIFIED FILE & FEDERAL VISA MERGE (UID Merge)
   // =========================================================================
   'amer-unified-file-federal-visa': {
-    detailedOverviewEn: `Merging duplicate Unified Identification Numbers (UID numbers) and unifying federal visa files across the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) is an indispensable technical procedure required to eliminate identity conflicts and enable seamless residency transactions. In the UAE immigration system, every foreign national is assigned a unique 6 to 9 digit Unified Number (UID). When an individual has entered the country on multiple tourist visas issued by different emirates (such as Abu Dhabi, Sharjah, or Dubai) or previously held older residency permits under different passport numbers, duplicate UID files are frequently generated. At Karama Business Center (KBC), operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instant federal UID merge and file unification service.
+    detailedOverviewEn: `Merging duplicate Unified Identification Numbers (UID numbers) and unifying federal visa files across the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) is an indispensable technical procedure required to eliminate identity conflicts and enable seamless residency transactions. In the UAE immigration system, every foreign national is assigned a unique 6 to 9 digit Unified Number (UID). When an individual has entered the country on multiple tourist visas issued by different emirates (such as Abu Dhabi, Sharjah, or Dubai) or previously held older residency permits under different passport numbers, duplicate UID files are frequently generated. At Emirates Business Center, operating under authorized Amer Center License #772 and managed by Emirates Secretarial Services (ESS), we provide an instant federal UID merge and file unification service.
 
 Having duplicate UID files in the federal immigration database creates severe administrative obstacles: new employment entry permits will be automatically rejected due to 'duplicate person identity', Emirates ID biometric appointments cannot be scheduled, and DHA medical test results fail to link with the residency stamping portal. Our certified Amer typists perform an exhaustive cross-emirate system diagnostic to identify all active and archived UID files associated with your biometric identity, submit a formal unification dossier to the GDRFA technical audit division, and merge all records into a single, permanent primary UID number.
 
-The strategic benefit of conducting your UID merge at Karama Business Center in Al Karama (located immediately adjacent to the Karama Post Office) is our direct system link with both Dubai GDRFA and the federal ICP network. Furthermore, because our facility directly houses the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric stations, the moment your UID records are unified, you can immediately undergo your DHA medical fitness examination and Emirates ID biometric capture without bureaucratic delays.`,
-    detailedOverviewAr: `يعد دمج الرقم الموحد (UID Merge) وتوحيد الملفات الاتحادية بين الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) والهيئة الاتحادية للهوية والجنسية (ICP) إجراءً تقنياً وإجرائياً بالغ الأهمية لتصحيح تعارض البيانات وإزالة ازدواجية القيود في السجل السكاني الاتحادي. يُمنح كل أجنبي يدخل الدولة رقماً موحداً (UID)، ولكن عند الدخول بتأشيرات سياحية متعددة صادرة من إمارات مختلفة (مثل أبوظبي أو الشارقة أو دبي) أو تجديد جواز السفر، تتولد في كثير من الأحيان أرقام موحدة مكررة للشخص نفسه. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر خدمة دمج فوري للملفات الاتحادية وتوحيدها تحت رقم موحد دائم.
+The strategic benefit of conducting your UID merge at Emirates Business Center in Al Karama (located immediately adjacent to the Karama Post Office) is our direct system link with both Dubai GDRFA and the federal ICP network. Furthermore, because our facility directly houses the Karama Medical Fitness Express Service Center (KMFC) — known locally throughout Dubai as Karama Medical Center — alongside authorized ICP biometric stations, the moment your UID records are unified, you can immediately undergo your DHA medical fitness examination and Emirates ID biometric capture without bureaucratic delays.`,
+    detailedOverviewAr: `يعد دمج الرقم الموحد (UID Merge) وتوحيد الملفات الاتحادية بين الإدارة العامة للإقامة وشؤون الأجانب بدبي (GDRFA) والهيئة الاتحادية للهوية والجنسية (ICP) إجراءً تقنياً وإجرائياً بالغ الأهمية لتصحيح تعارض البيانات وإزالة ازدواجية القيود في السجل السكاني الاتحادي. يُمنح كل أجنبي يدخل الدولة رقماً موحداً (UID)، ولكن عند الدخول بتأشيرات سياحية متعددة صادرة من إمارات مختلفة (مثل أبوظبي أو الشارقة أو دبي) أو تجديد جواز السفر، تتولد في كثير من الأحيان أرقام موحدة مكررة للشخص نفسه. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، نوفر خدمة دمج فوري للملفات الاتحادية وتوحيدها تحت رقم موحد دائم.
 
 يترتب على وجود أكثر من رقم موحد رفض إصدار تصاريح العمل وتأشيرات الإقامة تلقائياً بسبب "ازدواجية القيد"، وتعذر حجز مواعيد البصمة، وفشل ربط نتائج الفحص الطبي بملف الإقامة. ويقوم كبار مستشارينا بالاستعلام عن كافة الأرقام الموحدة المرتبطة ببصمتك، وتقديم طلب الدمج الفني لتوحيد السجلات تحت رقم أساسي واحد معتمد.
 
-وتبرز ميزة مركز الكرامة للأعمال (بجوار بريد الكرامة) في التواجد المشترك لـ مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فبمجرد إتمام دمج الرقم الموحد، يمكنك التقاط البصمة وإجراء الفحص الطبي فوراً دون أي تعطل.`,
+وتبرز ميزة مركز الإمارات للأعمال (بجوار بريد الكرامة) في التواجد المشترك لـ مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية، فبمجرد إتمام دمج الرقم الموحد، يمكنك التقاط البصمة وإجراء الفحص الطبي فوراً دون أي تعطل.`,
     legalFrameworkEn: `Federal Decree-Law No. 29 of 2021 regarding Foreigners Entry and Residence, UAE Cabinet Decision No. 65 of 2022, and Federal ICP / GDRFA Joint System Integration Directives.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (29) لسنة 2021 بشأن دخول وإقامة الأجانب، وقرار مجلس الوزراء رقم (65) لسنة 2022، وضوابط الربط الإلكتروني الموحد بين الهيئة الاتحادية وإقامة دبي.`,
     eligibilityEn: [
@@ -2437,16 +2437,16 @@ The strategic benefit of conducting your UID merge at Karama Business Center in 
         answerAr: 'تحدث ازدواجية الأرقام الموحدة عند الدخول عبر إمارات مختلفة (مثل الدخول بتأشيرة أبوظبي ثم دبي لاحقاً) أو عند تجديد الجواز باختلاف طفيف في تهجئة الاسم، ويقوم مركزنا بدمجها في رقم دائم واحد.',
       },
       {
-        questionEn: 'How long does a UID merge take to complete at Karama Business Center?',
-        questionAr: 'كم يستغرق دمج الرقم الموحد في مركز الكرامة للأعمال؟',
+        questionEn: 'How long does a UID merge take to complete at Emirates Business Center?',
+        questionAr: 'كم يستغرق دمج الرقم الموحد في مركز الإمارات للأعمال؟',
         answerEn: 'Our authorized Amer desk submits the technical merge request directly into the GDRFA priority queue, which is typically audited and approved within 2 to 6 hours on the same working day.',
         answerAr: 'يرسل مكتب آمر المعاملة مباشرة للمسار ذي الأولوية للتدقيق الفني بإقامة دبي، ويتم اعتماده وتوحيد الملف عادة خلال ساعتين إلى 6 ساعات في نفس يوم العمل.',
       },
       {
-        questionEn: 'Can I do my medical fitness test after merging my UID at Karama Business Center?',
+        questionEn: 'Can I do my medical fitness test after merging my UID at Emirates Business Center?',
         questionAr: 'هل يمكنني إجراء الفحص الطبي فور إتمام دمج الرقم الموحد بمركز الكرامة؟',
-        answerEn: 'Yes! That is our signature convenience. Karama Business Center directly accommodates the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center), so you can complete your blood test and chest X-ray under your unified UID on the spot.',
-        answerAr: 'نعم بالتأكيد! هذه هي ميزتنا الكبرى؛ حيث يضم مركز الكرامة للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، فتنتقل للفحص الطبي وبصمة الهوية بالرقم الموحد المعتمد فوراً.',
+        answerEn: 'Yes! That is our signature convenience. Emirates Business Center directly accommodates the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center), so you can complete your blood test and chest X-ray under your unified UID on the spot.',
+        answerAr: 'نعم بالتأكيد! هذه هي ميزتنا الكبرى؛ حيث يضم مركز الإمارات للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي)، فتنتقل للفحص الطبي وبصمة الهوية بالرقم الموحد المعتمد فوراً.',
       },
       {
         questionEn: 'What documents should I bring to merge my duplicate files?',
@@ -2464,8 +2464,8 @@ The strategic benefit of conducting your UID merge at Karama Business Center in 
         companyAr: 'تك بالس سوليوشنز',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'My new Dubai employment visa was blocked due to a duplicate UID generated from an old tourist visa in Sharjah. ESS at Karama Business Center merged my federal files in 3 hours. Then walked down the corridor to Karama Medical Center for my blood test and did my biometrics. Saved my employment start date.',
-        commentAr: 'تم تعليق تأشيرة عملي الجديدة بسبب ازدواجية الرقم الموحد الناتج عن تأشيرة سياحة قديمة بالشارقة. دمج فريق ESS بمركز الكرامة للأعمال ملفاتي الاتحادية في 3 ساعات، ثم انتقلت لمركز الكرامة الطبي لفحص الدم والبصمة. أنقذوا موعد بدء وظيفتي.',
+        commentEn: 'My new Dubai employment visa was blocked due to a duplicate UID generated from an old tourist visa in Sharjah. ESS at Emirates Business Center merged my federal files in 3 hours. Then walked down the corridor to Karama Medical Center for my blood test and did my biometrics. Saved my employment start date.',
+        commentAr: 'تم تعليق تأشيرة عملي الجديدة بسبب ازدواجية الرقم الموحد الناتج عن تأشيرة سياحة قديمة بالشارقة. دمج فريق ESS بمركز الإمارات للأعمال ملفاتي الاتحادية في 3 ساعات، ثم انتقلت لمركز الكرامة الطبي لفحص الدم والبصمة. أنقذوا موعد بدء وظيفتي.',
       },
       {
         name: 'Sarah Jenkins',
@@ -2475,13 +2475,13 @@ The strategic benefit of conducting your UID merge at Karama Business Center in 
         companyAr: 'جينكينز جلوبال',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Resolved duplicate UID records for 4 of our corporate transfers. Fast, friendly, and 100% accurate. Karama Business Center is our go-to government hub in Dubai.',
-        commentAr: 'حلوا مشكلة ازدواجية الرقم الموحد لـ 4 من موظفينا الجدد. سرعة ودقة متناهية ومعاملة راقية. مركز الكرامة للأعمال هو وجهتنا الأولى لكافة المعاملات الحكومية.',
+        commentEn: 'Resolved duplicate UID records for 4 of our corporate transfers. Fast, friendly, and 100% accurate. Emirates Business Center is our go-to government hub in Dubai.',
+        commentAr: 'حلوا مشكلة ازدواجية الرقم الموحد لـ 4 من موظفينا الجدد. سرعة ودقة متناهية ومعاملة راقية. مركز الإمارات للأعمال هو وجهتنا الأولى لكافة المعاملات الحكومية.',
       },
     ],
     targetKeywords: {
       shortTail: [
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'UID Merge Dubai',
         'Unified Number Merge Amer',
         'Federal Visa File Merge',
@@ -2490,7 +2490,7 @@ The strategic benefit of conducting your UID merge at Karama Business Center in 
         'GDRFA UID Unification Karama',
       ],
       longTail: [
-        'how to merge duplicate UID numbers in Dubai Karama Business Center',
+        'how to merge duplicate UID numbers in Dubai Emirates Business Center',
         'cost to merge unified numbers Amer center Dubai 2026',
         'resolve duplicate person identity on UAE visa Amer Karama',
         'merge UID and do medical fitness test Karama medical center',
@@ -2499,8 +2499,8 @@ The strategic benefit of conducting your UID merge at Karama Business Center in 
     },
     featuredFacilityImage: {
       url: smartDeskImage,
-      captionEn: 'Federal Immigration Integration and UID Merge Terminal at Karama Business Center',
-      captionAr: 'منصة الربط الاتحادي ودمج الأرقام الموحدة في مركز الكرامة للأعمال',
+      captionEn: 'Federal Immigration Integration and UID Merge Terminal at Emirates Business Center',
+      captionAr: 'منصة الربط الاتحادي ودمج الأرقام الموحدة في مركز الإمارات للأعمال',
       locationBadgeEn: 'Al Karama, Next to Karama Post Office, Dubai',
       locationBadgeAr: 'الكرامة، بجوار بريد الكرامة، دبي',
     },
@@ -2510,16 +2510,16 @@ The strategic benefit of conducting your UID merge at Karama Business Center in 
   // 17. FLAGSHIP SALEM MEDICAL FITNESS RESULTS (2-Hour VIP, 6-Hour, 24-Hour)
   // =========================================================================
   'salem-results-2hr-6hr-24hr': {
-    detailedOverviewEn: `Undergoing the mandatory medical fitness test for residency visa issuance and renewal is a sovereign health clearance procedure administered by the Dubai Health Authority (DHA) through its Salem digital network. At Karama Business Center (KBC), managed by Emirates Secretarial Services (ESS), our flagship on-site facility is the Karama Medical Fitness Express Service Center (KMFC) — widely searched and celebrated across Dubai under the household name Karama Medical Center. Our state-of-the-art clinical wing delivers express infectious disease screening with the fastest certified turnaround times in the emirate: 2-Hour Super VIP results, 6-Hour Urgent Fast-Track results, and standard 24-Hour certified clearance.
+    detailedOverviewEn: `Undergoing the mandatory medical fitness test for residency visa issuance and renewal is a sovereign health clearance procedure administered by the Dubai Health Authority (DHA) through its Salem digital network. At Emirates Business Center, managed by Emirates Secretarial Services (ESS), our flagship on-site facility is the Karama Medical Fitness Express Service Center (KMFC) — widely searched and celebrated across Dubai under the household name Karama Medical Center. Our state-of-the-art clinical wing delivers express infectious disease screening with the fastest certified turnaround times in the emirate: 2-Hour Super VIP results, 6-Hour Urgent Fast-Track results, and standard 24-Hour certified clearance.
 
 Every foreign national applying for a new UAE residency or renewing an existing visa must test negative for mandatory communicable conditions, specifically Pulmonary Tuberculosis (via high-resolution digital chest radiography) and Human Immunodeficiency Virus (HIV) and Hepatitis B (via automated venous blood screening). At Karama Medical Center, our clinical operations are equipped with advanced rapid-analyzer laboratories and low-dose digital radiology units approved by the Dubai Health Authority. Rather than waiting days for results, our 2-hour VIP tier processes your blood panels and digital X-rays immediately upon sample collection, transmitting the certified electronic fitness certificate directly to GDRFA Dubai immigration servers and syncing with your UAE Pass application.
 
-The unparalleled strategic advantage of testing at Karama Medical Center within Karama Business Center (conveniently located next to the Karama Post Office in Al Karama) is total campus co-location. You do not need to commute between private typing shops, standalone medical centers, and government departments. In one seamless visit, our authorized Amer Center License #772 desk conducts your document pre-audit and visa typing, guides you straight into our luxurious VIP Majlis for gentle venous blood collection, conducts your chest X-ray, and transfers you down the hall for ICP biometric fingerprint capture.`,
-    detailedOverviewAr: `يعد فحص اللياقة الطبية للإقامة خطوة إلزامية سيادية تشرف عليها هيئة الصحة بدبي (DHA) عبر نظام "سالم" الذكي لضمان خلو المقيمين الجدد والمجددين من الأمراض السارية. ومن خلال مركز الكرامة للأعمال (KBC) وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، يحتضن مجمعنا مركز الكرامة للياقة الطبية السريعة (KMFC) — المعروف شعبياً في دبي بمركز الكرامة الطبي — والذي يقدم أسرع باقات فحص طبي معتمدة في دبي: باقة VIP فائقة السرعة خلال ساعتين، والباقة العاجلة خلال 6 ساعات، والباقة القياسية المعتمدة خلال 24 ساعة.
+The unparalleled strategic advantage of testing at Karama Medical Center within Emirates Business Center (conveniently located next to the Karama Post Office in Al Karama) is total campus co-location. You do not need to commute between private typing shops, standalone medical centers, and government departments. In one seamless visit, our authorized Amer Center License #772 desk conducts your document pre-audit and visa typing, guides you straight into our luxurious VIP Majlis for gentle venous blood collection, conducts your chest X-ray, and transfers you down the hall for ICP biometric fingerprint capture.`,
+    detailedOverviewAr: `يعد فحص اللياقة الطبية للإقامة خطوة إلزامية سيادية تشرف عليها هيئة الصحة بدبي (DHA) عبر نظام "سالم" الذكي لضمان خلو المقيمين الجدد والمجددين من الأمراض السارية. ومن خلال مركز الإمارات للأعمال وبترخيص مركز آمر المعتمد رقم 772 بإدارة الإمارات لخدمات رجال الأعمال (ESS)، يحتضن مجمعنا مركز الكرامة للياقة الطبية السريعة (KMFC) — المعروف شعبياً في دبي بمركز الكرامة الطبي — والذي يقدم أسرع باقات فحص طبي معتمدة في دبي: باقة VIP فائقة السرعة خلال ساعتين، والباقة العاجلة خلال 6 ساعات، والباقة القياسية المعتمدة خلال 24 ساعة.
 
 يشمل الفحص الفحص المخبري لعينات الدم (لفيروسي نقص المناعة المكتسبة HIV والتهاب الكبد الوبائي B) والتصوير الرقمي للأشعة السينية للصدر (للدرن الرئوي). ويتميز مركز الكرامة الطبي بمختبرات تحليل متطورة وأجهزة أشعة رقمية منخفضة الإشعاع ومعتمدة من هيئة الصحة بدبي، مع الربط الآلي الفوري للشهادة الطبية بخوادم إقامة دبي وتطبيق الهوية الرقمية UAE Pass.
 
-وتكمن الميزة الفريدة لـ مركز الكرامة الطبي في وجوده داخل مركز الكرامة للأعمال (بجوار بريد الكرامة)، مما يتيح للمتعامل إنجاز طباعة استمارة الفحص، وسحب الدم في مجلس كبار الشخصيات الفاخر (VIP Majlis)، وإجراء الأشعة، والتقاط البصمة البيومترية للهوية في زيارة واحدة دون أي تنقل مجهد مع خدمة ضيافة 5 نجوم.`,
+وتكمن الميزة الفريدة لـ مركز الكرامة الطبي في وجوده داخل مركز الإمارات للأعمال (بجوار بريد الكرامة)، مما يتيح للمتعامل إنجاز طباعة استمارة الفحص، وسحب الدم في مجلس كبار الشخصيات الفاخر (VIP Majlis)، وإجراء الأشعة، والتقاط البصمة البيومترية للهوية في زيارة واحدة دون أي تنقل مجهد مع خدمة ضيافة 5 نجوم.`,
     legalFrameworkEn: `UAE Federal Law No. 28 of 2006 regarding Medical Screening for Expatriates, Dubai Health Authority (DHA) Salem Medical Directives, and Cabinet Resolution No. 65 of 2022.`,
     legalFrameworkAr: `القانون الاتحادي رقم (28) لسنة 2006 بشأن الفحص الطبي للوافدين، ولوائح هيئة الصحة بدبي لنظام سالم الذكي، وقرار مجلس الوزراء رقم (65) لسنة 2022.`,
     eligibilityEn: [
@@ -2589,8 +2589,8 @@ The unparalleled strategic advantage of testing at Karama Medical Center within 
       {
         questionEn: 'Can I do my Emirates ID biometrics in the same building as my medical test?',
         questionAr: 'هل يمكنني التقاط بصمة الهوية الإماراتية في نفس مبنى الفحص الطبي؟',
-        answerEn: 'Yes! That is why Karama Business Center is famous across Dubai. We house Karama Medical Center alongside authorized ICP biometric fingerprint capture desks, allowing you to complete both in one visit.',
-        answerAr: 'نعم بالتأكيد! هذه هي الميزة التي يشتهر بها مركز الكرامة للأعمال في دبي؛ حيث يضم مركز الكرامة الطبي مع منصات بصمة الهوية الاتحادية في نفس المبنى لإنجازهما معاً.',
+        answerEn: 'Yes! That is why Emirates Business Center is famous across Dubai. We house Karama Medical Center alongside authorized ICP biometric fingerprint capture desks, allowing you to complete both in one visit.',
+        answerAr: 'نعم بالتأكيد! هذه هي الميزة التي يشتهر بها مركز الإمارات للأعمال في دبي؛ حيث يضم مركز الكرامة الطبي مع منصات بصمة الهوية الاتحادية في نفس المبنى لإنجازهما معاً.',
       },
       {
         questionEn: 'What tests are conducted during the medical fitness screening for residency?',
@@ -2608,8 +2608,8 @@ The unparalleled strategic advantage of testing at Karama Medical Center within 
         companyAr: 'الهاشمي للاستثمارات',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Used the 2-Hour Super VIP medical fitness service at Karama Medical Center inside Karama Business Center. The phlebotomist drew my blood in the private VIP Majlis, the X-ray took 3 minutes, and my official DHA Fit certificate arrived on my phone exactly 1 hour and 45 minutes later. World-class medical facility.',
-        commentAr: 'استخدمت باقة Super VIP خلال ساعتين في مركز الكرامة الطبي داخل مركز الكرامة للأعمال. تم سحب الدم في صالة VIP الفاخرة، واستغرقت الأشعة 3 دقائق، ووصلت شهادة اللياقة الطبية المعتمدة إلى هاتفي خلال ساعة و45 دقيقة بالضبط. خدمة طبية بمستوى عالمي.',
+        commentEn: 'Used the 2-Hour Super VIP medical fitness service at Karama Medical Center inside Emirates Business Center. The phlebotomist drew my blood in the private VIP Majlis, the X-ray took 3 minutes, and my official DHA Fit certificate arrived on my phone exactly 1 hour and 45 minutes later. World-class medical facility.',
+        commentAr: 'استخدمت باقة Super VIP خلال ساعتين في مركز الكرامة الطبي داخل مركز الإمارات للأعمال. تم سحب الدم في صالة VIP الفاخرة، واستغرقت الأشعة 3 دقائق، ووصلت شهادة اللياقة الطبية المعتمدة إلى هاتفي خلال ساعة و45 دقيقة بالضبط. خدمة طبية بمستوى عالمي.',
       },
       {
         name: 'Ananya Sharma',
@@ -2627,7 +2627,7 @@ The unparalleled strategic advantage of testing at Karama Medical Center within 
       shortTail: [
         'Karama Medical Center',
         'Karama Medical Fitness Express KMFC',
-        'Karama Business Center KBC',
+        'Emirates Business Center',
         'DHA Medical Fitness Dubai',
         'Salem Medical Test Karama',
         '2 Hour VIP Medical Test Dubai',
@@ -2636,7 +2636,7 @@ The unparalleled strategic advantage of testing at Karama Medical Center within 
       longTail: [
         'Karama medical center timings for visa medical test',
         'cost of 2 hour VIP medical fitness test Karama medical center',
-        'DHA medical test inside Karama Business Center next to post office',
+        'DHA medical test inside Emirates Business Center next to post office',
         'urgent 6 hours medical fitness test result Dubai Amer',
         'fastest medical fitness test for residency renewal Karama KMFC',
       ],
@@ -2645,8 +2645,8 @@ The unparalleled strategic advantage of testing at Karama Medical Center within 
       url: smartDeskImage,
       captionEn: 'DHA Salem Express Laboratory and Clinical Diagnostic Wing at Karama Medical Center (KMFC)',
       captionAr: 'المختبر السريع وجناح التشخيص الطبي لنظام سالم في مركز الكرامة الطبي (KMFC)',
-      locationBadgeEn: 'Medical Wing, Karama Business Center, Al Karama, Dubai',
-      locationBadgeAr: 'الجناح الطبي، مركز الكرامة للأعمال، الكرامة، دبي',
+      locationBadgeEn: 'Medical Wing, Emirates Business Center, Al Karama, Dubai',
+      locationBadgeAr: 'الجناح الطبي، مركز الإمارات للأعمال، الكرامة، دبي',
     },
   },
 };

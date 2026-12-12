@@ -128,7 +128,7 @@ function extractSchemaInfo(schema: Record<string, unknown>): { types: string[]; 
 
 const CORE_PAGE_DEFINITIONS: { path: string; name: string; nameAr: string; pageView: PageView; ogType: string }[] = [
   { path: '/', name: 'Home Page', nameAr: 'الصفحة الرئيسية', pageView: { type: 'home' }, ogType: 'website' },
-  { path: '/about', name: 'About ESS & KBC', nameAr: 'من نحن', pageView: { type: 'about' }, ogType: 'website' },
+  { path: '/about', name: 'About Emirates Secretarial Services (ESS)', nameAr: 'من نحن', pageView: { type: 'about' }, ogType: 'website' },
   { path: '/departments', name: 'All Departments & Services', nameAr: 'الدوائر والخدمات', pageView: { type: 'departments' }, ogType: 'website' },
   { path: '/knowledge-hub', name: 'Knowledge Hub (Blog Index)', nameAr: 'مركز المعرفة', pageView: { type: 'blog' }, ogType: 'website' },
   { path: '/faq', name: 'Frequently Asked Questions', nameAr: 'الأسئلة الشائعة', pageView: { type: 'faq' }, ogType: 'website' },
@@ -139,6 +139,7 @@ const CORE_PAGE_DEFINITIONS: { path: string; name: string; nameAr: string; pageV
   { path: '/clients', name: 'Corporate Clients & Partners', nameAr: 'عملاؤنا من الشركات', pageView: { type: 'clients' }, ogType: 'website' },
   { path: '/events', name: 'Community Events & Delegations', nameAr: 'الفعاليات والوفود', pageView: { type: 'events' }, ogType: 'website' },
   { path: '/gallery', name: 'Center Photo Gallery', nameAr: 'معرض الصور', pageView: { type: 'gallery' }, ogType: 'website' },
+  { path: '/Business-setup-dubai', name: 'Business Setup Dubai Landing Page', nameAr: 'صفحة تأسيس الشركات في دبي', pageView: { type: 'business_setup_lp' }, ogType: 'website' },
 ];
 
 export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
@@ -196,10 +197,10 @@ export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
         gbpName: OFFICIAL_MAPS.placeName,
         gbpUrl: OFFICIAL_MAPS.shareUrl,
         socialProfiles: [
-          { label: 'Instagram (ESS/KBC)', url: OFFICIAL_SOCIAL_LINKS.instagram },
-          { label: 'Facebook (ESS/KBC)', url: OFFICIAL_SOCIAL_LINKS.facebook },
-          { label: 'LinkedIn (ESS/KBC)', url: OFFICIAL_SOCIAL_LINKS.linkedin },
-          { label: 'TikTok (ESS/KBC)', url: OFFICIAL_SOCIAL_LINKS.tiktok },
+          { label: 'Instagram (ESS/Emirates Business Center)', url: OFFICIAL_SOCIAL_LINKS.instagram },
+          { label: 'Facebook (ESS/Emirates Business Center)', url: OFFICIAL_SOCIAL_LINKS.facebook },
+          { label: 'LinkedIn (ESS/Emirates Business Center)', url: OFFICIAL_SOCIAL_LINKS.linkedin },
+          { label: 'TikTok (ESS/Emirates Business Center)', url: OFFICIAL_SOCIAL_LINKS.tiktok },
         ],
         sameAsList: OFFICIAL_SAME_AS,
       };
@@ -226,9 +227,9 @@ export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
         defaultUrl: alts.defaultUrl,
         departmentId: 'parent-ess',
         departmentName: 'Parent: Karama Medical and Fitness Center',
-        departmentCode: 'KMFC-KBC',
+        departmentCode: 'KMFC-Emirates Business Center',
         departmentPath: '/departments',
-        operatorName: 'Karama Medical and Fitness Center (KMFC / KBC / ESS)',
+        operatorName: 'Karama Medical and Fitness Center (KMFC / Emirates Business Center / ESS)',
         operatorUrl: CANONICAL_BASE,
         serviceId: 'N/A (Core Hub Page)',
         serviceName: core.name,
@@ -670,13 +671,13 @@ export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 space-y-8">
         {/* Global Identity & Social / GBP Separation Reference */}
         <section className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-          {/* Parent ESS / KBC / KMFC Identity */}
+          {/* Parent ESS / Emirates Business Center / KMFC Identity */}
           <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-xs">
             <div className="flex items-center justify-between gap-2 mb-3">
               <div className="flex items-center gap-2">
                 <Building2 className="w-5 h-5 text-[#128B94]" />
                 <h2 className="text-base font-extrabold text-slate-900">
-                  Parent Identity: Karama Medical and Fitness Center (KMFC / KBC)
+                  Parent Identity: Karama Medical and Fitness Center (KMFC / Emirates Business Center)
                 </h2>
               </div>
               <span className="text-[10px] font-bold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">

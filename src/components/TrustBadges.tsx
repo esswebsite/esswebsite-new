@@ -135,14 +135,14 @@ export const TrustBadges: React.FC<TrustBadgesProps> = ({ language }) => {
                 </h4>
                 <p className="text-xs text-slate-500">
                   {language === 'ar'
-                    ? 'مركز الكرامة للخدمات السريعة واللياقة الطبية - Karama Medical Fitness & Business Center (4.8 ★ من أكثر من 5,200 مراجع)'
-                    : 'Karama Medical Fitness Express Service Center & Business Hub (4.8 ★ from 5,200+ authentic Google reviewers)'}
+                    ? 'مركز الكرامة للياقة الطبية - Karama Medical Fitness Center (4.8 ★ من أكثر من 5,200 مراجع)'
+                    : 'Karama Medical Fitness Center · Emirates Secretarial Services (4.8 ★ from 5,200+ authentic Google reviewers)'}
                 </p>
               </div>
             </div>
 
             <a
-              href="https://share.google/fEhpJuPHlHoSHmlbp"
+              href="https://share.google/ZfP0R890gVJxn7aG0"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-teal-50 hover:bg-teal-100 text-[#128B94] text-xs font-bold transition-colors shrink-0"

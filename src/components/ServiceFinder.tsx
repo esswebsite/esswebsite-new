@@ -274,8 +274,8 @@ export const ServiceFinder: React.FC<ServiceFinderProps> = ({
                         <a
                           href={getWhatsAppUrl(
                             language === 'ar'
-                              ? `مرحباً، أود الاستفسار عن خدمة: ${service.titleAr} في مركز كرامة للأعمال.`
-                              : `Hello, I would like to inquire about ${service.titleEn} at Karama Business Center.`
+                              ? `مرحباً، أود الاستفسار عن خدمة: ${service.titleAr} في مركز الإمارات للأعمال.`
+                              : `Hello, I would like to inquire about ${service.titleEn} at Emirates Business Center.`
                           )}
                           target="_blank"
                           rel="noopener noreferrer"

@@ -40,9 +40,9 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
   'golden-visa': {
     heroImage: goldenVisaOfficeImg,
     aboutStoryEn:
-      'The Golden Visa Executive Suite at Karama Business Center (KBC) is Dubai’s dedicated department for 10-Year Self-Sponsored UAE Residency. In direct coordination with the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Federal Authority (ICP), our specialized consultants evaluate eligibility, secure preliminary approvals, and process 10-Year Golden Visas for real estate investors, high-earning executives, entrepreneurs, doctors, scientists, and outstanding talents within our private VIP Majlis.',
+      'The Golden Visa Executive Suite at Emirates Business Center is Dubai’s dedicated department for 10-Year Self-Sponsored UAE Residency. In direct coordination with the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) and the Federal Authority (ICP), our specialized consultants evaluate eligibility, secure preliminary approvals, and process 10-Year Golden Visas for real estate investors, high-earning executives, entrepreneurs, doctors, scientists, and outstanding talents within our private VIP Majlis.',
     aboutStoryAr:
-      'يمثل قسم الإقامة الذهبية في مركز الكرامة للأعمال (KBC) الوجهة المتخصصة الأولى في دبي لإنجاز الإقامة الذهبية الذاتية لمدة 10 سنوات لدولة الإمارات. بالتنسيق المباشر مع إقامة دبي (GDRFA) والهيئة الاتحادية (ICP)، يتولى مستشارونا تدقيق معايير الأهلية واستخراج الموافقات المبدئية وتثبيت الإقامة الذهبية لمستثمري العقار، والمديرين التنفيذيين، ورواد الأعمال، والأطباء، والمبدعين في مجلس كبار الشخصيات الفاخر.',
+      'يمثل قسم الإقامة الذهبية في مركز الإمارات للأعمال الوجهة المتخصصة الأولى في دبي لإنجاز الإقامة الذهبية الذاتية لمدة 10 سنوات لدولة الإمارات. بالتنسيق المباشر مع إقامة دبي (GDRFA) والهيئة الاتحادية (ICP)، يتولى مستشارونا تدقيق معايير الأهلية واستخراج الموافقات المبدئية وتثبيت الإقامة الذهبية لمستثمري العقار، والمديرين التنفيذيين، ورواد الأعمال، والأطباء، والمبدعين في مجلس كبار الشخصيات الفاخر.',
     mandateEn: 'Authorized processing of 10-Year UAE Golden Residency for real estate investors, executives, entrepreneurs, scientists, outstanding students, and family members under official GDRFA Dubai authority.',
     mandateAr: 'المعالجة والاعتماد الرسمي لإقامات الـ 10 سنوات الذهبية للمستثمرين العقاريين والتنفيذيين ورواد الأعمال والعلماء والطلاب المتفوقين وأفراد أسرهم بإشراف إقامة دبي.',
     galleryImages: [
@@ -138,8 +138,8 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         companyAr: 'مدينة دبي الطبية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Obtained my 10-Year Golden Visa for doctors at Karama Business Center in less than 48 hours. The private executive suite and dedicated officer made the entire experience seamless.',
-        commentAr: 'حصلت على الإقامة الذهبية للأطباء لمدة 10 سنوات في مركز الكرامة للأعمال خلال أقل من 48 ساعة. المجلس الخاص والتعامل الاحترافي كانا استثنائيين.',
+        commentEn: 'Obtained my 10-Year Golden Visa for doctors at Emirates Business Center in less than 48 hours. The private executive suite and dedicated officer made the entire experience seamless.',
+        commentAr: 'حصلت على الإقامة الذهبية للأطباء لمدة 10 سنوات في مركز الإمارات للأعمال خلال أقل من 48 ساعة. المجلس الخاص والتعامل الاحترافي كانا استثنائيين.',
       },
       {
         name: 'Alexander Lindqvist',
@@ -153,8 +153,8 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         commentAr: 'أنجزت الإقامة الذهبية العقارية لي ولعائلتي بناءً على عقاراتنا في وسط مدينة دبي. تدقيق الملكية، الفحص الطبي وبصمة الهوية تمت جميعها تحت سقف واحد.',
       },
     ],
-    contactDeskEn: 'Golden Visa Executive Desk: 04-342-6666 · Karama Business Center (Next to Karama Post Office, Dubai)',
-    contactDeskAr: 'مكتب الإقامة الذهبية التنفيذي: 04-342-6666 · مركز الكرامة للأعمال (بجوار بريد الكرامة، دبي)',
+    contactDeskEn: 'Golden Visa Executive Desk: 04-342-6666 · Emirates Business Center (Next to Karama Post Office, Dubai)',
+    contactDeskAr: 'مكتب الإقامة الذهبية التنفيذي: 04-342-6666 · مركز الإمارات للأعمال (بجوار بريد الكرامة، دبي)',
     faqs: [
       {
         questionEn: 'What are the main categories eligible for the 10-Year UAE Golden Visa?',
@@ -169,8 +169,8 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         answerAr: 'نعم، يمكن لحامل الإقامة الذهبية كفالة الزوجة والأبناء أياً كانت أعمارهم، بالإضافة إلى كفالة العمالة المساعدة دون حد أقصى والوالدين بإقامة مدتها 10 سنوات.',
       },
       {
-        questionEn: 'How long does the entire Golden Visa process take at Karama Business Center?',
-        questionAr: 'كم تستغرق إجراءات الإقامة الذهبية كاملة في مركز الكرامة للأعمال؟',
+        questionEn: 'How long does the entire Golden Visa process take at Emirates Business Center?',
+        questionAr: 'كم تستغرق إجراءات الإقامة الذهبية كاملة في مركز الإمارات للأعمال؟',
         answerEn: 'Initial GDRFA pre-approval takes approximately 24 to 48 hours. Medical fitness testing and biometric enrollment are completed on-site with express VIP turnaround, allowing final 10-year visa stamping within 2 to 4 business days.',
         answerAr: 'تستغرق الموافقة المبدئية من إقامة دبي نحو 24 إلى 48 ساعة. ويتم إنجاز فحص سالم الطبي وبصمة الهوية داخل المركز بمسار VIP سريع لتثبيت الإقامة النهائية خلال 2 إلى 4 أيام عمل.',
       },
@@ -318,8 +318,8 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         commentAr: 'أنجزنا 14 تأشيرة إقامة عمل لكوادرنا التقنية في دفعة واحدة بدون أي خطأ أو رفض ومع مدير حسابات مخصص. أفضل مركز آمر تعاملت معه في دبي.',
       },
     ],
-    contactDeskEn: 'Amer Department Direct Hotline: +971 4 300 8810 · Dedicated Amer Desk: Floor 1, Karama Business Center',
-    contactDeskAr: 'الخط المباشر لقسم آمر: 8810 300 4 971+ · مكتب آمر المخصص: الطابق الأول، مركز الكرامة للأعمال',
+    contactDeskEn: 'Amer Department Direct Hotline: +971 4 300 8810 · Dedicated Amer Desk: Floor 1, Emirates Business Center',
+    contactDeskAr: 'الخط المباشر لقسم آمر: 8810 300 4 971+ · مكتب آمر المخصص: الطابق الأول، مركز الإمارات للأعمال',
   },
 
   tasheel: {
@@ -441,8 +441,8 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         commentAr: 'يدير مركز إي إس إس أكثر من 300 تصريح عمل وتجديد عقود لشركتنا. فريق تسهيل لديهم متمكن وسريع ويتابع ملف حماية الأجور بدقة متناهية.',
       },
     ],
-    contactDeskEn: 'Tasheel Enterprise Desk: +971 4 300 8820 · Corporate Liaison: Suite 204, Karama Business Center',
-    contactDeskAr: 'مكتب تسهيل للشركات: 8820 300 4 971+ · قسم الشركات: جناح 204، مركز الكرامة للأعمال',
+    contactDeskEn: 'Tasheel Enterprise Desk: +971 4 300 8820 · Corporate Liaison: Suite 204, Emirates Business Center',
+    contactDeskAr: 'مكتب تسهيل للشركات: 8820 300 4 971+ · قسم الشركات: جناح 204، مركز الإمارات للأعمال',
   },
 
   ded: {
@@ -558,16 +558,16 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         commentAr: 'تم إصدار رخصة شركتنا التجارية ذات المسؤولية المحدودة في دبي خلال أقل من 3 ساعات. قام الفريق بحجز الاسم وتوقيع العقد وإيجاري دون أي تعقيد.',
       },
     ],
-    contactDeskEn: 'DED Commercial Desk: +971 4 300 8830 · Corporate Formation Floor: Karama Business Center',
-    contactDeskAr: 'مكتب تراخيص اقتصادية دبي: 8830 300 4 971+ · طابق تأسيس الشركات: مركز الكرامة للأعمال',
+    contactDeskEn: 'DED Commercial Desk: +971 4 300 8830 · Corporate Formation Floor: Emirates Business Center',
+    contactDeskAr: 'مكتب تراخيص اقتصادية دبي: 8830 300 4 971+ · طابق تأسيس الشركات: مركز الإمارات للأعمال',
   },
 
   icp: {
     heroImage: icpBiometricKioskImg,
     aboutStoryEn:
-      'Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) services at Karama Business Center provide official Emirates ID issuance, renewal, lost/damaged card replacement, urgent biometric fingerprint scheduling, mobile number updates, and Zajel courier tracking. Co-located in the same building as the Karama Medical Fitness Center (KMFC) and right next door to the Karama Central Post Office ICP Biometric Hub, we offer the fastest integrated identity workflow in Dubai.',
+      'Federal Authority for Identity, Citizenship, Customs and Port Security (ICP) services at Emirates Business Center provide official Emirates ID issuance, renewal, lost/damaged card replacement, urgent biometric fingerprint scheduling, mobile number updates, and Zajel courier tracking. Co-located in the same building as the Karama Medical Fitness Center (KMFC) and right next door to the Karama Central Post Office ICP Biometric Hub, we offer the fastest integrated identity workflow in Dubai.',
     aboutStoryAr:
-      'تقدم خدمات الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP) في مركز الكرامة للأعمال إصدار وتجديد واستبدال بطاقة الهوية الإماراتية، حجز مواعيد البصمة البيومترية المستعجلة، تحديث رقم الهاتف وبيانات جواز السفر، وتتبع شحنات زاجل. وبفضل تواجدنا في نفس مبنى مركز الكرامة الطبي (KMFC) وبجوار مركز بصمة بريد الكرامة المركزي، نوفر أسرع مسار متكامل للهوية في دبي.',
+      'تقدم خدمات الهيئة الاتحادية للهوية والجنسية والجمارك وأمن المنافذ (ICP) في مركز الإمارات للأعمال إصدار وتجديد واستبدال بطاقة الهوية الإماراتية، حجز مواعيد البصمة البيومترية المستعجلة، تحديث رقم الهاتف وبيانات جواز السفر، وتتبع شحنات زاجل. وبفضل تواجدنا في نفس مبنى مركز الكرامة الطبي (KMFC) وبجوار مركز بصمة بريد الكرامة المركزي، نوفر أسرع مسار متكامل للهوية في دبي.',
     mandateEn: 'Authorized ICP Smart E-Channel typing for New Emirates ID, Renewal, Replacement, Urgent Biometric Appointments, Personal Data Updates, Travel Reports, and Zajel Delivery.',
     mandateAr: 'خدمات معتمدة للهيئة الاتحادية للهوية والجنسية تشمل إصدار وتجديد واستبدال الهوية الإماراتية، مواعيد البصمة المستعجلة، تحديث البيانات، تقارير الدخول والخروج، وتوصيل زاجل.',
     galleryImages: [
@@ -603,7 +603,7 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
     processSteps: [
       {
         stepNumber: 1,
-        titleEn: 'Medical & Emirates ID Typing at KBC',
+        titleEn: 'Medical & Emirates ID Typing at Emirates Business Center',
         titleAr: 'طباعة استمارة الهوية والفحص الطبي في مركز الكرامة',
         descEn: 'Generating your barcoded ICP Emirates ID application alongside your DHA Medical Fitness test in one visit.',
         descAr: 'طباعة استمارة الهوية الإماراتية المزودة بالباركود بالتزامن مع استمارة الفحص الطبي في زيارة واحدة.',
@@ -677,20 +677,20 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         companyAr: 'ميرسر للتقنيات الطبية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Completed my DHA medical test at Karama Medical Center and my new Emirates ID typing and biometrics right there at Karama Business Center.',
-        commentAr: 'أنهيت الفحص الطبي في مركز الكرامة الطبي وطباعة الهوية الإماراتية الجديدة والبصمة في مركز الكرامة للأعمال بنفس الزيارة.',
+        commentEn: 'Completed my DHA medical test at Karama Medical Center and my new Emirates ID typing and biometrics right there at Emirates Business Center.',
+        commentAr: 'أنهيت الفحص الطبي في مركز الكرامة الطبي وطباعة الهوية الإماراتية الجديدة والبصمة في مركز الإمارات للأعمال بنفس الزيارة.',
       },
     ],
-    contactDeskEn: 'ICP Emirates ID Desk: +971 4 342 6666 · Ground & First Floor, Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب خدمات الهوية الإماراتية: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'ICP Emirates ID Desk: +971 4 342 6666 · Ground & First Floor, Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب خدمات الهوية الإماراتية: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
 
   municipality: {
     heroImage: fastTrackConcourseImg,
     aboutStoryEn:
-      'Dubai Municipality (DM) and Real Estate Ejari services at Karama Business Center deliver rapid regulatory clearances for both residential tenants and commercial enterprises. Our accredited desk processes 15-minute Residential & Commercial Ejari registrations, Ejari cancellations, Montaji consumer product & cosmetic registrations, Foodwatch & FIRS food label approvals, interior fit-out engineering permits, and outdoor commercial signage approvals.',
+      'Dubai Municipality (DM) and Real Estate Ejari services at Emirates Business Center deliver rapid regulatory clearances for both residential tenants and commercial enterprises. Our accredited desk processes 15-minute Residential & Commercial Ejari registrations, Ejari cancellations, Montaji consumer product & cosmetic registrations, Foodwatch & FIRS food label approvals, interior fit-out engineering permits, and outdoor commercial signage approvals.',
     aboutStoryAr:
-      'توفر خدمات بلدية دبي وتوثيق عقود إيجاري في مركز الكرامة للأعمال حلولاً حكومية سريعة للأفراد والشركات؛ حيث نُنجز تسجيل وإلغاء عقود إيجاري السكنية والتجارية خلال 15 دقيقة، تسجيل المنتجات الاستهلاكية ومستحضرات التجميل في نظام منتجي، اعتماد الملصقات الغذائية ومنصة فود ووتش، تصاريح الديكور والمخططات الهندسية، وتصاريح اللوحات الإعلانية الخارجية.',
+      'توفر خدمات بلدية دبي وتوثيق عقود إيجاري في مركز الإمارات للأعمال حلولاً حكومية سريعة للأفراد والشركات؛ حيث نُنجز تسجيل وإلغاء عقود إيجاري السكنية والتجارية خلال 15 دقيقة، تسجيل المنتجات الاستهلاكية ومستحضرات التجميل في نظام منتجي، اعتماد الملصقات الغذائية ومنصة فود ووتش، تصاريح الديكور والمخططات الهندسية، وتصاريح اللوحات الإعلانية الخارجية.',
     mandateEn: 'Official Ejari tenancy registration & cancellation, Montaji product registration, Foodwatch & food label approvals, interior fit-out permits, and outdoor signage clearances.',
     mandateAr: 'تسجيل وإلغاء عقود إيجاري، تسجيل المنتجات في نظام منتجي، اعتماد البطاقات الغذائية وفود ووتش، تصاريح الديكور الداخلي، وتصاريح اللوحات التجارية.',
     galleryImages: COMMON_GALLERY,
@@ -750,8 +750,8 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
     ],
     faqs: [
       {
-        questionEn: 'How fast is Ejari registration at Karama Business Center?',
-        questionAr: 'كم يستغرق تسجيل عقد إيجاري في مركز الكرامة للأعمال؟',
+        questionEn: 'How fast is Ejari registration at Emirates Business Center?',
+        questionAr: 'كم يستغرق تسجيل عقد إيجاري في مركز الإمارات للأعمال؟',
         answerEn: 'Both Residential and Commercial Ejari registrations are completed in 10 to 15 minutes at our counter, and your DEWA electricity/water activation link is sent automatically via SMS.',
         answerAr: 'يتم إنجاز تسجيل وتوثيق عقود إيجاري السكنية والتجارية خلال 10 إلى 15 دقيقة فقط، مع إرسال رابط تفعيل الكهرباء والمياه (ديوا) تلقائياً لهاتفك.',
       },
@@ -765,12 +765,12 @@ export const DEPARTMENT_RICH_MAP: Record<string, DepartmentRichDetails> = {
         companyAr: 'فينتك الشرق الأوسط',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Registered my apartment Ejari in 10 minutes at Karama Business Center and immediately used it at their Amer counter to apply for my family residency visa!',
-        commentAr: 'وثقت عقد إيجاري لشقتي خلال 10 دقائق في مركز الكرامة للأعمال، واستخدمته فوراً لدى كاونتر آمر المجاور للتقديم على إقامة عائلتي!',
+        commentEn: 'Registered my apartment Ejari in 10 minutes at Emirates Business Center and immediately used it at their Amer counter to apply for my family residency visa!',
+        commentAr: 'وثقت عقد إيجاري لشقتي خلال 10 دقائق في مركز الإمارات للأعمال، واستخدمته فوراً لدى كاونتر آمر المجاور للتقديم على إقامة عائلتي!',
       },
     ],
-    contactDeskEn: 'Dubai Municipality & Ejari Desk: +971 4 342 6666 · Karama Business Center (Next to Karama Post Office)',
-    contactDeskAr: 'مكتب خدمات بلدية دبي وإيجاري: 6666 342 4 971+ · مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    contactDeskEn: 'Dubai Municipality & Ejari Desk: +971 4 342 6666 · Emirates Business Center (Next to Karama Post Office)',
+    contactDeskAr: 'مكتب خدمات بلدية دبي وإيجاري: 6666 342 4 971+ · مركز الإمارات للأعمال (بجوار بريد الكرامة)',
   },
   ...LEGAL_DEPARTMENT_RICH_MAP,
   ...SALEM_RTA_TAWJEEH_TADBEER_VIP_DEPARTMENT_RICH_MAP,
@@ -900,8 +900,8 @@ export function getDepartmentDetails(dept: {
         commentAr: 'وفر علينا ساعات طويلة وجهداً كبيراً. أطلعنا مدير المعاملة على كل مرحلة أولاً بأول. خدمة حكومية بدرجة امتياز.',
       },
     ],
-    contactDeskEn: `${dept.nameEn} Liaison Desk: 04-342-6666 · Karama Business Center (Next to Karama Post Office, Dubai)`,
-    contactDeskAr: `مكتب التنسيق الحكومي لـ ${dept.nameAr}: 04-342-6666 · مركز الكرامة للأعمال (بجوار بريد الكرامة، دبي)`,
+    contactDeskEn: `${dept.nameEn} Liaison Desk: 04-342-6666 · Emirates Business Center (Next to Karama Post Office, Dubai)`,
+    contactDeskAr: `مكتب التنسيق الحكومي لـ ${dept.nameAr}: 04-342-6666 · مركز الإمارات للأعمال (بجوار بريد الكرامة، دبي)`,
   };
 
   return {
@@ -939,8 +939,8 @@ export function getServiceDetails(
   }
 ): ServiceRichDetails {
   const serviceData = SERVICE_RICH_MAP[service.id] || {
-    detailedOverviewEn: `${service.titleEn} is facilitated at Karama Business Center (KBC) under Emirates Secretarial Services (ESS), an authorized private processing center coordinating with ${service.authorityEn} in Dubai and the UAE. ${service.shortDescEn} Applicants benefit from direct ministerial server API lodgement, comprehensive document pre-auditing, and dedicated case manager supervision to eliminate administrative delays. Note: Final approvals and statutory clearances remain strictly subject to official governing authority vetting. Our facility in Al Karama (next to Karama Post Office) also operates the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) and on-site ICP biometric typing stations.`,
-    detailedOverviewAr: `تعتبر خدمة ${service.titleAr} معاملة حكومية رسمية معتمدة من ${service.authorityAr} في دبي ودولة الإمارات، وتُنجز عبر مركز الكرامة للأعمال (KBC) تحت إدارة الإمارات لخدمات رجال الأعمال (ESS) كمركز خاص مرخص. ${service.shortDescAr} ويستفيد المتعاملون من التدقيق القانوني المسبق للمستندات والربط المباشر مع الأنظمة لتفادي أي نواقص، مع خضوع الموافقات النهائية لتقدير الجهات الحكومية المختصة. كما يحتضن مقرنا بالكرامة (بجوار بريد الكرامة) مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية المعتمدة للهيئة الاتحادية.`,
+    detailedOverviewEn: `${service.titleEn} is facilitated at Emirates Business Center under Emirates Secretarial Services (ESS), an authorized private processing center coordinating with ${service.authorityEn} in Dubai and the UAE. ${service.shortDescEn} Applicants benefit from direct ministerial server API lodgement, comprehensive document pre-auditing, and dedicated case manager supervision to eliminate administrative delays. Note: Final approvals and statutory clearances remain strictly subject to official governing authority vetting. Our facility in Al Karama (next to Karama Post Office) also operates the Karama Medical Fitness Express Service Center (KMFC / Karama Medical Center) and on-site ICP biometric typing stations.`,
+    detailedOverviewAr: `تعتبر خدمة ${service.titleAr} معاملة حكومية رسمية معتمدة من ${service.authorityAr} في دبي ودولة الإمارات، وتُنجز عبر مركز الإمارات للأعمال تحت إدارة الإمارات لخدمات رجال الأعمال (ESS) كمركز خاص مرخص. ${service.shortDescAr} ويستفيد المتعاملون من التدقيق القانوني المسبق للمستندات والربط المباشر مع الأنظمة لتفادي أي نواقص، مع خضوع الموافقات النهائية لتقدير الجهات الحكومية المختصة. كما يحتضن مقرنا بالكرامة (بجوار بريد الكرامة) مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) ومحطات البصمة البيومترية المعتمدة للهيئة الاتحادية.`,
     legalFrameworkEn: `Regulated under relevant UAE Federal and Dubai Government administrative directives governing ${dept.nameEn} procedures and authorized typing standards.`,
     legalFrameworkAr: `خاضعة للقرارات واللوائح الإدارية والتنفيذية المعمول بها في حكومة دبي ودولة الإمارات والمنظمة لإجراءات ${dept.nameAr}.`,
     eligibilityEn: [

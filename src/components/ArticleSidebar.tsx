@@ -217,7 +217,7 @@ export const ArticleSidebar: React.FC<ArticleSidebarProps> = ({
         </div>
       )}
 
-      {/* SECTION E: Verified Contact KBC / ESS Box */}
+      {/* SECTION E: Verified Contact Emirates Business Center / ESS Box */}
       <div className="bg-slate-50 rounded-2xl border border-slate-200 p-5 space-y-4">
         <div className="flex items-start gap-3">
           <div className="w-10 h-10 rounded-xl bg-teal-100/80 text-[#0F766E] flex items-center justify-center shrink-0">
@@ -225,7 +225,7 @@ export const ArticleSidebar: React.FC<ArticleSidebarProps> = ({
           </div>
           <div>
             <h4 className="text-xs font-bold text-slate-900 leading-snug">
-              {isAr ? 'مركز الكرامة للأعمال (KBC)' : 'Karama Business Center (KBC)'}
+              {isAr ? 'مركز الإمارات للأعمال' : 'Emirates Business Center'}
             </h4>
             <p className="text-[11px] text-slate-500 mt-0.5">
               {isAr

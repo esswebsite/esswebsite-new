@@ -1,4 +1,4 @@
-// Authentic, original photographs of Karama Business Center & Emirates Secretarial Services (ESS)
+// Authentic, original photographs of Emirates Business Center & Emirates Secretarial Services (ESS)
 // All 11 original center photos uploaded by the client
 
 import mainBannerBgImg from '../assets/images/Main Banner, bg.webp';
@@ -47,8 +47,8 @@ export const ALL_ORIGINAL_CENTER_PHOTOS: CenterOriginalPhotoItem[] = [
     url: mainBannerBgImg,
     titleEn: 'Grand Reception & Central Service Concourse',
     titleAr: 'الاستقبال الرئيسي ومركز خدمات رجال الأعمال والطباعة',
-    captionEn: 'The flagship reception hall of Karama Business Center & Emirates Secretarial Services LLC, featuring illuminated departmental signage (Reception / الاستقبال, Typing & Documents Services, Salem International Services, Dubai Health), geometric faceted desk, and warm architectural cove lighting.',
-    captionAr: 'البهو والاستقبال الرئيسي لمركز الكرامة للأعمال وخدمات الإمارات للسكرتارية ذ.م.م، بلوحاته الإرشادية المضيئة (الاستقبال، خدمات الطباعة والوثائق، سالم للخدمات الدولية، دبي للصحة)، والكونتوار الهندسي المودرن والإضاءة المعمارية الدافئة.',
+    captionEn: 'The flagship reception hall of Emirates Business Center & Emirates Secretarial Services LLC, featuring illuminated departmental signage (Reception / الاستقبال, Typing & Documents Services, Salem International Services, Dubai Health), geometric faceted desk, and warm architectural cove lighting.',
+    captionAr: 'البهو والاستقبال الرئيسي لمركز الإمارات للأعمال وخدمات الإمارات للسكرتارية ذ.م.م، بلوحاته الإرشادية المضيئة (الاستقبال، خدمات الطباعة والوثائق، سالم للخدمات الدولية، دبي للصحة)، والكونتوار الهندسي المودرن والإضاءة المعمارية الدافئة.',
     category: 'concourse',
     locationBadgeEn: 'Main Reception & Concourse',
     locationBadgeAr: 'الاستقبال والبهو الرئيسي',

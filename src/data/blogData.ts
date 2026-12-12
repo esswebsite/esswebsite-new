@@ -83,8 +83,8 @@ export const BLOG_POSTS: BlogPost[] = [
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Al-Falasi',
     authorAr: 'راشد الفلاسي',
-    authorRoleEn: 'Senior Federal Identity & ICP Desk Consultant, Karama Business Center',
-    authorRoleAr: 'مستشار خدمات الهوية الاتحادية، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Federal Identity & ICP Desk Consultant, Emirates Business Center',
+    authorRoleAr: 'مستشار خدمات الهوية الاتحادية، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/emirates-id-renewal-guide.jpg',
     featuredImageAltEn: 'Official UAE Emirates ID biometric smart card registration and renewal documents',
     featuredImageAltAr: 'بطاقة الهوية الإماراتية الذكية وإجراءات تجديد البصمة البيومترية والمستندات الرسمية',
@@ -98,13 +98,13 @@ export const BLOG_POSTS: BlogPost[] = [
     officialSourceUrl: 'https://icp.gov.ae/en/services/priority-services/issue-renew-id/',
     officialSourceLabelEn: 'Official ICP Smart Services Identity Portal',
     officialSourceLabelAr: 'بوابة الهيئة الاتحادية للهوية والجنسية الرسمية',
-    disclaimerEn: 'Karama Business Center is an authorized private document processing center. Official government fees and identity approvals are governed solely by ICP. Expired identity cards exceeding the 30-day grace period may incur a statutory penalty of AED 20 per day up to a maximum cap of AED 1,000.',
-    disclaimerAr: 'مركز الكرامة للأعمال مركز خاص مرخص للطباعة وتخليص المعاملات. الرسوم الحكومية واعتماد الهوية تخضع حصرياً لسلطة الهيئة الاتحادية. التأخر في التجديد بعد فترة السماح قد يترتب عليه غرامة 20 درهماً يومياً بحد أقصى 1,000 درهم.',
+    disclaimerEn: 'Emirates Business Center is an authorized private document processing center. Official government fees and identity approvals are governed solely by ICP. Expired identity cards exceeding the 30-day grace period may incur a statutory penalty of AED 20 per day up to a maximum cap of AED 1,000.',
+    disclaimerAr: 'مركز الإمارات للأعمال مركز خاص مرخص للطباعة وتخليص المعاملات. الرسوم الحكومية واعتماد الهوية تخضع حصرياً لسلطة الهيئة الاتحادية. التأخر في التجديد بعد فترة السماح قد يترتب عليه غرامة 20 درهماً يومياً بحد أقصى 1,000 درهم.',
     tableOfContents: [
       { id: 'eligibility-timeline', titleEn: 'Renewal Eligibility & Timelines', titleAr: 'مواعيد وشروط التجديد الرسمية' },
       { id: 'required-documents', titleEn: 'Mandatory Information Dossier', titleAr: 'المستندات المطلوبة' },
       { id: 'biometrics-rules', titleEn: 'Biometric Capture: Who Needs It?', titleAr: 'من يحتاج إلى البصمة البيومترية؟' },
-      { id: 'application-steps', titleEn: 'Step-by-Step Processing at KBC', titleAr: 'خطوات إنجاز المعاملة في مركزنا' },
+      { id: 'application-steps', titleEn: 'Step-by-Step Processing at Emirates Business Center', titleAr: 'خطوات إنجاز المعاملة في مركزنا' },
       { id: 'card-delivery-status', titleEn: 'Zajel Delivery & Digital UAE Pass', titleAr: 'التوصيل وتفعيل الهوية الرقمية' },
     ],
     contentEn: `### Overview of the Emirates ID Regulatory Framework
@@ -131,7 +131,7 @@ Existing adult residents renewing their 2-year or 3-year card generally **do not
 - Residents with outdated optical scans or flagged biometric quality issues on the ICP central registry.
 - First-time applicants transitioning from visit visas or newly arriving from overseas.
 
-Karama Business Center operates directly adjacent to the Karama Central Post Office ICP Biometric Fingerprinting Center, enabling our clients to complete typing, urgent medical testing at Karama Medical Center, and biometric capture within a single morning visit.
+Emirates Business Center operates directly adjacent to the Karama Central Post Office ICP Biometric Fingerprinting Center, enabling our clients to complete typing, urgent medical testing at Karama Medical Center, and biometric capture within a single morning visit.
 
 <h2 id="application-steps">4. Step-by-Step Processing Workflow</h2>
 Processing your renewal through our certified desk follows four streamlined stages:
@@ -164,7 +164,7 @@ Following federal approval and card printing at the ICP central industrial print
 - الحالات التي تتطلب تحديث البصمة بطلب من النظام الاتحادي.
 
 <h2 id="application-steps">4. خطوات إنجاز المعاملة في مركزنا</h2>
-يقوم كادر مركز الكرامة للأعمال بطباعة استمارة الهوية وتدقيق البيانات، وتنسيق الفحص الطبي بمركز الكرامة الطبي المجاور، وتفعيل الهوية الرقمية على تطبيق UAE Pass فور الاعتماد الرسمي.`,
+يقوم كادر مركز الإمارات للأعمال بطباعة استمارة الهوية وتدقيق البيانات، وتنسيق الفحص الطبي بمركز الكرامة الطبي المجاور، وتفعيل الهوية الرقمية على تطبيق UAE Pass فور الاعتماد الرسمي.`,
   },
 
   // =========================================================================
@@ -186,8 +186,8 @@ Following federal approval and card printing at the ICP central industrial print
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Mr. Ihab',
     authorAr: 'السيد / إيهاب',
-    authorRoleEn: 'Senior Immigration Consultant, Karama Business Center',
-    authorRoleAr: 'كبير مستشاري شؤون الإقامة، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Immigration Consultant, Emirates Business Center',
+    authorRoleAr: 'كبير مستشاري شؤون الإقامة، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-residence-visa-renewal.jpg',
     featuredImageAltEn: 'UAE residence visa renewal approval and passport stamping documentation',
     featuredImageAltAr: 'معاملات تجديد الإقامة وتأشيرات الإقامة في دبي وجوازات السفر المعتمدة',
@@ -208,12 +208,12 @@ Following federal approval and card printing at the ICP central industrial print
       { id: 'document-prerequisites', titleEn: 'Required Documentation by Visa Type', titleAr: 'المستندات المطلوبة حسب نوع الإقامة' },
       { id: 'medical-and-eid', titleEn: 'Medical Fitness & Emirates ID Linkage', titleAr: 'الربط بين الفحص الطبي وبطاقة الهوية' },
       { id: 'common-delay-factors', titleEn: 'Common Reasons for Renewal Delays', titleAr: 'أبرز أسباب تأخر اعتماد التجديد' },
-      { id: 'step-by-step-process', titleEn: 'Renewing at Karama Business Center', titleAr: 'إجراءات التجديد في مركزنا' },
+      { id: 'step-by-step-process', titleEn: 'Renewing at Emirates Business Center', titleAr: 'إجراءات التجديد في مركزنا' },
     ],
     contentEn: `### Understanding the Dubai Residence Renewal Ecosystem
 Renewing a UAE residence visa in Dubai is an administrative procedure administered by the General Directorate of Residency and Foreigners Affairs (GDRFA Dubai) in coordination with the Ministry of Human Resources and Emiratisation (MoHRE) for corporate staff, and the Dubai Health Authority (DHA) for health screening.
 
-Operating under authorized Amer Center License #772, Karama Business Center (managed by Emirates Secretarial Services LLC) provides direct processing desks that unify every stage of the renewal workflow under one roof.
+Operating under authorized Amer Center License #772, Emirates Business Center (managed by Emirates Secretarial Services LLC) provides direct processing desks that unify every stage of the renewal workflow under one roof.
 
 <h2 id="renewal-window">1. When Can You Renew Your Visa?</h2>
 Residents can initiate their residence visa renewal up to **30 days prior to the expiration date** recorded on their residency file. 
@@ -236,7 +236,7 @@ Avoid these critical pitfalls that cause ministerial rejections:
 3. **Establishment Card Expiry**: Sponsoring company having an expired GDRFA or MoHRE Establishment Card.
 4. **Unsettled Traffic or Municipal Fines**: Outstanding civil obligations blocking visa issuance on the immigration mainframe.
 
-<h2 id="step-by-step-process">5. Renewing at Karama Business Center</h2>
+<h2 id="step-by-step-process">5. Renewing at Emirates Business Center</h2>
 Our center eliminates delays through an integrated campus:
 - Step 1: Pre-audit of contracts, passports, and tenancy records at our Amer desk.
 - Step 2: Instant issuance of the ICP Emirates ID renewal registration token.
@@ -254,7 +254,7 @@ Our center eliminates delays through an integrated campus:
 - **كفالة الأسرة**: عقد إيجاري مصدق من دائرة الأراضي والأملاك، شهادة راتب تثبت دخلاً لا يقل عن 4,000 درهم، وعقد الزواج وشهادات الميلاد مصدقة أصولاً.
 
 <h2 id="medical-and-eid">3. الفحص الطبي وبصمة الهوية</h2>
-يضم مجمع مركز الكرامة للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) مما يوفر عناء التنقل ويضمن وصول النتيجة الطبية مباشرة لأنظمة إقامة دبي.`,
+يضم مجمع مركز الإمارات للأعمال مركز الكرامة للياقة الطبية السريعة (KMFC / مركز الكرامة الطبي) مما يوفر عناء التنقل ويضمن وصول النتيجة الطبية مباشرة لأنظمة إقامة دبي.`,
   },
 
   // =========================================================================
@@ -276,8 +276,8 @@ Our center eliminates delays through an integrated campus:
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Mr. Ihab',
     authorAr: 'السيد / إيهاب',
-    authorRoleEn: 'Senior Amer Department Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول قسم آمر، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Amer Department Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول قسم آمر، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-visa-status-change.jpg',
     featuredImageAltEn: 'In-country UAE visa status change approval form and passport verification',
     featuredImageAltAr: 'إجراءات تعديل الوضع الداخلي للتأشيرة وتفعيل إذن الدخول الجديد في دولة الإمارات',
@@ -318,7 +318,7 @@ When you apply for a new residency visa at our authorized Amer desk (Amer Licens
 - **Company Founders**: Entrepreneurs who entered the UAE to establish a business and have obtained their DET Trade License and Partner Entry Permit.
 
 <h2 id="process-milestones">3. The 4 Step Fulfillment Process</h2>
-At Karama Business Center, status changes are executed seamlessly:
+At Emirates Business Center, status changes are executed seamlessly:
 1. **Document & UID Pre-Audit**: Verifying Unified Number (UID) synchronization across previous visas and new permits.
 2. **GDRFA Portal Submission**: Instant electronic filing into GDRFA Dubai immigration servers.
 3. **Ministerial Clearance**: Real-time status update on the immigration mainframe.
@@ -335,7 +335,7 @@ Failure to execute a status change before your previous visa or grace period exp
 3. أفراد الأسرة المكفولون حديثاً والمتواجدون داخل الدولة.
 
 <h2 id="process-milestones">خطوات التنفيذ</h2>
-يتم التحقق من مطابقة الرقم الموحد (UID)، وسداد إذن الدفع الحكومي عبر كاونترات آمر (#772) في مركز الكرامة للأعمال، والانتقال فوراً لإجراء الفحص الطبي في مركز الكرامة الطبي الملاصق لإنهاء تثبيت الإقامة.`,
+يتم التحقق من مطابقة الرقم الموحد (UID)، وسداد إذن الدفع الحكومي عبر كاونترات آمر (#772) في مركز الإمارات للأعمال، والانتقال فوراً لإجراء الفحص الطبي في مركز الكرامة الطبي الملاصق لإنهاء تثبيت الإقامة.`,
   },
 
   // =========================================================================
@@ -357,8 +357,8 @@ Failure to execute a status change before your previous visa or grace period exp
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Mr. Ihab',
     authorAr: 'السيد / إيهاب',
-    authorRoleEn: 'Senior Amer Legal Consultant, Karama Business Center',
-    authorRoleAr: 'مستشار آمر القانوني، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Amer Legal Consultant, Emirates Business Center',
+    authorRoleAr: 'مستشار آمر القانوني، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-overstay-fines-guide.jpg',
     featuredImageAltEn: 'UAE immigration overstay fine calculation dossier and official petition settlement',
     featuredImageAltAr: 'احتساب غرامات تجاوز الإقامة في الإمارات وتقديم طلبات الاسترحام الرسمية وتسويتها',
@@ -372,8 +372,8 @@ Failure to execute a status change before your previous visa or grace period exp
     officialSourceUrl: 'https://smartservices.icp.gov.ae/',
     officialSourceLabelEn: 'ICP Smart Services Public Fine Inquiry Portal',
     officialSourceLabelAr: 'بوابة الاستعلام العام عن الغرامات بالهيئة الاتحادية',
-    disclaimerEn: 'Karama Business Center assists with official fine inquiries and the formal submission of reduction petitions. Fines are never guaranteed to be waived or reduced; all exemptions remain strictly at the sovereign discretion of GDRFA Dubai judicial committees.',
-    disclaimerAr: 'يقوم مركز الكرامة للأعمال بتدقيق الغرامات ورفع طلبات الاسترحام والتخفيض الرسمية. لا يوجد أي ضمان لإسقاط أو تخفيض الغرامات حيث تخضع قرارات الإعفاء حصرياً لتقدير اللجان القضائية التابعة لإقامة دبي.',
+    disclaimerEn: 'Emirates Business Center assists with official fine inquiries and the formal submission of reduction petitions. Fines are never guaranteed to be waived or reduced; all exemptions remain strictly at the sovereign discretion of GDRFA Dubai judicial committees.',
+    disclaimerAr: 'يقوم مركز الإمارات للأعمال بتدقيق الغرامات ورفع طلبات الاسترحام والتخفيض الرسمية. لا يوجد أي ضمان لإسقاط أو تخفيض الغرامات حيث تخضع قرارات الإعفاء حصرياً لتقدير اللجان القضائية التابعة لإقامة دبي.',
     tableOfContents: [
       { id: 'fine-structure', titleEn: 'The Standardized UAE Fine Structure', titleAr: 'هيكل الغرامات الموحد في الإمارات' },
       { id: 'checking-fines', titleEn: 'How to Check Your Overstay Balance', titleAr: 'طريقة الاستعلام عن رصيد الغرامات' },
@@ -391,7 +391,7 @@ Previously, tourists and residents were subject to differing fine tiers. Today, 
 - **Absconding (Circular) Fines**: If an employer files an official circular against an employee, additional administrative lifting charges apply before immigration clearances can be obtained.
 
 <h2 id="checking-fines">2. How to Check Your Overstay Balance</h2>
-Before paying any sum, it is vital to check the exact government tariff on the official system. At Karama Business Center, our authorized Amer desk queries the GDRFA Dubai live mainframe using:
+Before paying any sum, it is vital to check the exact government tariff on the official system. At Emirates Business Center, our authorized Amer desk queries the GDRFA Dubai live mainframe using:
 1. Your **Unified Identification Number (UID)**.
 2. Your **Passport Number, Nationality, and Date of Birth**.
 3. Your **Residency File Number** (for cancelled residents).
@@ -417,7 +417,7 @@ Once GDRFA issues an official decision approving a reduction or confirming the f
 أقرت السلطات الاتحادية في دولة الإمارات توحيد غرامات تجاوز مدة الإقامة لكافة فئات التأشيرات (الزيارة والسياحة والإقامة) لتصبح **50 درهماً عن كل يوم تأخير** بعد انتهاء فترة السماح القانونية الممنوحة.
 
 <h2 id="checking-fines">الاستعلام عن الغرامات</h2>
-يمكن لمتعاملي مركز الكرامة للأعمال الاستعلام اللحظي والدقيق عن قيمة الغرامات المسجلة عبر تزويد كاونتر آمر بالرقم الموحد (UID) أو رقم جواز السفر وتاريخ الميلاد، واستلام كشف حساب رسمي صادر عن إقامة دبي.
+يمكن لمتعاملي مركز الإمارات للأعمال الاستعلام اللحظي والدقيق عن قيمة الغرامات المسجلة عبر تزويد كاونتر آمر بالرقم الموحد (UID) أو رقم جواز السفر وتاريخ الميلاد، واستلام كشف حساب رسمي صادر عن إقامة دبي.
 
 <h2 id="reduction-petitions">طلبات الاسترحام وتخفيض الغرامات</h2>
 في الحالات الإنسانية أو الظروف القهرية المثبتة (كالمرض أو تعثر الشركة الكفيلة)، يقدم خبراؤنا طلباً رسمياً للجنة الاسترحام بإقامة دبي مشفوعاً بالمستندات المؤيدة لدراسة إمكانية التخفيض وفق اللوائح المعتمدة.`,
@@ -442,8 +442,8 @@ Once GDRFA issues an official decision approving a reduction or confirming the f
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Mr. Ihab',
     authorAr: 'السيد / إيهاب',
-    authorRoleEn: 'Senior Golden Visa Liaison Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول قسم الإقامة الذهبية، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Golden Visa Liaison Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول قسم الإقامة الذهبية، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-golden-visa-eligibility.jpg',
     featuredImageAltEn: 'UAE 10-year Golden Visa residency certificate and elite investment portfolio documentation',
     featuredImageAltAr: 'شهادة الإقامة الذهبية لمدة 10 سنوات ومستندات الاستثمار العقاري والتنفيذي بدبي',
@@ -464,7 +464,7 @@ Once GDRFA issues an official decision approving a reduction or confirming the f
       { id: 'property-investor-track', titleEn: 'Track 1: Real Estate Investors (AED 2M+)', titleAr: 'المسار الأول: مستثمرو العقارات (2 مليون درهم)' },
       { id: 'executive-track', titleEn: 'Track 2: Senior Executives (AED 30k+ Salary)', titleAr: 'المسار الثاني: كبار التنفيذيين (راتب 30 ألف درهم)' },
       { id: 'entrepreneurs-track', titleEn: 'Track 3: Entrepreneurs & Scientists', titleAr: 'المسار الثالث: رواد الأعمال والعلماء' },
-      { id: 'kbc-concierge-workflow', titleEn: 'VIP Majlis Concierge at Karama Business Center', titleAr: 'خدمات مجلس كبار الشخصيات بمركز الكرامة' },
+      { id: 'kbc-concierge-workflow', titleEn: 'VIP Majlis Concierge at Emirates Business Center', titleAr: 'خدمات مجلس كبار الشخصيات بمركز الكرامة' },
     ],
     contentEn: `### The Premier Long-Term Residency Framework in the UAE
 Enacted under UAE Cabinet Decision No. 65 of 2022, the 10-year UAE Golden Visa has positioned Dubai as the leading global hub for high-net-worth investors, innovators, executives, and academic pioneers. Unlike conventional employment visas tied to a corporate entity, the Golden Visa grants you complete self-sponsorship with no local employer dependency.
@@ -493,8 +493,8 @@ For corporate leaders and senior professionals:
 - **Entrepreneurs**: Ownership of an innovative tech SME generating annual revenue of AED 500,000+, or holding an official endorsement letter from an accredited business incubator (such as Dubai SME).
 - **Scientists & Ph.D. Holders**: Recommendation letter from the Emirates Scientists Council or holding a recognized doctorate from one of the world's top 500 universities.
 
-<h2 id="kbc-concierge-workflow">5. VIP Majlis Concierge at Karama Business Center</h2>
-At Karama Business Center (Amer License #772), our dedicated Golden Visa Executive Desk provides:
+<h2 id="kbc-concierge-workflow">5. VIP Majlis Concierge at Emirates Business Center</h2>
+At Emirates Business Center (Amer License #772), our dedicated Golden Visa Executive Desk provides:
 1. Preliminary Title Deed & Degree Legal Audit.
 2. Direct electronic nomination submission to GDRFA Dubai.
 3. Priority 2-hour medical fitness testing at Karama Medical Center.
@@ -511,7 +511,7 @@ At Karama Business Center (Amer License #772), our dedicated Golden Visa Executi
 - عقد عمل ساري المفعول في مهنة إدارية أو تخصصية عليا (المستوى المهاري الأول أو الثاني).
 - راتب شهري لا يقل عن **30,000 درهم** مثبت بكشف حساب بنكي لـ 6 أشهر ونظام حماية الأجور.
 
-يوفر مجلس كبار الشخصيات بمركز الكرامة للأعمال إنجازاً شاملاً لكافة الفحوصات والتدقيق وتثبيت الإقامة بأعلى درجات الراحة والسرعة.`,
+يوفر مجلس كبار الشخصيات بمركز الإمارات للأعمال إنجازاً شاملاً لكافة الفحوصات والتدقيق وتثبيت الإقامة بأعلى درجات الراحة والسرعة.`,
   },
 
   // =========================================================================
@@ -533,8 +533,8 @@ At Karama Business Center (Amer License #772), our dedicated Golden Visa Executi
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Belhabb',
     authorAr: 'راشد بالهاب',
-    authorRoleEn: 'Corporate Structuring Specialist, Karama Business Center',
-    authorRoleAr: 'أخصائي تأسيس وتطوير الأعمال، مركز الكرامة للأعمال',
+    authorRoleEn: 'Corporate Structuring Specialist, Emirates Business Center',
+    authorRoleAr: 'أخصائي تأسيس وتطوير الأعمال، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/dubai-trade-licence-guide.jpg',
     featuredImageAltEn: 'Dubai Department of Economy and Tourism (DET) commercial trade license certificate and incorporation dossier',
     featuredImageAltAr: 'شهادة الرخصة التجارية الصادرة عن دائرة الاقتصاد والسياحة بدبي وعقود التأسيس',
@@ -559,7 +559,7 @@ At Karama Business Center (Amer License #772), our dedicated Golden Visa Executi
     contentEn: `### Navigating Commercial Company Formation in Dubai
 Under Federal Decree-Law No. 32 of 2021 regarding Commercial Companies, the Dubai Department of Economy and Tourism (DET) enables foreign founders to incorporate mainland businesses with **100% foreign equity ownership** across commercial, professional, and trading sectors.
 
-Operating under certified DET accreditation (#902), Karama Business Center (KBC) acts as an authorized corporate service provider coordinating directly with the Invest in Dubai gateway.
+Operating under certified DET accreditation (#902), Emirates Business Center acts as an authorized corporate service provider coordinating directly with the Invest in Dubai gateway.
 
 <h2 id="licence-categories">1. Commercial vs Professional vs Industrial Licences</h2>
 Selecting the correct category dictates your operational rights and compliance responsibilities:
@@ -577,7 +577,7 @@ Your company's trade name must adhere to strict DET naming conventions:
 - Foreign trade names (non-Arabic terms) incur an official DET surcharge of AED 2,000 upon reservation.
 
 <h2 id="issuance-workflow">4. The 4-Step DET Setup Journey</h2>
-At Karama Business Center:
+At Emirates Business Center:
 1. **Activity & Legal Structure Advisory**: Selecting optimal activity codes from the DET database.
 2. **Trade Name & Initial Approval**: Issuing your electronic trade name certificate and initial approval voucher.
 3. **Electronic MOA Attestation**: Digital signing of the company Memorandum of Association via UAE Pass.
@@ -590,7 +590,7 @@ At Karama Business Center:
 2. **الرخصة المهنية**: للأنشطة الخدمية والاستشارية والتقنية (استشارات، تصميم، برمجيات).
 3. **الرخصة الصناعية**: لأنشطة التصنيع والتعبئة والتغليف، وتتطلب منشأة صناعية وموافقات الدفاع المدني والبلدية.
 
-يقدم مركز الكرامة للأعمال إرشاداً شاملاً من حجز الاسم التجاري وإعداد عقود التأسيس الإلكترونية وحتى تسليم الرخصة وبطاقات المنشأة.`,
+يقدم مركز الإمارات للأعمال إرشاداً شاملاً من حجز الاسم التجاري وإعداد عقود التأسيس الإلكترونية وحتى تسليم الرخصة وبطاقات المنشأة.`,
   },
 
   // =========================================================================
@@ -612,8 +612,8 @@ At Karama Business Center:
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Belhabb',
     authorAr: 'راشد بالهاب',
-    authorRoleEn: 'Corporate Structuring Specialist, Karama Business Center',
-    authorRoleAr: 'أخصائي تأسيس وتطوير الأعمال، مركز الكرامة للأعمال',
+    authorRoleEn: 'Corporate Structuring Specialist, Emirates Business Center',
+    authorRoleAr: 'أخصائي تأسيس وتطوير الأعمال، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/dubai-instant-licence.jpg',
     featuredImageAltEn: 'Fast-track digital Dubai Instant License issuance portal and commercial registration certificate',
     featuredImageAltAr: 'إصدار الرخصة الفورية الرقمية بدبي وشهادة التسجيل التجاري بدون اشتراط عقد إيجاري للسنة الأولى',
@@ -662,7 +662,7 @@ A common misconception is that the Instant Licence does not grant residency priv
 
 <h2 id="eligibility-criteria">الأنشطة والشروط المؤهلة</h2>
 - تشمل الأنشطة التجارية والمهنية التي لا تتطلب موافقات خارجية مسبقة.
-- إمكانية التأسيس الفوري عبر كاونترات مركز الكرامة للأعمال.
+- إمكانية التأسيس الفوري عبر كاونترات مركز الإمارات للأعمال.
 
 <h2 id="office-and-ejari-rules">ضوابط الإعفاء من المكتب</h2>
 يُعفى المستثمر من شرط توفير عقد إيجاري في **السنة الأولى فقط**، ويلتزم بتسجيل عقد إيجاري موثق عند التجديد في السنة الثانية.
@@ -690,8 +690,8 @@ A common misconception is that the Instant Licence does not grant residency priv
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Belhabb',
     authorAr: 'راشد بالهاب',
-    authorRoleEn: 'Corporate Licensing Specialist, Karama Business Center',
-    authorRoleAr: 'أخصائي ترخيص الشركات، مركز الكرامة للأعمال',
+    authorRoleEn: 'Corporate Licensing Specialist, Emirates Business Center',
+    authorRoleAr: 'أخصائي ترخيص الشركات، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/dubai-trade-licence-renewal.jpg',
     featuredImageAltEn: 'Dubai mainland commercial license annual renewal voucher and corporate verification documents',
     featuredImageAltAr: 'إذن الدفع وتجديد الرخصة التجارية السنوي في دبي وتدقيق المستندات الرسمية للشركات',
@@ -705,13 +705,13 @@ A common misconception is that the Instant Licence does not grant residency priv
     officialSourceUrl: 'https://www.dubaidet.gov.ae/en/licences-and-permits/renew-licence',
     officialSourceLabelEn: 'DET Official License Renewal Portal',
     officialSourceLabelAr: 'بوابة اقتصادية دبي الرسمية لتجديد الرخص',
-    disclaimerEn: 'Statutory DET fees and municipal market fees (5% of annual office lease) are mandatory government disbursements. Karama Business Center provides authorized typing and PRO liaison.',
+    disclaimerEn: 'Statutory DET fees and municipal market fees (5% of annual office lease) are mandatory government disbursements. Emirates Business Center provides authorized typing and PRO liaison.',
     disclaimerAr: 'رسوم اقتصادية دبي ورسوم الأسواق البلدية (5% من قيمة الإيجار السنوي) هي رسوم حكومية إلزامية، ويقدم مركزنا خدمات الطباعة والتمثيل المعتمدة.',
     tableOfContents: [
       { id: 'renewal-prerequisites', titleEn: 'Renewal Prerequisites & Ejari Link', titleAr: 'شروط التجديد والربط مع إيجاري' },
       { id: 'statutory-fee-breakdown', titleEn: 'Understanding the DET Renewal Voucher', titleAr: 'تفصيل بنود إذن الدفع الحكومي' },
       { id: 'penalties-for-late-renewal', titleEn: 'Penalties for Late Renewal', titleAr: 'غرامات وعواقب تأخير التجديد' },
-      { id: 'fast-track-renewal', titleEn: '15-Minute Renewal at KBC', titleAr: 'التجديد الفوري خلال 15 دقيقة بمركزنا' },
+      { id: 'fast-track-renewal', titleEn: '15-Minute Renewal at Emirates Business Center', titleAr: 'التجديد الفوري خلال 15 دقيقة بمركزنا' },
     ],
     contentEn: `### The Annual Licensing Renewal Mandate
 All commercial, professional, and industrial entities incorporated in the Dubai mainland must renew their Trade License annually with the Dubai Department of Economy and Tourism (DET). Maintaining an active license is essential not only to avoid monthly fines, but to preserve active corporate bank accounts, MoHRE employee quota cards, and GDRFA immigration files.
@@ -735,8 +735,8 @@ Allowing your license to lapse past its expiry date triggers severe operational 
 - **MoHRE Work Permit Lock**: Ministry of Human Resources freezes your company file, blocking the issuance of new employee permits and renewals.
 - **Banking Restrictions**: Compliance officers at UAE banks automatically restrict outgoing wire transfers and corporate credit card facilities once the trade license expiry date passes.
 
-<h2 id="fast-track-renewal">4. 15-Minute Renewal at Karama Business Center</h2>
-At Karama Business Center, our integrated licensing desk completes renewals in one visit:
+<h2 id="fast-track-renewal">4. 15-Minute Renewal at Emirates Business Center</h2>
+At Emirates Business Center, our integrated licensing desk completes renewals in one visit:
 - If your office Ejari is expired, our on-site Ejari Trustee desk registers your new lease in 10 minutes.
 - We pull your DET voucher instantly, apply any eligible fee exemptions, and complete payment.
 - Your updated electronic Trade License and Chamber Certificate are printed immediately.`,
@@ -749,7 +749,7 @@ At Karama Business Center, our integrated licensing desk completes renewals in o
 <h2 id="penalties-for-late-renewal">غرامات التأخير</h2>
 تفرض اقتصادية دبي غرامة قدرها **250 درهماً عن كل شهر تأخير**، بالإضافة لتجميد معاملات وزارة الموارد البشرية (تسهيل) ووقف العمليات المصرفية.
 
-يوفر مركز الكرامة للأعمال إمكانية تجديد عقد إيجاري وتجديد الرخصة التجارية وسداد الرسوم في زيارة واحدة خلال 15 دقيقة.`,
+يوفر مركز الإمارات للأعمال إمكانية تجديد عقد إيجاري وتجديد الرخصة التجارية وسداد الرسوم في زيارة واحدة خلال 15 دقيقة.`,
   },
 
   // =========================================================================
@@ -771,8 +771,8 @@ At Karama Business Center, our integrated licensing desk completes renewals in o
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Adeel Ahmed',
     authorAr: 'عديل أحمد',
-    authorRoleEn: 'Senior Tasheel & MoHRE Relations Manager, Karama Business Center',
-    authorRoleAr: 'مدير علاقات تسهيل ووزارة الموارد البشرية، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Tasheel & MoHRE Relations Manager, Emirates Business Center',
+    authorRoleAr: 'مدير علاقات تسهيل ووزارة الموارد البشرية، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-work-permit-guide.jpg',
     featuredImageAltEn: 'Ministry of Human Resources and Emiratisation (MoHRE) electronic work permit approval and employment dossier',
     featuredImageAltAr: 'تصريح العمل الإلكتروني المعتمد من وزارة الموارد البشرية والتوطين وعقود العمل الموحدة',
@@ -797,7 +797,7 @@ At Karama Business Center, our integrated licensing desk completes renewals in o
     contentEn: `### The Private Sector Employment Legal Mandate
 Employment relations in the United Arab Emirates are governed by Federal Decree-Law No. 33 of 2021 regarding the Regulation of Labour Relations. Under this law, no foreign worker may take up employment in a Dubai mainland private establishment without an official Work Permit issued by the Ministry of Human Resources and Emiratisation (MoHRE).
 
-At Karama Business Center (operating under authorized Tasheel License #4108), our corporate labour consultants manage corporate quotas, job offers, and permit issuances for hundreds of Dubai enterprises.
+At Emirates Business Center (operating under authorized Tasheel License #4108), our corporate labour consultants manage corporate quotas, job offers, and permit issuances for hundreds of Dubai enterprises.
 
 <h2 id="work-permit-types">1. Primary Types of UAE Work Permits</h2>
 - **Standard Work Permit**: For hiring expatriate workers from outside the country or transferring an existing resident within the UAE.
@@ -826,7 +826,7 @@ Employers are no longer required to deposit a costly AED 3,000 cash bank guarant
 1. **طلب الكوتا**: التأكد من وجود رصيد تأشيرات كافٍ في ملف المنشأة.
 2. **عرض العمل الموحد**: طباعة وتوقيع عرض العمل الرسمي من العامل وصاحب العمل.
 3. **الموافقة على تصريح العمل**: سداد الرسوم ووثيقة التأمين العمالي (WPP) كبديل اقتصادي للضمان المصرفي.
-4. **الربط مع مركز آمر**: استكمال استخراج إذن الدخول وتثبيت الإقامة في مجمع مركز الكرامة للأعمال.`,
+4. **الربط مع مركز آمر**: استكمال استخراج إذن الدخول وتثبيت الإقامة في مجمع مركز الإمارات للأعمال.`,
   },
 
   // =========================================================================
@@ -848,8 +848,8 @@ Employers are no longer required to deposit a costly AED 3,000 cash bank guarant
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Adeel Ahmed',
     authorAr: 'عديل أحمد',
-    authorRoleEn: 'Senior Labour Liaison Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول التنسيق العمالي، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Labour Liaison Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول التنسيق العمالي، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-employment-contract-changes.jpg',
     featuredImageAltEn: 'MoHRE standardized electronic employment contract amendment and work permit cancellation documentation',
     featuredImageAltAr: 'تعديل عقود العمل الموحدة بوزارة الموارد البشرية وإجراءات إلغاء تصاريح العمل',
@@ -902,7 +902,7 @@ A critical error made by HR managers and employees is confusing **Work Permit Ca
 يمكن تعديل بيانات الراتب أو المسمى المهني إلكترونياً بموافقة الطرفين، وهو إجراء أساسي للموظفين الراغبين في كفالة أسرهم (الحد الأدنى للراتب 4,000 درهم).
 
 <h2 id="labour-vs-immigration">الفرق بين إلغاء العمل وإلغاء الإقامة</h2>
-إلغاء تصريح العمل عبر "تسهيل" ينهي العلاقة العمالية، ولكنه **لا يلغي تأشيرة الإقامة**؛ إذ يتعين بعد ذلك استكمال إلغاء الإقامة لدى كاونتر "آمر" بمركز الكرامة للأعمال لمنح المتعامل فترة السماح القانونية (30 يوماً).`,
+إلغاء تصريح العمل عبر "تسهيل" ينهي العلاقة العمالية، ولكنه **لا يلغي تأشيرة الإقامة**؛ إذ يتعين بعد ذلك استكمال إلغاء الإقامة لدى كاونتر "آمر" بمركز الإمارات للأعمال لمنح المتعامل فترة السماح القانونية (30 يوماً).`,
   },
 
   // =========================================================================
@@ -924,8 +924,8 @@ A critical error made by HR managers and employees is confusing **Work Permit Ca
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Adeel Ahmed',
     authorAr: 'عديل أحمد',
-    authorRoleEn: 'Corporate Labour Compliance Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول الامتثال العمالي، مركز الكرامة للأعمال',
+    authorRoleEn: 'Corporate Labour Compliance Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول الامتثال العمالي، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-wage-protection-system.jpg',
     featuredImageAltEn: 'UAE Wage Protection System (WPS) corporate payroll electronic transfer and compliance ledger',
     featuredImageAltAr: 'نظام حماية الأجور (WPS) وتحويل رواتب الموظفين المصرفية والامتثال العمالي للشركات',
@@ -969,7 +969,7 @@ Non-compliance results in automatic system-enforced restrictions:
 - Persistent refusal to settle salaries can result in referrals to the Public Prosecution and suspension of related corporate licenses owned by the same partners.
 
 <h2 id="resolving-sif-errors">4. Resolving SIF File Errors & Lifting Blocks</h2>
-At Karama Business Center, our corporate labour desk assists business managers in diagnosing file rejections (such as invalid MOL Person Codes, bank account mismatches, or incorrect leave deductions) and filing formal electronic justification dockets with MoHRE to lift administrative blocks.`,
+At Emirates Business Center, our corporate labour desk assists business managers in diagnosing file rejections (such as invalid MOL Person Codes, bank account mismatches, or incorrect leave deductions) and filing formal electronic justification dockets with MoHRE to lift administrative blocks.`,
     contentAr: `### منظومة حماية الأجور (WPS)
 يُعد نظام حماية الأجور آلية إلزامية لتحويل رواتب العاملين في القطاع الخاص عبر البنوك ومحلات الصرافة المعتمدة.
 
@@ -979,7 +979,7 @@ At Karama Business Center, our corporate labour desk assists business managers i
 - ألا يقل إجمالي الراتب المسدد عن **80% من الراتب التعاقدي** المسجل.
 
 <h2 id="penalties-for-default">العقوبات الإدارية</h2>
-يترتب على التخلف وقف إصدار تصاريح العمل الجديدة للمنشأة ونقلها إلى الفئة الثالثة الأعلى رسوماً. ويساعد مركز الكرامة للأعمال الشركات في تدقيق ملفات SIF ورفع الحظر الإداري فور السداد.`,
+يترتب على التخلف وقف إصدار تصاريح العمل الجديدة للمنشأة ونقلها إلى الفئة الثالثة الأعلى رسوماً. ويساعد مركز الإمارات للأعمال الشركات في تدقيق ملفات SIF ورفع الحظر الإداري فور السداد.`,
   },
 
   // =========================================================================
@@ -1001,8 +1001,8 @@ At Karama Business Center, our corporate labour desk assists business managers i
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Al-Falasi',
     authorAr: 'راشد الفلاسي',
-    authorRoleEn: 'Senior Ejari Trustee Liaison, Karama Business Center',
-    authorRoleAr: 'مسؤول توثيق إيجاري، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Ejari Trustee Liaison, Emirates Business Center',
+    authorRoleAr: 'مسؤول توثيق إيجاري، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/dubai-ejari-registration-guide.jpg',
     featuredImageAltEn: 'Dubai Land Department certified Ejari tenancy registration contract and apartment keys',
     featuredImageAltAr: 'عقد توثيق إيجاري المعتمد من دائرة الأراضي والأملاك ومفاتيح الشقة السكنية',
@@ -1016,8 +1016,8 @@ At Karama Business Center, our corporate labour desk assists business managers i
     officialSourceUrl: 'https://ejari.dubailand.gov.ae/PublicPages/ejari.htm',
     officialSourceLabelEn: 'Official Dubai Land Department Ejari Portal',
     officialSourceLabelAr: 'بوابة إيجاري الرسمية بدائرة الأراضي والأملاك',
-    disclaimerEn: 'Ejari is administered exclusively by the Dubai Land Department (DLD/RERA). Karama Business Center operates as an authorized trustee and typing center. All property title deeds must be verified through official DLD registries.',
-    disclaimerAr: 'يخضع نظام إيجاري حصرياً لسلطة دائرة الأراضي والأملاك (ريرا). مركز الكرامة للأعمال مركز مرخص لتقديم خدمات التوثيق والطباعة، وتخضع شهادات الملكية للتحقق العقاري المباشر.',
+    disclaimerEn: 'Ejari is administered exclusively by the Dubai Land Department (DLD/RERA). Emirates Business Center operates as an authorized trustee and typing center. All property title deeds must be verified through official DLD registries.',
+    disclaimerAr: 'يخضع نظام إيجاري حصرياً لسلطة دائرة الأراضي والأملاك (ريرا). مركز الإمارات للأعمال مركز مرخص لتقديم خدمات التوثيق والطباعة، وتخضع شهادات الملكية للتحقق العقاري المباشر.',
     tableOfContents: [
       { id: 'ejari-legal-basis', titleEn: 'The Legal Mandate for Ejari Registration', titleAr: 'السند القانوني لنظام إيجاري' },
       { id: 'document-checklist', titleEn: 'Mandatory Document Checklist', titleAr: 'المستندات المطلوبة للتوثيق' },
@@ -1046,7 +1046,7 @@ To register an Ejari contract at our authorized counter, clients must present:
 5. **Landlord’s Passport/Emirates ID** (and notarized Power of Attorney if executed by an agent).
 
 <h2 id="dewa-automatic-sync">3. Automatic DEWA Account Activation</h2>
-At Karama Business Center, registering your new Ejari contract automatically triggers a direct API sync with DEWA:
+At Emirates Business Center, registering your new Ejari contract automatically triggers a direct API sync with DEWA:
 - Within minutes of certificate printing, the tenant receives a **DEWA Welcome SMS** with their new account number and digital deposit link.
 - There is no need to visit a DEWA customer service center in person.
 
@@ -1065,7 +1065,7 @@ A common disruption occurs when a new tenant attempts registration, only for the
 - تجديد وإصدار الرخص التجارية لدى دائرة الاقتصاد والسياحة.
 
 <h2 id="dewa-automatic-sync">تفعيل ديوا التلقائي</h2>
-بمجرد طباعة شهادة إيجاري في مركز الكرامة للأعمال، يتم الربط إلكترونياً مع نظام ديوا وتصلك رسالة نصية برقم الحساب ورابط سداد التأمين فوراً.`,
+بمجرد طباعة شهادة إيجاري في مركز الإمارات للأعمال، يتم الربط إلكترونياً مع نظام ديوا وتصلك رسالة نصية برقم الحساب ورابط سداد التأمين فوراً.`,
   },
 
   // =========================================================================
@@ -1087,8 +1087,8 @@ A common disruption occurs when a new tenant attempts registration, only for the
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Al-Falasi',
     authorAr: 'راشد الفلاسي',
-    authorRoleEn: 'Senior Tenancy Documentation Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول توثيق العقارات، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Tenancy Documentation Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول توثيق العقارات، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/ejari-digital-services.jpg',
     featuredImageAltEn: 'Digital rental documentation audit and Dubai REST app property title deed verification',
     featuredImageAltAr: 'التدقيق الرقمي للعقارات وتوثيق عقود الإيجار وصك الملكية عبر تطبيق دبي ريست',
@@ -1102,13 +1102,13 @@ A common disruption occurs when a new tenant attempts registration, only for the
     officialSourceUrl: 'https://dubailand.gov.ae/en/eservices/ejari/',
     officialSourceLabelEn: 'DLD Official Electronic Ejari Services',
     officialSourceLabelAr: 'خدمات إيجاري الإلكترونية بدائرة الأراضي والأملاك',
-    disclaimerEn: 'Real estate fraud prevention requires independent verification of ownership records through official DLD channels. Karama Business Center provides authorized trustee verification.',
+    disclaimerEn: 'Real estate fraud prevention requires independent verification of ownership records through official DLD channels. Emirates Business Center provides authorized trustee verification.',
     disclaimerAr: 'تتطلب الحماية العقارية تدقيق بيانات الملكية عبر قنوات أراضي دبي الرسمية، ويوفر مركزنا تدقيقاً معتمداً للبيانات العقارية.',
     tableOfContents: [
       { id: 'digital-verification-importance', titleEn: 'Why Pre-Signing Verification Matters', titleAr: 'أهمية التدقيق المسبق قبل توقيع العقد' },
       { id: 'dubai-rest-app-tools', titleEn: 'Verifying Title Deeds on Dubai REST', titleAr: 'التحقق من صكوك الملكية عبر تطبيق دبي ريست' },
       { id: 'common-digital-pitfalls', titleEn: 'Common Digital Rental Errors', titleAr: 'أخطاء شائعة في التوثيق الرقمي' },
-      { id: 'trustee-support-kbc', titleEn: 'In-Person Trustee Assistance at KBC', titleAr: 'الدعم الميداني في مركز الكرامة للأعمال' },
+      { id: 'trustee-support-kbc', titleEn: 'In-Person Trustee Assistance at Emirates Business Center', titleAr: 'الدعم الميداني في مركز الإمارات للأعمال' },
     ],
     contentEn: `### Safeguarding Rental Transactions in the Digital Era
 As the Dubai Land Department (DLD) continues expanding paperless services through its Dubai REST platform and official Ejari gateways, both residential tenants and commercial business owners benefit from unparalleled speed. However, executing digital rental transactions without verifying core documentation can lead to costly delays and contractual deadlocks.
@@ -1129,15 +1129,15 @@ The Dubai Land Department offers an instant digital verification portal on its w
 2. **Uncancelled Previous Tenancy**: Attempting to register while the prior tenant's contract remains active in the registry.
 3. **Discrepancies in Legal Trade Names**: For commercial contracts, signing under an informal brand name rather than the exact corporate entity name approved on the DET Trade License.
 
-<h2 id="trustee-support-kbc">4. In-Person Trustee Assistance at KBC</h2>
-At Karama Business Center, our authorized Ejari desk conducts real-time title deed verification, checks premise vacancy, clears previous leases, and issues certified Ejari contracts in a single 15-minute appointment.`,
+<h2 id="trustee-support-kbc">4. In-Person Trustee Assistance at Emirates Business Center</h2>
+At Emirates Business Center, our authorized Ejari desk conducts real-time title deed verification, checks premise vacancy, clears previous leases, and issues certified Ejari contracts in a single 15-minute appointment.`,
     contentAr: `### التدقيق الرقمي للعقود العقارية في دبي
 مع التحول الذكي لخدمات دائرة الأراضي والأملاك (DLD)، أصبح توثيق العقود يتم بسرعة قياسية، ولكن يتوجب على المستأجرين التحقق من صحة المستندات قبل دفع التأمين.
 
 <h2 id="dubai-rest-app-tools">التحقق من صك الملكية</h2>
 يتضمن صك الملكية الحديث الصادر عن أراضي دبي رمز استجابة سريعة (QR Code) ورقم شهادة يمكن تدقيقه عبر تطبيق دبي ريست للتحقق من هوية المالك وخلو العقار من أي قيود قانونية.
 
-يوفر كادر توثيق إيجاري بمركز الكرامة للأعمال فحصاً فورياً لسجل العقار والتأكد من مطابقة أرقام ديوا وإلغاء أي عقد قديم قبل إصدار الشهادة الجديدة.`,
+يوفر كادر توثيق إيجاري بمركز الإمارات للأعمال فحصاً فورياً لسجل العقار والتأكد من مطابقة أرقام ديوا وإلغاء أي عقد قديم قبل إصدار الشهادة الجديدة.`,
   },
 
   // =========================================================================
@@ -1181,7 +1181,7 @@ At Karama Business Center, our authorized Ejari desk conducts real-time title de
       { id: 'required-documents', titleEn: 'What to Bring to Your Appointment', titleAr: 'المستندات المطلوبة للموعد' },
       { id: 'turnaround-tiers', titleEn: 'Official Result Turnaround Tiers (2h, 6h, 24h)', titleAr: 'باقات سرعة النتائج (ساعتان، 6 ساعات، 24 ساعة)' },
       { id: 'occupational-categories', titleEn: 'Special Occupational Screenings (Hepatitis B)', titleAr: 'فئات الفحص الإضافي (التهاب الكبد ب)' },
-      { id: 'one-stop-campus', titleEn: 'The KBC & Karama Medical Center Advantage', titleAr: 'ميزة إنجاز المعاملة في مجمع الكرامة' },
+      { id: 'one-stop-campus', titleEn: 'The Emirates Business Center & Karama Medical Center Advantage', titleAr: 'ميزة إنجاز المعاملة في مجمع الكرامة' },
     ],
     contentEn: `### The Public Health Architecture of UAE Residency
 Under UAE Federal Law and Dubai Health Authority directives, every foreign national aged 18 and older applying for a new UAE residency visa or renewing an existing visa in Dubai must undergo mandatory medical fitness examination for communicable diseases.
@@ -1213,8 +1213,8 @@ Under Cabinet Resolution No. 5 of 2008, mandatory Hepatitis B vaccination and sc
 - Nannies, domestic housekeepers, and nursery supervisors.
 - Health club and fitness personnel.
 
-<h2 id="one-stop-campus">5. The KBC & Karama Medical Center Advantage</h2>
-Unlike other typing centers requiring you to commute across the city to an off-site clinic, Karama Business Center houses **Amer Center #772, Karama Medical Center, and ICP Biometrics in the exact same facility**. You can complete your legal audit, blood test, X-ray, and biometric capture in one coordinated morning.`,
+<h2 id="one-stop-campus">5. The Emirates Business Center & Karama Medical Center Advantage</h2>
+Unlike other typing centers requiring you to commute across the city to an off-site clinic, Emirates Business Center houses **Amer Center #772, Karama Medical Center, and ICP Biometrics in the exact same facility**. You can complete your legal audit, blood test, X-ray, and biometric capture in one coordinated morning.`,
     contentAr: `### منظومة الفحص الطبي للإقامة بهيئة الصحة بدبي
 يُعد اجتياز فحص اللياقة الطبية الخالية من الأمراض السارية شرطاً قانونياً ملزماً لإصدار وتثبيت الإقامة في دبي لكافة المقيمين البالغين.
 
@@ -1297,7 +1297,7 @@ Unlike standard residency screening, OHC certification includes:
 <h2 id="penalties-for-default">4. Municipal Inspection Fines & Renewals</h2>
 Dubai Municipality food safety and public health inspectors conduct unannounced spot audits across commercial kitchens and salons. 
 - Employing a staff member without an active OHC incurs an immediate statutory municipal fine of **AED 500 to AED 2,000 per worker**.
-- At Karama Business Center, businesses can schedule their employees' residency medical test and OHC examination in a single coordinated appointment at Karama Medical Center.`,
+- At Emirates Business Center, businesses can schedule their employees' residency medical test and OHC examination in a single coordinated appointment at Karama Medical Center.`,
     contentAr: `### ما هي بطاقة الصحة المهنية (OHC)؟
 تفرض بلدية دبي ودبي للصحة على كافة العاملين في المنشآت الغذائية ومراكز التجميل والنوادي الصحية استخراج بطاقة صحة مهنية سنوية لضمان خلوهم من الأمراض التي قد تنتقل للمستهلك.
 
@@ -1329,8 +1329,8 @@ Dubai Municipality food safety and public health inspectors conduct unannounced 
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Ebrahim Hani',
     authorAr: 'إبراهيم هاني',
-    authorRoleEn: 'Senior Attestation & Legalization Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول التصديقات والتوثيق الدولي، مركز الكرامة للأعمال',
+    authorRoleEn: 'Senior Attestation & Legalization Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول التصديقات والتوثيق الدولي، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-document-attestation-guide.jpg',
     featuredImageAltEn: 'Official UAE Ministry of Foreign Affairs (MoFA) legal document attestation and diplomatic consular seals',
     featuredImageAltAr: 'تصديق الشهادات والوثائق الرسمية بوزارة الخارجية وسفارات دولة الإمارات بالأختام الدبلوماسية',
@@ -1350,12 +1350,12 @@ Dubai Municipality food safety and public health inspectors conduct unannounced 
       { id: 'attestation-chain', titleEn: 'The 4-Stage Legalization Chain', titleAr: 'سلسلة التصديقات الدولية الرباعية' },
       { id: 'personal-document-types', titleEn: 'Marriage, Birth & Degree Certificates', titleAr: 'شهادات الزواج والميلاد والمؤهلات الدراسية' },
       { id: 'translation-requirements', titleEn: 'Certified Arabic Legal Translation', titleAr: 'الترجمة القانونية المعتمدة إلى العربية' },
-      { id: 'desk-service-kbc', titleEn: 'Complete Attestation Management at KBC', titleAr: 'إنجاز التصديقات بمركز الكرامة للأعمال' },
+      { id: 'desk-service-kbc', titleEn: 'Complete Attestation Management at Emirates Business Center', titleAr: 'إنجاز التصديقات بمركز الإمارات للأعمال' },
     ],
     contentEn: `### Why Official Legalization is Required
 Under UAE administrative evidence rules, any document issued outside the United Arab Emirates—whether an educational degree, a marriage contract, a child's birth certificate, or a corporate Power of Attorney—carries no legal standing in UAE ministries or courts until it has completed official sovereign attestation.
 
-At Karama Business Center, our dedicated Atlas Attestation & Legal Services desk manages international document authentication across more than 110 countries.
+At Emirates Business Center, our dedicated Atlas Attestation & Legal Services desk manages international document authentication across more than 110 countries.
 
 <h2 id="attestation-chain">1. The 4-Stage Legalization Chain</h2>
 For a foreign document to be recognized by GDRFA Dubai, MoHRE, or the Ministry of Education, it must complete four consecutive milestones:
@@ -1372,7 +1372,7 @@ For a foreign document to be recognized by GDRFA Dubai, MoHRE, or the Ministry o
 <h2 id="translation-requirements">3. Certified Arabic Legal Translation</h2>
 Once MoFA applies its seal, documents drafted in foreign languages (English, French, Russian, Hindi, etc.) must be translated into Arabic by a **Ministry of Justice (MoJ) Certified Sworn Translator** before submission to Dubai Courts or government departments.
 
-<h2 id="desk-service-kbc">4. Complete Attestation Management at KBC</h2>
+<h2 id="desk-service-kbc">4. Complete Attestation Management at Emirates Business Center</h2>
 Our center manages the end-to-end process: international door-to-door courier logistics, origin-country apostille/embassy stamping, domestic MoFA electronic validation, and sworn legal translation under one roof.`,
     contentAr: `### سلسلة تصديق الوثائق الصادرة من خارج الدولة
 لا تعتد الجهات الحكومية في دولة الإمارات بأي مستند أو شهادة صادرة من خارج الدولة ما لم تكن مستوفية لسلسلة التصديقات الرسمية لضمان صحتها القانونية.
@@ -1383,7 +1383,7 @@ Our center manages the end-to-end process: international door-to-door courier lo
 3. تصديق سفارة دولة الإمارات في تلك الدولة.
 4. تصديق وزارة الخارجية والتعاون الدولي داخل دولة الإمارات (MoFA).
 
-يتولى مكتب التصديقات بمركز الكرامة للأعمال متابعة كافة المراحل والشحن الدولي والترجمة القانونية المعتمدة حتى تسليم الشهادة المصدقة رسمياً.`,
+يتولى مكتب التصديقات بمركز الإمارات للأعمال متابعة كافة المراحل والشحن الدولي والترجمة القانونية المعتمدة حتى تسليم الشهادة المصدقة رسمياً.`,
   },
 
   // =========================================================================
@@ -1405,8 +1405,8 @@ Our center manages the end-to-end process: international door-to-door courier lo
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Ebrahim Hani',
     authorAr: 'إبراهيم هاني',
-    authorRoleEn: 'Attestation Systems Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول أنظمة التصديقات، مركز الكرامة للأعمال',
+    authorRoleEn: 'Attestation Systems Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول أنظمة التصديقات، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/mofa-digital-attestation.jpg',
     featuredImageAltEn: 'MoFA e-DAS digital attestation electronic QR verification portal and certified PDF record',
     featuredImageAltAr: 'نظام التصديق الرقمي الإلكتروني (e-DAS) لوزارة الخارجية ورمز الاستجابة السريع للتحقق اللحظي',
@@ -1426,7 +1426,7 @@ Our center manages the end-to-end process: international door-to-door courier lo
       { id: 'digital-edas-overview', titleEn: 'Understanding MoFA Digital Attestation (e-DAS)', titleAr: 'ما هو نظام التصديق الرقمي (e-DAS)؟' },
       { id: 'courier-workflow', titleEn: 'When is Physical Courier Attestation Required?', titleAr: 'متى يلزم التصديق الورقي والشحن؟' },
       { id: 'comparing-costs-and-timelines', titleEn: 'Comparing Tariffs & Processing Speeds', titleAr: 'مقارنة الرسوم ومدة الإنجاز' },
-      { id: 'which-route-fits-you', titleEn: 'How KBC Selects the Optimal Route', titleAr: 'كيف نحدد المسار الأنسب لمعاملتك؟' },
+      { id: 'which-route-fits-you', titleEn: 'How Emirates Business Center Selects the Optimal Route', titleAr: 'كيف نحدد المسار الأنسب لمعاملتك؟' },
     ],
     contentEn: `### The Modernization of Document Legalization in the UAE
 The Ministry of Foreign Affairs (MoFA) has transformed document certification through its **Electronic Document Attestation System (e-DAS)**. However, many residents and businesses struggle to determine whether their specific certificate qualifies for instant online verification or requires physical transport to MoHRE or judicial centers.
@@ -1448,8 +1448,8 @@ Under this route, an authorized courier collects the physical dossier, delivers 
 - **Official Tariff**: The statutory government fee is standardized per personal document across both digital and physical routes.
 - **Turnaround Time**: Digital e-DAS attestation is typically completed within **2 to 6 business hours**, whereas physical courier routing takes **24 to 72 hours** depending on courier transit.
 
-<h2 id="which-route-fits-you">4. How KBC Selects the Optimal Route</h2>
-At Karama Business Center, our typists inspect your document format immediately upon submission. If eligible for digital e-DAS, we process it electronically within hours. If physical stamping is required, our in-house courier logistics team coordinates pickup and delivery without administrative disruption.`,
+<h2 id="which-route-fits-you">4. How Emirates Business Center Selects the Optimal Route</h2>
+At Emirates Business Center, our typists inspect your document format immediately upon submission. If eligible for digital e-DAS, we process it electronically within hours. If physical stamping is required, our in-house courier logistics team coordinates pickup and delivery without administrative disruption.`,
     contentAr: `### التصديق الرقمي مقابل التصديق الورقي
 أطلقت وزارة الخارجية نظام التصديق الإلكتروني (e-DAS) لتسريع إجراءات تصديق المعاملات عبر الإنترنت.
 
@@ -1479,8 +1479,8 @@ At Karama Business Center, our typists inspect your document format immediately 
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Ebrahim Hani',
     authorAr: 'إبراهيم هاني',
-    authorRoleEn: 'Certified Legal Translation Officer, Karama Business Center',
-    authorRoleAr: 'مسؤول الترجمة القانونية المعتمدة، مركز الكرامة للأعمال',
+    authorRoleEn: 'Certified Legal Translation Officer, Emirates Business Center',
+    authorRoleAr: 'مسؤول الترجمة القانونية المعتمدة، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-legal-translation-guide.jpg',
     featuredImageAltEn: 'Ministry of Justice certified Arabic sworn legal translation with authorized notary seal',
     featuredImageAltAr: 'الترجمة القانونية المعتمدة لوزارة العدل ومحاكم دبي بالخاتم الرسمي المعتمد للمترجم المحلف',
@@ -1500,7 +1500,7 @@ At Karama Business Center, our typists inspect your document format immediately 
       { id: 'legal-translation-definition', titleEn: 'What Defines Certified Legal Translation?', titleAr: 'ما هي الترجمة القانونية المحلفة؟' },
       { id: 'mandatory-use-cases', titleEn: 'When is Certified Translation Mandatory?', titleAr: 'الحالات الإلزامية للترجمة القانونية' },
       { id: 'sworn-translator-seal', titleEn: 'The Anatomy of an MoJ Sworn Seal', titleAr: 'مواصفات خاتم وزارة العدل المعتمد' },
-      { id: 'translation-services-kbc', titleEn: 'Translation Workflow at Karama Business Center', titleAr: 'خدمات الترجمة في مركز الكرامة للأعمال' },
+      { id: 'translation-services-kbc', titleEn: 'Translation Workflow at Emirates Business Center', titleAr: 'خدمات الترجمة في مركز الإمارات للأعمال' },
     ],
     contentEn: `### The Sovereign Language Mandate in UAE Governance
 Pursuant to the UAE Constitution and Federal Law No. 6 of 2012 concerning the Regulation of the Translation Profession, **Arabic is the sole official language** of government records, legislative decrees, judicial proceedings, and public notary filings across the United Arab Emirates.
@@ -1525,7 +1525,7 @@ Every official translation page must feature:
 2. The translator’s **wet-ink signature or verified digital PKI signature**.
 3. A bound copy of the original source text stamped jointly to prevent document substitution.
 
-<h2 id="translation-services-kbc">4. Translation Workflow at Karama Business Center</h2>
+<h2 id="translation-services-kbc">4. Translation Workflow at Emirates Business Center</h2>
 Our in-house legal translation department provides sworn translations across major world languages: English, French, Russian, German, Italian, Spanish, Turkish, Urdu, and Arabic. Our team coordinates directly with our on-site MoFA attestation desk and Notary counters for seamless document validation.`,
     contentAr: `### الإطار القانوني للترجمة المعتمدة
 وفقاً للقانون الاتحادي رقم (6) لسنة 2012، تعد اللغة العربية اللغة الرسمية الوحيدة لكافة المعاملات القضائية والحكومية بالدولة؛ مما يوجب ترجمة أي وثيقة أجنبية عبر مترجم محلف مقيد بوزارة العدل.
@@ -1536,7 +1536,7 @@ Our in-house legal translation department provides sworn translations across maj
 3. **إقامة دبي (آمر)**: عقود الزواج وشهادات الميلاد الأجنبية لكفالة الأسرة.
 4. **اقتصادية دبي**: رخص وقرارات مجالس إدارات الشركات الأجنبية الأم.
 
-يضم مركز الكرامة للأعمال مكتب ترجمة قانونية معتمداً يغطي اللغات الرئيسية مع ضمان مطابقتها لمعايير وزارة العدل ومحاكم دبي.`,
+يضم مركز الإمارات للأعمال مكتب ترجمة قانونية معتمداً يغطي اللغات الرئيسية مع ضمان مطابقتها لمعايير وزارة العدل ومحاكم دبي.`,
   },
 
   // =========================================================================
@@ -1558,8 +1558,8 @@ Our in-house legal translation department provides sworn translations across maj
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Belhabb',
     authorAr: 'راشد بالهاب',
-    authorRoleEn: 'Corporate Regulatory Liaison, Karama Business Center',
-    authorRoleAr: 'مسؤول الامتثال المؤسسي، مركز الكرامة للأعمال',
+    authorRoleEn: 'Corporate Regulatory Liaison, Emirates Business Center',
+    authorRoleAr: 'مسؤول الامتثال المؤسسي، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/uae-corporate-tax-compliance.jpg',
     featuredImageAltEn: 'UAE Federal Tax Authority Corporate Tax compliance registration and corporate financial ledger',
     featuredImageAltAr: 'التسجيل في ضريبة الشركات لدى الهيئة الاتحادية للضرائب والسجلات المالية المحاسبية',
@@ -1573,7 +1573,7 @@ Our in-house legal translation department provides sworn translations across maj
     officialSourceUrl: 'https://tax.gov.ae/en/taxes/corporate.tax.aspx',
     officialSourceLabelEn: 'Federal Tax Authority Official Corporate Tax Portal',
     officialSourceLabelAr: 'بوابة ضريبة الشركات بالهيئة الاتحادية للضرائب',
-    disclaimerEn: 'This article provides general informational and procedural guidance regarding UAE tax registration. Karama Business Center assists with documentation typing and administrative filing. It does not provide certified public accountant (CPA) auditing or individualized legal tax advice.',
+    disclaimerEn: 'This article provides general informational and procedural guidance regarding UAE tax registration. Emirates Business Center assists with documentation typing and administrative filing. It does not provide certified public accountant (CPA) auditing or individualized legal tax advice.',
     disclaimerAr: 'توفر هذه المقالة معلومات إجرائية وتنظيمية عامة حول التسجيل الضريبي، ويقدم مركزنا خدمات الطباعة والتوثيق، ولا تعد هذه الإرشادات استشارة مالية أو تدقيقاً محاسبياً متخصصاً.',
     tableOfContents: [
       { id: 'tax-framework-basics', titleEn: 'Understanding the UAE Corporate Tax Rate', titleAr: 'أساسيات ونسب ضريبة الشركات' },
@@ -1607,7 +1607,7 @@ To maintain compliance and prepare for mandatory annual filings:
 1. Maintain accurate, audited or double-entry financial statements for at least 7 years.
 2. Segregate personal expenditure from corporate bank accounts.
 3. Retain corporate contracts, invoices, and customs documentation.
-At Karama Business Center, our corporate PRO consultants assist clients in preparing their corporate documentation, verifying DET license records, and facilitating official EmaraTax registrations.`,
+At Emirates Business Center, our corporate PRO consultants assist clients in preparing their corporate documentation, verifying DET license records, and facilitating official EmaraTax registrations.`,
     contentAr: `### النظام الضريبي للشركات في الإمارات
 يطبق قانون ضريبة الشركات الاتحادي رقم (47) لسنة 2022 نسبة ضريبية تعد من الأكثر تنافسية عالمياً:
 - **0%** على الأرباح الصافية الخاضعة للضريبة حتى **375,000 درهم**.
@@ -1639,8 +1639,8 @@ At Karama Business Center, our corporate PRO consultants assist clients in prepa
     lastResearchedDate: 'October 24, 2026',
     authorEn: 'Rashid Belhabb',
     authorAr: 'راشد بالهاب',
-    authorRoleEn: 'SME Advisory Specialist, Karama Business Center',
-    authorRoleAr: 'أخصائي استشارات المشاريع الصغيرة والمتوسطة، مركز الكرامة للأعمال',
+    authorRoleEn: 'SME Advisory Specialist, Emirates Business Center',
+    authorRoleAr: 'أخصائي استشارات المشاريع الصغيرة والمتوسطة، مركز الإمارات للأعمال',
     featuredImage: '/assets/images/knowledge-hub/dubai-sme-business-support.jpg',
     featuredImageAltEn: 'Dubai SME entrepreneurship support hub and Mohammed Bin Rashid enterprise development program',
     featuredImageAltAr: 'مبادرات دعم المشاريع الصغيرة والمتوسطة ومؤسسة محمد بن راشد لتنمية المشاريع واقتصادية دبي',
@@ -1654,13 +1654,13 @@ At Karama Business Center, our corporate PRO consultants assist clients in prepa
     officialSourceUrl: 'https://www.dubaidet.gov.ae/en/about-det/dubai-sme',
     officialSourceLabelEn: 'Dubai SME Official Agency Portal',
     officialSourceLabelAr: 'البوابة الرسمية لمؤسسة دبي لتنمية المشاريع الصغيرة والمتوسطة',
-    disclaimerEn: 'Eligibility for specific Dubai SME fee exemptions and financial grants is regulated under Law No. 23 of 2009 and applicable agency bylaws. Karama Business Center coordinates authorized administrative setup and licensing filings.',
+    disclaimerEn: 'Eligibility for specific Dubai SME fee exemptions and financial grants is regulated under Law No. 23 of 2009 and applicable agency bylaws. Emirates Business Center coordinates authorized administrative setup and licensing filings.',
     disclaimerAr: 'تخضع إعفاءات وتسهيلات مؤسسة دبي للمشاريع للقانون رقم (23) لسنة 2009 ولوائح المؤسسة، ويتولى مركزنا التنسيق الإجرائي والطباعة الرسمية.',
     tableOfContents: [
       { id: 'dubai-sme-mandate', titleEn: 'The Role of Dubai SME in Economic Growth', titleAr: 'دور مؤسسة محمد بن راشد في التنمية الاقتصادية' },
       { id: 'key-incentives-and-exemptions', titleEn: 'Key Incentives & Licensing Exemptions', titleAr: 'أهم الحوافز والإعفاءات من رسوم التراخيص' },
       { id: 'sme-in-a-box-initiative', titleEn: 'The "SME in a Box" Support Framework', titleAr: 'مبادرة دعم وتسهيل الأعمال (SME in a Box)' },
-      { id: 'incorporation-via-kbc', titleEn: 'Incorporating Your SME at Karama Business Center', titleAr: 'تأسيس مشروعك الناشئ في مركز الكرامة للأعمال' },
+      { id: 'incorporation-via-kbc', titleEn: 'Incorporating Your SME at Emirates Business Center', titleAr: 'تأسيس مشروعك الناشئ في مركز الإمارات للأعمال' },
     ],
     contentEn: `### The Pillar of Dubai’s Entrepreneurial Economy
 Small and medium-sized enterprises (SMEs) represent more than 94% of all operating businesses in the UAE, driving non-oil GDP growth and breakthrough technological innovation. Under the leadership of the Dubai Department of Economy and Tourism (DET), **Dubai SME (مؤسسة محمد بن راشد لتنمية المشاريع الصغيرة والمتوسطة)** serves as the sovereign agency dedicated to championing founders, providing fiscal incentives, and streamlining regulatory pathways.
@@ -1681,8 +1681,8 @@ Coordinated by DET and partner financial institutions, bundled support initiativ
 - Pre-negotiated co-working space desks and virtual office addresses.
 - Cloud accounting software access and tax compliance onboarding.
 
-<h2 id="incorporation-via-kbc">4. Incorporating Your SME at Karama Business Center</h2>
-At Karama Business Center, our corporate advisory desk bridges the gap between official programs and operational execution:
+<h2 id="incorporation-via-kbc">4. Incorporating Your SME at Emirates Business Center</h2>
+At Emirates Business Center, our corporate advisory desk bridges the gap between official programs and operational execution:
 - We verify whether your business concept qualifies for specialized incubator licensing or Dubai SME membership.
 - We draft bilingual commercial contracts and register your trade name with DET.
 - We coordinate your investor visas, medical fitness screening at Karama Medical Center, and corporate bank introduction under one roof.`,
@@ -1694,6 +1694,6 @@ At Karama Business Center, our corporate advisory desk bridges the gap between o
 - **برنامج المشتريات الحكومية**: تخصيص نسبة لا تقل عن **10% من مشتريات الدوائر الحكومية** بدبي للشركات المسجلة في المؤسسة.
 - **حلول التمويل**: تسهيلات تمويلية عبر صندوق محمد بن راشد لدعم المشاريع.
 
-يقدم مركز الكرامة للأعمال باقة متكاملة لتأسيس المشاريع الناشئة تشمل حجز الاسم التجاري، عقود التأسيس الإلكترونية، وتنسيق الإقامات والفحص الطبي في مجمع خدمي موحد.`,
+يقدم مركز الإمارات للأعمال باقة متكاملة لتأسيس المشاريع الناشئة تشمل حجز الاسم التجاري، عقود التأسيس الإلكترونية، وتنسيق الإقامات والفحص الطبي في مجمع خدمي موحد.`,
   },
 ];

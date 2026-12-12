@@ -98,7 +98,7 @@ export const ClientsPage: React.FC<ClientsPageProps> = ({
           <p className="text-slate-300 text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
             {isAr
               ? 'تعتمد علينا نخبة من كبرى المجموعات الفندقية والمستشفيات والبنوك وشركات التكنولوجيا لإدارة معاملات آلاف الموظفين سنوياً.'
-              : 'From Marriott and Apple to Emirates NBD and Aster Healthcare, Dubai’s foremost enterprises rely on Karama Business Center for high-volume corporate visas, staff medicals, and DED licensing.'}
+              : 'From Marriott and Apple to Emirates NBD and Aster Healthcare, Dubai’s foremost enterprises rely on Emirates Business Center for high-volume corporate visas, staff medicals, and DED licensing.'}
           </p>
 
           {/* Search Box */}

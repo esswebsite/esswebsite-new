@@ -113,17 +113,17 @@ export const MANAGING_DIRECTOR_INFO = {
   nameAr: 'السيد / هاني إبراهيم حسن محمد',
   roleEn: 'CEO & Managing Director',
   roleAr: 'الرئيس التنفيذي والمدير العام',
-  companyEn: 'Emirates Secretarial Services & Karama Business Center',
-  companyAr: 'الإمارات لخدمات رجال الأعمال ومركز الكرامة للأعمال',
+  companyEn: 'Emirates Secretarial Services & Emirates Business Center',
+  companyAr: 'الإمارات لخدمات رجال الأعمال ومركز الإمارات للأعمال',
   image: haniEbrahimImg,
   messageEn:
-    'At Karama Business Center and Karama Medical Fitness Center (KMFC), we believe in delivering exceptional service and creating a hassle-free experience for our valued clients. Our vision is to be the preferred choice for all government and business-related transactions by offering unparalleled convenience, expertise, and efficiency.\n\nI am proud to lead a team of professionals who are passionate about serving our community and contributing to the growth and success of Dubai. We continuously strive to innovate and improve our services to meet the evolving needs of our clients.\n\nThank you for choosing Karama Business Center & KMFC. We look forward to serving you and being your trusted partner in achieving your goals.',
+    'At Emirates Business Center and Karama Medical Fitness Center (KMFC), we believe in delivering exceptional service and creating a hassle-free experience for our valued clients. Our vision is to be the preferred choice for all government and business-related transactions by offering unparalleled convenience, expertise, and efficiency.\n\nI am proud to lead a team of professionals who are passionate about serving our community and contributing to the growth and success of Dubai. We continuously strive to innovate and improve our services to meet the evolving needs of our clients.\n\nThank you for choosing Emirates Business Center & KMFC. We look forward to serving you and being your trusted partner in achieving your goals.',
   messageAr:
-    'في مركز الكرامة للياقة الطبية ومركز الكرامة للأعمال، نؤمن بتقديم أرقى مستويات الخدمة الاستثنائية وإيجاد تجربة مريحة وسلسة وخالية من العناء لمتعاملينا الكرام. تتمثل رؤيتنا في أن نكون الوجهة الأولى المفضلة لكافة المعاملات الحكومية وتأسيس الأعمال من خلال توفير راحة لا تضاهى، وخبرة عميقة، وسرعة قياسية.\n\nوإنني فخور بقيادة نخبة من الكفاءات المهنية الشغوفة بخدمة مجتمعنا والمساهمة الفاعلة في مسيرة النمو والازدهار لإمارة دبي. وسنواصل سعينا الدائم نحو الابتكار والتطوير المستمر لمواكبة تطلعات واحتياجات متعاملينا المتجددة.\n\nشكراً لثقتكم واختياركم مركز الكرامة. ونتطلع دوماً لنكون شريككم الموثوق في تحقيق طموحاتكم وأهدافكم.',
+    'في مركز الكرامة للياقة الطبية ومركز الإمارات للأعمال، نؤمن بتقديم أرقى مستويات الخدمة الاستثنائية وإيجاد تجربة مريحة وسلسة وخالية من العناء لمتعاملينا الكرام. تتمثل رؤيتنا في أن نكون الوجهة الأولى المفضلة لكافة المعاملات الحكومية وتأسيس الأعمال من خلال توفير راحة لا تضاهى، وخبرة عميقة، وسرعة قياسية.\n\nوإنني فخور بقيادة نخبة من الكفاءات المهنية الشغوفة بخدمة مجتمعنا والمساهمة الفاعلة في مسيرة النمو والازدهار لإمارة دبي. وسنواصل سعينا الدائم نحو الابتكار والتطوير المستمر لمواكبة تطلعات واحتياجات متعاملينا المتجددة.\n\nشكراً لثقتكم واختياركم مركز الكرامة. ونتطلع دوماً لنكون شريككم الموثوق في تحقيق طموحاتكم وأهدافكم.',
   bioEn:
-    'Mr. Hani Ebrahim Hasan Mohammed is a visionary Emirati business leader with over two decades of executive experience in sovereign government transaction facilitation, healthcare operational excellence, and enterprise corporate structuring. Since founding the center in 2013, he has steered Karama Business Center and Emirates Secretarial Services to become one of Dubai’s benchmark One-Stop Government Hubs, recognized for integrating Amer, Tasheel, Salem Medical Fitness, Dubai Courts, and Dubai Economy & Tourism under a unified standard of 5-star customer happiness.',
+    'Mr. Hani Ebrahim Hasan Mohammed is a visionary Emirati business leader with over two decades of executive experience in sovereign government transaction facilitation, healthcare operational excellence, and enterprise corporate structuring. Since founding the center in 2013, he has steered Emirates Business Center and Emirates Secretarial Services to become one of Dubai’s benchmark One-Stop Government Hubs, recognized for integrating Amer, Tasheel, Salem Medical Fitness, Dubai Courts, and Dubai Economy & Tourism under a unified standard of 5-star customer happiness.',
   bioAr:
-    'يعد السيد هاني إبراهيم حسن محمد من القيادات الإماراتية المتميزة التي تمتلك خبرة قيادية تمتد لأكثر من عقدين في تسهيل المعاملات الحكومية السيادية، والتميز التشغيلي الطبي، وتأسيس الشركات الاستثمارية. منذ تأسيس المركز في عام 2013، قاد مركز الكرامة للأعمال والإمارات لخدمات رجال الأعمال ليكون أحد أبرز المجمعات الحكومية الشاملة في دبي، المعتمد رسمياً لجمع خدمات آمر، وتسهيل، ولياقة سالم الطبية، ومحاكم دبي، واقتصادية دبي تحت منظومة موحدة بمعايير السعادة 5 نجوم.',
+    'يعد السيد هاني إبراهيم حسن محمد من القيادات الإماراتية المتميزة التي تمتلك خبرة قيادية تمتد لأكثر من عقدين في تسهيل المعاملات الحكومية السيادية، والتميز التشغيلي الطبي، وتأسيس الشركات الاستثمارية. منذ تأسيس المركز في عام 2013، قاد مركز الإمارات للأعمال والإمارات لخدمات رجال الأعمال ليكون أحد أبرز المجمعات الحكومية الشاملة في دبي، المعتمد رسمياً لجمع خدمات آمر، وتسهيل، ولياقة سالم الطبية، ومحاكم دبي، واقتصادية دبي تحت منظومة موحدة بمعايير السعادة 5 نجوم.',
   keyPillars: [
     { titleEn: '2013 - 2026 Leadership', titleAr: 'قيادة رائدة منذ 2013', descEn: 'Over 13 years of institutional growth and ministerial partnerships', descAr: 'أكثر من 13 عاماً من التطور المؤسسي والشراكات الوزارية المعتمدة' },
     { titleEn: 'One-Stop Philosophy', titleAr: 'فلسفة المحطة الواحدة', descEn: 'Unifying 14 government departments under one single roof in Al Karama', descAr: 'توحيد 14 دائرة ووزارة حكومية تحت سقف واحد في الكرامة' },
@@ -163,7 +163,7 @@ export const BOARD_OF_DIRECTORS: BoardDirector[] = [
     roleEn: 'Managing Director & Chief Executive Officer',
     roleAr: 'المدير العام والرئيس التنفيذي',
     bioEn:
-      'Founding director overseeing daily ministerial relations, strategic service expansion, digital transformation, and the executive quality protocols of Al Karama Business Center.',
+      'Founding director overseeing daily ministerial relations, strategic service expansion, digital transformation, and the executive quality protocols of Al Emirates Business Center.',
     bioAr:
       'المدير المؤسس الذي يقود العمليات اليومية، والعلاقات الحكومية الوزارية، والتوسع الرقمي، وضمان تطبيق أعلى بروتوكولات الجودة التنفيذية بمركز الكرامة.',
     image: haniEbrahimImg,
@@ -838,7 +838,7 @@ export const AWARDS_RECOGNITIONS: AwardItem[] = [
     categoryEn: 'Public Safety & Emergency Preparedness',
     categoryAr: 'السلامة العامة والجاهزية والاستجابة للطوارئ',
     descriptionEn:
-      'Awarded by Major General Rashid Thani Rashid Al Matrooshi, Director General of Civil Defence Dubai, to Karama Business Center in recognition of exemplary cooperation, safety compliance, and flawless execution of full evacuation drills.',
+      'Awarded by Major General Rashid Thani Rashid Al Matrooshi, Director General of Civil Defence Dubai, to Emirates Business Center in recognition of exemplary cooperation, safety compliance, and flawless execution of full evacuation drills.',
     descriptionAr:
       'شهادة شكر وتقدير مقدمة من اللواء خبير راشد ثاني راشد المطروشي، مدير عام الدفاع المدني بدبي، لمركز الكرامة تقديراً لمساهمتهم المتميزة وتعاونهم الفعال في النجاح التام لعمليات الإخلاء التدريبية وتطبيق أعلى اشتراطات السلامة.',
     scopeEn: 'Exemplary Evacuation Drill Execution & Life Safety Preparedness',
@@ -856,7 +856,7 @@ export const AWARDS_RECOGNITIONS: AwardItem[] = [
     categoryEn: 'Diagnostic Radiology Safety & Compliance',
     categoryAr: 'السلامة الإشعاعية والرقابة على الأجهزة الطبية التشخيصية',
     descriptionEn:
-      'Official federal regulatory license authorizing Karama Business Center & KMFC to conduct regulated activities utilizing medical chest radiography and digital X-ray equipment under strict federal radiation protection standards.',
+      'Official federal regulatory license authorizing Emirates Business Center & KMFC to conduct regulated activities utilizing medical chest radiography and digital X-ray equipment under strict federal radiation protection standards.',
     descriptionAr:
       'الترخيص الاتحادي الرسمي المعتمد لممارسة نشاط ينطوي على استخدام مواد وأجهزة خاضعة للرقابة للمعدات الطبية وأجهزة الأشعة السينية التشخيصية للياقة الإقامة طبقاً لأعلى اشتراطات الوقاية الإشعاعية بالدولة.',
     scopeEn: 'Regulated Medical Diagnostic Radiology for Residency Medical Fitness',
@@ -877,8 +877,8 @@ export const COMPANY_EVENTS: CompanyEvent[] = [
     category: 'National',
     categoryAr: 'مناسبات وطنية',
     date: 'December 2, Annual',
-    locationEn: 'Al Karama Business Center Main Hall',
-    locationAr: 'الصالة الرئيسية بمركز الكرامة للأعمال',
+    locationEn: 'Al Emirates Business Center Main Hall',
+    locationAr: 'الصالة الرئيسية بمركز الإمارات للأعمال',
     descriptionEn:
       'A grand sovereign celebration where leadership, staff, and VIP guests gathered to cut the ceremonial UAE flag cake, decorate the center in national colors, and reaffirm allegiance to the visionary rulers of the Emirates.',
     descriptionAr:
@@ -899,7 +899,7 @@ export const COMPANY_EVENTS: CompanyEvent[] = [
     locationEn: 'Hyde Hotel Dubai, Business Bay',
     locationAr: 'فندق هايد دبي، الخليج التجاري',
     descriptionEn:
-      'An executive corporate evening gathering the entire Emirates Secretarial Services and Karama Business Center team, management, and strategic ministerial partners for a luxury Iftar banquet overlooking the Dubai Canal.',
+      'An executive corporate evening gathering the entire Emirates Secretarial Services and Emirates Business Center team, management, and strategic ministerial partners for a luxury Iftar banquet overlooking the Dubai Canal.',
     descriptionAr:
       'أمسية مؤسسية فاخرة تجمع كوادر الإمارات لخدمات رجال الأعمال ومركز الكرامة وإدارتها العليا وشركاء النجاح في مأدبة إفطار رمضانية راقية تطل على قناة دبي المائية.',
     highlightEn: 'Leadership address by MD Hani Ebrahim, employee long-service awards, and team camaraderie.',
@@ -915,8 +915,8 @@ export const COMPANY_EVENTS: CompanyEvent[] = [
     category: 'National',
     categoryAr: 'مناسبات وطنية',
     date: 'November 3, Annual',
-    locationEn: 'Karama Business Center Plaza & Customer Hall',
-    locationAr: 'بهو وساحة مركز الكرامة للأعمال',
+    locationEn: 'Emirates Business Center Plaza & Customer Hall',
+    locationAr: 'بهو وساحة مركز الإمارات للأعمال',
     descriptionEn:
       'Simultaneous national flag-raising ceremony held in the presence of center customers and staff, accompanied by national anthem recitals and public service announcements honoring the nation’s founding fathers.',
     descriptionAr:
@@ -953,7 +953,7 @@ export const COMPANY_EVENTS: CompanyEvent[] = [
     category: 'Cultural',
     categoryAr: 'تراث وثقافة',
     date: 'National Celebration Week',
-    locationEn: 'Karama Business Center Main Hall & Traditional Majlis',
+    locationEn: 'Emirates Business Center Main Hall & Traditional Majlis',
     locationAr: 'الصالة الكبرى والمجلس التراثي بمركز الكرامة',
     descriptionEn:
       'Traditional heritage showcases, musical chair competitions, traditional Emirati food buffets, and customer appreciation tokens distributed to every applicant completing transactions on the day.',
@@ -972,7 +972,7 @@ export const COMPANY_EVENTS: CompanyEvent[] = [
     category: 'Community',
     categoryAr: 'مبادرات مجتمعية',
     date: 'Ramadan Mid-Month',
-    locationEn: 'Karama Business Center Dining Hall',
+    locationEn: 'Emirates Business Center Dining Hall',
     locationAr: 'قاعة الضيافة بمركز الكرامة',
     descriptionEn:
       'An inspiring communal tradition where frontline officers, typists, medical nurses, and security guards sit together as one family to break fast, reflecting the authentic charitable values of the Holy Month.',

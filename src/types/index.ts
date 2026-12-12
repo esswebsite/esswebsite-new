@@ -162,5 +162,6 @@ export type PageView =
   | { type: 'service'; serviceId: string; deptId?: string }
   | { type: 'pricelist' }
   | { type: 'internal' }
+  | { type: 'business_setup_lp' }
   | { type: 'not_found'; requestedPath?: string };
 

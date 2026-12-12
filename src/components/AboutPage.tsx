@@ -211,12 +211,12 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                 {isAr ? (
                   <>
                     الإمارات لخدمات رجال الأعمال <br />
-                    <span className="text-teal-200">مركز الكرامة للأعمال (KBC)</span>
+                    <span className="text-teal-200">مركز الإمارات للأعمال</span>
                   </>
                 ) : (
                   <>
                     Emirates Secretarial Services & <br />
-                    <span className="text-teal-200">Karama Business Center (KBC)</span>
+                    <span className="text-teal-200">Emirates Business Center</span>
                   </>
                 )}
               </h1>
@@ -228,7 +228,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               <p className="text-base sm:text-lg text-teal-50/90 leading-relaxed max-w-2xl">
                 {isAr
                   ? 'منذ انطلاقتنا في عام 2013، بنينا مكانتنا كوجهة موثوقة للأفراد والشركات لإنجاز جميع المعاملات الحكومية وتأسيس الأعمال تحت سقف واحد. نجمع بين الخبرة الدقيقة، والربط الحكومي المباشر، والسرعة الفائقة لتقديم تجربة سلسة خالية من المتاعب.'
-                  : 'Welcome to Karama Business Center (Al Karama Medical Fitness Center / Emirates Secretarial Services), founded in 2013. Your trusted and reliable destination for seamless, hassle-free government and business transactions under one roof.'}
+                  : 'Welcome to Emirates Business Center (Al Karama Medical Fitness Center / Emirates Secretarial Services), founded in 2013. Your trusted and reliable destination for seamless, hassle-free government and business transactions under one roof.'}
               </p>
 
               {/* Verified Badges Strip */}
@@ -252,8 +252,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                 <a
                   href={getWhatsAppUrl(
                     isAr
-                      ? 'مرحباً، أود التواصل مع فريق مركز كرامة للأعمال والاستفسار عن المعاملات الحكومية.'
-                      : 'Hello, I would like to connect with Karama Business Center regarding government transactions.'
+                      ? 'مرحباً، أود التواصل مع فريق مركز الإمارات للأعمال والاستفسار عن المعاملات الحكومية.'
+                      : 'Hello, I would like to connect with Emirates Business Center regarding government transactions.'
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -300,13 +300,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               <div className="relative rounded-2xl overflow-hidden border border-white/25 shadow-2xl group bg-slate-900">
                 <img
                   src={fastTrackConcourseImg}
-                  alt="Karama Business Center Authentic Concourse & Navigation Hall in Dubai"
+                  alt="Emirates Business Center Authentic Concourse & Navigation Hall in Dubai"
                   className="w-full h-80 sm:h-96 object-cover object-[center_35%] transform group-hover:scale-105 transition-transform duration-700 opacity-90"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
                   <div className="inline-block px-2.5 py-1 rounded bg-[#128B94] text-xs font-extrabold uppercase tracking-wider mb-2">
-                    {isAr ? 'مركز الكرامة للأعمال' : 'Karama Business Center'}
+                    {isAr ? 'مركز الإمارات للأعمال' : 'Emirates Business Center'}
                   </div>
                   <div className="text-base font-bold">
                     {isAr
@@ -440,13 +440,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                     {isAr ? profile.leadership.managingDirector.titleAr : profile.leadership.managingDirector.titleEn}
                   </div>
                   <div className="text-xs text-slate-500 mt-1">
-                    {isAr ? 'مركز الكرامة للأعمال ومركز الكرامة للياقة الطبية' : 'Al Karama Medical Fitness Center · Karama Business Center'}
+                    {isAr ? 'مركز الإمارات للأعمال ومركز الكرامة للياقة الطبية' : 'Al Karama Medical Fitness Center · Emirates Business Center'}
                   </div>
                 </div>
                 <div className="pt-2">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-teal-50 border border-teal-200 text-[#01403F] text-xs font-semibold">
                     <Building2 className="w-3.5 h-3.5 text-[#128B94]" />
-                    <span>{isAr ? 'تأسس المركز عام 2013' : 'Leading KBC Since 2013'}</span>
+                    <span>{isAr ? 'تأسس المركز عام 2013' : 'Leading Emirates Business Center Since 2013'}</span>
                   </div>
                 </div>
               </div>
@@ -499,7 +499,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                     {isAr ? member.roleAr : member.roleEn}
                   </div>
                   <div className="text-xs text-slate-500 mt-0.5">
-                    {isAr ? 'الإمارات لخدمات رجال الأعمال ومركز الكرامة' : 'Karama Business Center & ESS'}
+                    {isAr ? 'الإمارات لخدمات رجال الأعمال ومركز الكرامة' : 'Emirates Business Center & ESS'}
                   </div>
                 </div>
               ))}
@@ -542,8 +542,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                 </div>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                   {isAr
-                    ? 'مركز الكرامة للأعمال (مركز الكرامة للياقة الطبية / الإمارات لخدمات رجال الأعمال)، تأسس عام 2013، وهو وجهة موثوقة للأفراد والشركات في دبي. يضم فريقنا نخبة من المتخصصين الملتزمين بأعلى معايير خدمة العملاء وضمان تلبية كافة الاحتياجات بكفاءة وسرعة فائقة.'
-                    : 'Al Karama Medical Fitness Center (Karama Business Center), founded in 2013, is a trusted and reliable hub for individuals and businesses seeking streamlined government and business services. We are a dedicated team of professionals committed to providing exceptional customer service and ensuring that all your needs are met efficiently and effectively.'}
+                    ? 'مركز الإمارات للأعمال (مركز الكرامة للياقة الطبية / الإمارات لخدمات رجال الأعمال)، تأسس عام 2013، وهو وجهة موثوقة للأفراد والشركات في دبي. يضم فريقنا نخبة من المتخصصين الملتزمين بأعلى معايير خدمة العملاء وضمان تلبية كافة الاحتياجات بكفاءة وسرعة فائقة.'
+                    : 'Al Karama Medical Fitness Center (Emirates Business Center), founded in 2013, is a trusted and reliable hub for individuals and businesses seeking streamlined government and business services. We are a dedicated team of professionals committed to providing exceptional customer service and ensuring that all your needs are met efficiently and effectively.'}
                 </p>
               </div>
 
@@ -768,7 +768,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 {isAr
-                  ? 'منذ عام 2013، أثبت مركز الكرامة للأعمال والإمارات لخدمات رجال الأعمال ريادته في تقديم خدمات حكومية ميسرة وسريعة للأفراد والشركات في دبي.'
+                  ? 'منذ عام 2013، أثبت مركز الإمارات للأعمال والإمارات لخدمات رجال الأعمال ريادته في تقديم خدمات حكومية ميسرة وسريعة للأفراد والشركات في دبي.'
                   : 'Since our establishment in 2013, we have successfully assisted thousands of individuals, families, and corporations with fast, accurate government facilitation.'}
               </p>
             </div>
@@ -806,14 +806,14 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#01403F] leading-tight">
                   {isAr
-                    ? 'تحميل الملف التعريفي الرسمي لمركز الكرامة للأعمال'
+                    ? 'تحميل الملف التعريفي الرسمي لمركز الإمارات للأعمال'
                     : 'Download Our Official Company Profile'}
                 </h2>
 
                 <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
                   {isAr
-                    ? 'احصل على النسخة الكاملة من الملف التعريفي الرسمي لشركة الإمارات لخدمات رجال الأعمال ومركز الكرامة للأعمال (مركز الكرامة للياقة الطبية)، ويتضمن الرؤية والرسالة، كلمة الإدارة، مجلس الإدارة، كافة الأقسام والخدمات الحكومية والطبية، الشهادات والاعتمادات، والشركاء.'
-                    : 'Access the complete 34-page official profile for Emirates Secretarial Services & Karama Business Center (Al Karama Medical Fitness Center), featuring our executive overview, leadership, board of directors, full government and medical departments, accreditations, awards, and partners.'}
+                    ? 'احصل على النسخة الكاملة من الملف التعريفي الرسمي لشركة الإمارات لخدمات رجال الأعمال ومركز الإمارات للأعمال (مركز الكرامة للياقة الطبية)، ويتضمن الرؤية والرسالة، كلمة الإدارة، مجلس الإدارة، كافة الأقسام والخدمات الحكومية والطبية، الشهادات والاعتمادات، والشركاء.'
+                    : 'Access the complete 34-page official profile for Emirates Secretarial Services & Emirates Business Center (Al Karama Medical Fitness Center), featuring our executive overview, leadership, board of directors, full government and medical departments, accreditations, awards, and partners.'}
                 </p>
 
                 <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-semibold text-slate-700">
@@ -866,8 +866,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900">
               {isAr
-                ? 'أروقة وقاعات مركز الكرامة للأعمال والإمارات لخدمات رجال الأعمال'
-                : 'Inside Karama Business Center & Emirates Secretarial Services'}
+                ? 'أروقة وقاعات مركز الإمارات للأعمال والإمارات لخدمات رجال الأعمال'
+                : 'Inside Emirates Business Center & Emirates Secretarial Services'}
             </h2>
             <p className="text-xs sm:text-sm text-slate-600 mt-2 max-w-2xl mx-auto">
               {isAr
@@ -964,7 +964,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
                 {isAr ? 'تواصل معنا وزيارة المركز' : 'Get in Touch'}
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
-                {isAr ? 'مستعدون لخدمتك في مركز الكرامة للأعمال' : 'Ready to Assist You at Karama Business Center'}
+                {isAr ? 'مستعدون لخدمتك في مركز الإمارات للأعمال' : 'Ready to Assist You at Emirates Business Center'}
               </h2>
               <p className="text-sm text-teal-100 max-w-2xl leading-relaxed">
                 {isAr

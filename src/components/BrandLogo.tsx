@@ -22,7 +22,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       >
         <img
           src={essLogoTransparent}
-          alt="Emirates Secretarial Services & Karama Business Center"
+          alt="Emirates Secretarial Services & Karama Medical Fitness Center"
           className="h-9 sm:h-11 md:h-12 w-auto object-contain block max-w-full"
           loading="eager"
         />
@@ -37,7 +37,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         <div className="w-11 h-11 sm:w-12 sm:h-12 overflow-hidden relative rounded-xl flex items-center justify-center bg-white shadow-xs border border-slate-200/60 p-1">
           <img
             src={essLogoTransparent}
-            alt="ESS & KBC Emblem"
+            alt="Emirates Secretarial Services & Karama Medical Fitness Center Emblem"
             className="h-10 w-auto object-contain"
             loading="eager"
           />
@@ -52,7 +52,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       <div className={`inline-flex items-center ${className}`}>
         <img
           src={essLogoTransparent}
-          alt="Emirates Secretarial Services & Karama Business Center"
+          alt="Emirates Secretarial Services & Karama Medical Fitness Center"
           className="h-8 xs:h-9 sm:h-10 md:h-11 w-auto max-w-[135px] xs:max-w-[155px] sm:max-w-[190px] md:max-w-[230px] object-contain block transition-transform duration-200 hover:scale-[1.02]"
           loading="eager"
         />
@@ -65,7 +65,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     <div className={`inline-flex items-center ${className}`}>
       <img
         src={essLogoTransparent}
-        alt="Emirates Secretarial Services · Karama Business Center"
+        alt="Emirates Secretarial Services · Karama Medical Fitness Center"
         className="h-10 sm:h-12 md:h-13 lg:h-14 w-auto max-h-16 object-contain block transition-transform duration-200 hover:scale-[1.02]"
         loading="eager"
       />

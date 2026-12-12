@@ -166,7 +166,7 @@ export const Header: React.FC<HeaderProps> = ({
               handlePageClick('home');
             }}
             className="shrink-0 hover:opacity-95 transition-opacity py-0.5 flex items-center min-w-0"
-            title="Emirates Secretarial Services & Karama Business Center"
+            title="Emirates Secretarial Services & Karama Medical Fitness Center"
           >
             <div className="hidden md:block">
               <BrandLogo variant="full" />
@@ -226,7 +226,7 @@ export const Header: React.FC<HeaderProps> = ({
                   </div>
                   <div>
                     <div className="text-xs font-bold text-slate-900 group-hover:text-[#128B94]">
-                      {isAr ? 'عن مركز الكرامة (من نحن)' : 'About Karama Business Center'}
+                      {isAr ? 'عن مركز الكرامة الطبي (من نحن)' : 'About Karama Medical Fitness Center'}
                     </div>
                     <div className="text-[10px] text-slate-400">
                       {isAr ? 'تاريخ التأسيس والرسالة منذ 2013' : 'Our story, mission & foundation since 2013'}
@@ -797,7 +797,7 @@ export const Header: React.FC<HeaderProps> = ({
             >
               <div className="flex items-center gap-2.5">
                 <Info className="w-4 h-4 text-[#128B94]" />
-                <span>{isAr ? 'عن مركز الكرامة للأعمال (من نحن)' : 'About Karama Business Center'}</span>
+                <span>{isAr ? 'عن مركز الكرامة للياقة الطبية (من نحن)' : 'About Karama Medical Fitness Center'}</span>
               </div>
               <ArrowRight className="w-4 h-4 rtl:rotate-180 text-slate-400" />
             </button>

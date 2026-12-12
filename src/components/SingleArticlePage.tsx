@@ -471,7 +471,7 @@ export const SingleArticlePage: React.FC<SingleArticlePageProps> = ({
               />
               <div className="px-4 py-2.5 bg-slate-50 border-t border-slate-200 text-xs text-slate-500 flex justify-between items-center">
                 <span>{isAr ? post.featuredImageAltAr : post.featuredImageAltEn}</span>
-                <span className="font-semibold text-slate-700">Karama Business Center</span>
+                <span className="font-semibold text-slate-700">Emirates Business Center</span>
               </div>
             </div>
 
@@ -563,8 +563,8 @@ export const SingleArticlePage: React.FC<SingleArticlePageProps> = ({
               <div className="pt-2 border-t border-amber-200/70 text-[11px] text-amber-800 leading-relaxed">
                 <strong>{isAr ? 'تنويه الشفافية:' : 'Transparency Note:'}</strong>{' '}
                 {isAr
-                  ? 'مركز الكرامة للأعمال وإمارات سكرتاريال سيرفيسز ش.ذ.م.م مركز خاص مرخص لتقديم خدمات الطباعة وتخليص المعاملات الحكومية (آمر، تسهيل، اقتصادية دبي، الفحص الطبي سالم، إيجاري). الرسوم الحكومية الرسمية معفاة من ضريبة القيمة المضافة ومحددة بقرارات رسمية، في حين تخضع رسوم الطباعة لضريبة 5%. القرارات النهائية والاعتمادات السيادية تخضع حصرياً للسلطات الحكومية المختصة.'
-                  : 'Karama Business Center and Emirates Secretarial Services LLC operate as an authorized private government transaction typing and administrative center (Amer Lic. #772, Tasheel #4108, DET #902, DHA Salem KMFC, DLD Ejari). Statutory government fees are VAT-exempt and determined by federal/emirate decree. Document processing typing fees are subject to 5% UAE VAT. Sovereign approvals and visa issuance remain the exclusive discretion of the respective UAE authorities.'}
+                  ? 'مركز الإمارات للأعمال وإمارات سكرتاريال سيرفيسز ش.ذ.م.م مركز خاص مرخص لتقديم خدمات الطباعة وتخليص المعاملات الحكومية (آمر، تسهيل، اقتصادية دبي، الفحص الطبي سالم، إيجاري). الرسوم الحكومية الرسمية معفاة من ضريبة القيمة المضافة ومحددة بقرارات رسمية، في حين تخضع رسوم الطباعة لضريبة 5%. القرارات النهائية والاعتمادات السيادية تخضع حصرياً للسلطات الحكومية المختصة.'
+                  : 'Emirates Business Center and Emirates Secretarial Services LLC operate as an authorized private government transaction typing and administrative center (Amer Lic. #772, Tasheel #4108, DET #902, DHA Salem KMFC, DLD Ejari). Statutory government fees are VAT-exempt and determined by federal/emirate decree. Document processing typing fees are subject to 5% UAE VAT. Sovereign approvals and visa issuance remain the exclusive discretion of the respective UAE authorities.'}
               </div>
             </div>
 

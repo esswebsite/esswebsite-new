@@ -4,7 +4,7 @@ import { SERVICES, DEPARTMENTS } from '../data/departmentsData';
 export const CANONICAL_BASE = 'https://ess.ae';
 
 /**
- * Canonical URL slugs for all 14 authorized government departments at Karama Business Center
+ * Canonical URL slugs for all 14 authorized government departments at Emirates Secretarial Services
  */
 export const DEPARTMENT_CANONICAL_SLUGS: Record<string, string> = {
   amer: 'amer-center-karama',

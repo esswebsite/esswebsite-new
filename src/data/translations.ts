@@ -1,7 +1,7 @@
 export const TRANSLATIONS = {
   en: {
     brandName: 'Emirates Secretarial Services',
-    brandSubBrand: 'Karama Business Center (KBC)',
+    brandSubBrand: 'Emirates Business Center',
     brandSubtitle: 'Al Karama Medical Fitness Center · One Stop Government Transactions',
     brandTagline: '"One Stop Government Transaction" — Founded in 2013',
     
@@ -74,7 +74,7 @@ export const TRANSLATIONS = {
     // VIP & Mobile Section
     vipSectionTitle: 'The 2026 Executive Experience',
     vipSectionDesc: 'Redefining government hospitality. Choose between our flagship center, private VIP Majlis suites, or on-demand luxury mobile vans dispatched to your doorstep.',
-    flagshipTitle: 'Karama Business Center (Flagship Hub)',
+    flagshipTitle: 'Emirates Business Center (Flagship Hub)',
     flagshipDesc: 'Comprehensive government transactions center in Al Karama, Next to Karama Post Office, Dubai with medical fitness screening, biometric pods, and fast-track counters.',
     majlisTitle: 'Private VIP Executive Majlis',
     majlisDesc: 'Dedicated relationship officers, private private suites, authentic Emirati hospitality, and zero-wait processing for executives and investors.',
@@ -132,7 +132,7 @@ export const TRANSLATIONS = {
     bookingStep3: 'Date & Time',
     bookingStep4: 'Applicant Details',
     bookingConfirmation: 'Appointment Confirmed',
-    channelCenter: 'Karama Business Center (Next to Karama Post Office)',
+    channelCenter: 'Emirates Business Center (Next to Karama Post Office)',
     channelMajlis: 'VIP Majlis Executive Suite',
     channelVan: 'Doorstep Mobile Van (At Your Location)',
     applicantNameLabel: 'Full Legal Name (as per Passport)',
@@ -153,16 +153,16 @@ export const TRANSLATIONS = {
     faqDesc: 'Everything you need to know about Dubai government transactions, Golden Visas, corporate setups, and mobile services.',
 
     // Footer
-    footerDisclaimer: 'Emirates Secretarial Services LLC & Karama Business Center (KBC / KMFC, founded in 2013) is an authorized private center for government document clearing and medical fitness center in Dubai, UAE. Operating authorized desks for Amer (GDRFA License #772), Tasheel (MoHRE #4108), and DET (#902).',
+    footerDisclaimer: 'Emirates Secretarial Services LLC & Emirates Business Center (Emirates Business Center / KMFC, founded in 2013) is an authorized private center for government document clearing and medical fitness center in Dubai, UAE. Operating authorized desks for Amer (GDRFA License #772), Tasheel (MoHRE #4108), and DET (#902).',
     footerAddress: 'Al Karama, Next to Karama Post Office, Dubai, UAE',
     footerPhone: '+971 4 342 6666',
     footerEmail: 'info@ess.ae',
     footerHours: 'KMFC Medical: Daily 7:00 AM – 9:30 PM | Amer & Golden Visa: Mon–Sat 7:00 AM – 10:00 PM | Tasheel: Mon–Sun 8:00 AM – 10:00 PM | DED: Mon–Sat 8:00 AM – 10:00 PM (Closed on Sunday) | Atlas Attestation: Mon–Sat',
-    footerCopyright: '© 2026 Emirates Secretarial Services & Karama Business Center. All rights reserved. ess.ae · info@ess.ae'
+    footerCopyright: '© 2026 Emirates Secretarial Services & Emirates Business Center. All rights reserved. ess.ae · info@ess.ae'
   },
   ar: {
     brandName: 'الإمارات لخدمات رجال الأعمال',
-    brandSubBrand: 'مركز الكرامة للأعمال (KBC)',
+    brandSubBrand: 'مركز الإمارات للأعمال',
     brandSubtitle: 'مركز الكرامة للياقة الطبية · وجهة واحدة لكافة المعاملات الحكومية',
     brandTagline: '"وجهة واحدة لكافة المعاملات الحكومية" — تأسس عام 2013',
 
@@ -235,7 +235,7 @@ export const TRANSLATIONS = {
     // VIP & Mobile Section
     vipSectionTitle: 'التجربة التنفيذية لمعايير 2026',
     vipSectionDesc: 'نعيد تعريف ضيافة المعاملات الحكومية. اختر بين مركزنا الرئيسي، أجنحة مجلس كبار الشخصيات، أو الحافلة الفاخرة التي تصل إلى باب منزلك.',
-    flagshipTitle: 'مركز الكرامة للأعمال (المقر الرئيسي)',
+    flagshipTitle: 'مركز الإمارات للأعمال (المقر الرئيسي)',
     flagshipDesc: 'مركز شامل للمعاملات الحكومية في الكرامة، بجوار بريد الكرامة، دبي، مجهز بفحوصات اللياقة الطبية (سالم) وقاعات طباعة رقمية ومجلس كبار الشخصيات.',
     majlisTitle: 'مجلس كبار الشخصيات الخاص',
     majlisDesc: 'مدير علاقات مخصص، أجنحة خاصة، ضيافة إماراتية أصيلة، وإنجاز كامل المعاملات بدون أي انتظار.',
@@ -293,7 +293,7 @@ export const TRANSLATIONS = {
     bookingStep3: 'التاريخ والوقت',
     bookingStep4: 'بيانات مقدم الطلب',
     bookingConfirmation: 'تم تأكيد الموعد بنجاح',
-    channelCenter: 'مركز الكرامة للأعمال (بجوار بريد الكرامة)',
+    channelCenter: 'مركز الإمارات للأعمال (بجوار بريد الكرامة)',
     channelMajlis: 'مجلس كبار الشخصيات VIP',
     channelVan: 'الحافلة المتنقلة إلى موقعك',
     applicantNameLabel: 'الاسم الثلاثي (كما هو في جواز السفر)',
@@ -314,31 +314,31 @@ export const TRANSLATIONS = {
     faqDesc: 'كل ما تحتاج لمعرفته حول معاملات حكومة دبي، الإقامة الذهبية، الفحص الطبي في الكرامة، وتأسيس الشركات.',
 
     // Footer
-    footerDisclaimer: 'الإمارات لخدمات رجال الأعمال ش.ذ.م.م ومركز الكرامة للأعمال (تأسس عام 2013) هو مركز خاص مرخص لتخليص المعاملات الحكومية ومركز للياقة الطبية في دبي. يضم مكاتب معتمدة لآمر (ترخيص إقامة دبي #772)، وتسهيل (وزارة الموارد البشرية #4108)، واقتصادية دبي (#902).',
+    footerDisclaimer: 'الإمارات لخدمات رجال الأعمال ش.ذ.م.م ومركز الإمارات للأعمال (تأسس عام 2013) هو مركز خاص مرخص لتخليص المعاملات الحكومية ومركز للياقة الطبية في دبي. يضم مكاتب معتمدة لآمر (ترخيص إقامة دبي #772)، وتسهيل (وزارة الموارد البشرية #4108)، واقتصادية دبي (#902).',
     footerAddress: 'منطقة الكرامة، بجوار مكتب بريد الكرامة، دبي، الإمارات العربية المتحدة',
     footerPhone: '+971 4 342 6666',
     footerEmail: 'info@ess.ae',
     footerHours: 'فحص سالم الطبي (KMFC): يومياً 7:00 ص – 9:30 م | آمر والإقامة الذهبية: الإثنين–السبت 7:00 ص – 10:00 م | تسهيل: 8:00 ص – 10:00 م | اقتصادية دبي (DED): الإثنين–السبت 8:00 ص – 10:00 م (مغلق يوم الأحد) | أطلس للتصديقات: من الإثنين إلى السبت',
-    footerCopyright: '© 2026 الإمارات لخدمات رجال الأعمال ومركز الكرامة للأعمال (KBC). جميع الحقوق محفوظة. ess.ae · info@ess.ae'
+    footerCopyright: '© 2026 الإمارات لخدمات رجال الأعمال ومركز الإمارات للأعمال. جميع الحقوق محفوظة. ess.ae · info@ess.ae'
   }
 };
 
 export const FAQ_DATA = [
   {
-    questionEn: 'What is Karama Business Center & Emirates Secretarial Services (KBC)?',
-    questionAr: 'ما هو مركز الكرامة للأعمال والإمارات لخدمات رجال الأعمال (KBC)؟',
-    answerEn: 'Karama Business Center (Al Karama Medical Fitness Center / Emirates Secretarial Services, founded in 2013) is a premier accredited one-stop government transactions hub in Dubai, UAE. We bring together Amer (GDRFA), Tasheel & Tawjeeh (MoHRE), Dubai Health (DHA & Salem), Dubai Courts, and Dubai Economy & Tourism under one roof next to Karama Post Office.',
-    answerAr: 'مركز الكرامة للأعمال (مركز الكرامة للياقة الطبية / الإمارات لخدمات رجال الأعمال، تأسس عام 2013) هو وجهة حكومية وتجارية موحدة ومعتمدة في دبي. يجمع تحت سقف واحد خدمات آمر، وتسهيل وتوجيه، وصحة دبي (سالم)، ومحاكم دبي، واقتصادية دبي في موقع مميز بجوار بريد الكرامة.'
+    questionEn: 'What is Emirates Business Center & Emirates Secretarial Services (Emirates Business Center)?',
+    questionAr: 'ما هو مركز الإمارات للأعمال والإمارات لخدمات رجال الأعمال (Emirates Business Center)؟',
+    answerEn: 'Emirates Business Center (Al Karama Medical Fitness Center / Emirates Secretarial Services, founded in 2013) is a premier accredited one-stop government transactions hub in Dubai, UAE. We bring together Amer (GDRFA), Tasheel & Tawjeeh (MoHRE), Dubai Health (DHA & Salem), Dubai Courts, and Dubai Economy & Tourism under one roof next to Karama Post Office.',
+    answerAr: 'مركز الإمارات للأعمال (مركز الكرامة للياقة الطبية / الإمارات لخدمات رجال الأعمال، تأسس عام 2013) هو وجهة حكومية وتجارية موحدة ومعتمدة في دبي. يجمع تحت سقف واحد خدمات آمر، وتسهيل وتوجيه، وصحة دبي (سالم)، ومحاكم دبي، واقتصادية دبي في موقع مميز بجوار بريد الكرامة.'
   },
   {
-    questionEn: 'Where is Karama Business Center located and what are the contact numbers?',
-    questionAr: 'أين يقع مركز الكرامة للأعمال وما هي أرقام التواصل الرسمية؟',
+    questionEn: 'Where is Emirates Business Center located and what are the contact numbers?',
+    questionAr: 'أين يقع مركز الإمارات للأعمال وما هي أرقام التواصل الرسمية؟',
     answerEn: 'We are located in Al Karama, Next to Karama Post Office, Dubai, UAE. You can reach our direct telephone and WhatsApp desk at +971 4 342 6666, email us at info@ess.ae, or visit ess.ae.',
     answerAr: 'يقع مركزنا في منطقة الكرامة، بجوار بريد الكرامة مباشرة، دبي، الإمارات العربية المتحدة. يمكنكم التواصل معنا عبر الهاتف والواتساب الموحد: 04-342-6666 (+97143426666)، أو عبر البريد الإلكتروني info@ess.ae، وموقعنا الإلكتروني ess.ae.'
   },
   {
-    questionEn: 'What is the Unique Selling Proposition (USP) of Karama Business Center?',
-    questionAr: 'ما هي الميزة التنافسية الفريدة (USP) لمركز الكرامة للأعمال؟',
+    questionEn: 'What is the Unique Selling Proposition (USP) of Emirates Business Center?',
+    questionAr: 'ما هي الميزة التنافسية الفريدة (USP) لمركز الإمارات للأعمال؟',
     answerEn: 'Our USP lies in offering true "One Stop Government Transactions." Unlike single-entity service providers, we consolidate visas, labor contracts, medical fitness (Salem), notary public, company registration, and legal attestations in one convenient location, saving you valuable time, effort, and resources.',
     answerAr: 'تكمن ميزتنا التنافسية في تقديم "وجهة واحدة متكاملة لكافة المعاملات الحكومية". بدلاً من زيارة جهات متعددة والانتظار، نوفر التأشيرات، وعقود العمل، والفحص الطبي (سالم)، والكاتب العدل، ورخص وتأسيس الشركات، والتصديقات القانونية في مكان واحد وبأعلى سرعة ودقة.'
   },
@@ -349,14 +349,14 @@ export const FAQ_DATA = [
     answerAr: 'يوفر مركز الكرامة للياقة الطبية 3 باقات لفحص الإقامة: فائق السرعة (خلال ساعتين)، عاجل (خلال 6 ساعات)، واعتيادي (خلال 24 ساعة)، بالإضافة إلى بطاقات الصحة المهنية (OHC) للذكور والإناث وفحوصات الأشعة الرقمية.'
   },
   {
-    questionEn: 'What services are offered under Tasheel and Tawjeeh at KBC?',
+    questionEn: 'What services are offered under Tasheel and Tawjeeh at Emirates Business Center?',
     questionAr: 'ما هي الخدمات المقدمة عبر تسهيل وتوجيه في المركز؟',
     answerEn: 'We process all Ministry of Human Resources and Emiratisation (MoHRE) transactions including: Modify Contract, Apply Quota, Submit Contract, New Job Offer Letter, New Signature Card, Update Establishment, Travel Reports, and employer/worker legal awareness orientation.',
     answerAr: 'نقدم كافة معاملات وزارة الموارد البشرية والتوطين: تعديل عقود العمل، طلبات الكوتا، توثيق العقود، رسائل عروض العمل الجديدة، بطاقة التوقيع الإلكتروني، تحديث بيانات المنشأة، تقارير السفر، وتوجيه وتوعية العمال وأصحاب العمل.'
   },
   {
-    questionEn: 'Can I set up a new company in Dubai or renew my trade license at KBC?',
-    questionAr: 'هل يمكنني تأسيس شركة جديدة أو تجديد الرخصة التجارية في مركز الكرامة للأعمال؟',
+    questionEn: 'Can I set up a new company in Dubai or renew my trade license at Emirates Business Center?',
+    questionAr: 'هل يمكنني تأسيس شركة جديدة أو تجديد الرخصة التجارية في مركز الإمارات للأعمال؟',
     answerEn: 'Yes. In partnership with Dubai Economy and Tourism (DET / Invest in Dubai), we handle Trade Name Reservation & Renewal, Initial Approval, License Issuance & Printing, License Amendments, "To Whom It May Concern" certificates, local sponsorship, and complete business formation.',
     answerAr: 'نعم. بالتعاون مع دائرة الاقتصاد والسياحة (Invest in Dubai)، نقوم بحجز وتجديد الأسماء التجارية، إصدار الموافقات المبدئية، إصدار وطباعة وتعديل الرخص، شهادات لمن يهمه الأمر، خدمات الوكيل والراعي المحلي، وتأسيس الشركات في البر الرئيسي والمناطق الحرة.'
   }
@@ -364,8 +364,8 @@ export const FAQ_DATA = [
 
 export const COMPANY_PROFILE = {
   names: {
-    en: 'Emirates Secretarial Services & Karama Business Center',
-    ar: 'الإمارات لخدمات رجال الأعمال ومركز الكرامة للأعمال',
+    en: 'Emirates Secretarial Services & Emirates Business Center',
+    ar: 'الإمارات لخدمات رجال الأعمال ومركز الإمارات للأعمال',
     medicalEn: 'Al Karama Medical Fitness Center',
     medicalAr: 'مركز الكرامة للياقة الطبية',
     brandTagEn: 'One Stop Government Transaction',
@@ -398,8 +398,8 @@ export const COMPANY_PROFILE = {
       nameAr: 'السيد هاني إبراهيم حسن محمد',
       titleEn: 'Managing Director',
       titleAr: 'المدير التنفيذي',
-      messageEn: 'At Al Karama Medical Fitness Center (Karama Business Center), we believe in delivering exceptional service and creating a hassle-free experience for our valued clients. Our vision is to be the preferred choice for all government and business-related transactions by offering unparalleled convenience, expertise, and efficiency. I am proud to lead a team of professionals who are passionate about serving our community and contributing to the growth and success of Dubai. We continuously strive to innovate and improve our services to meet the evolving needs of our clients. Thank you for choosing Al Karama Medical Fitness Center. We look forward to serving you and being your trusted partner in achieving your goals.',
-      messageAr: 'في مركز الكرامة للياقة الطبية ومركز الكرامة للأعمال، نؤمن بتقديم خدمة استثنائية وخلق تجربة خالية من المتاعب لعملائنا الكرام. تتمثل رؤيتنا في أن نكون الخيار المفضل لكافة المعاملات الحكومية والتجارية عبر تقديم راحة لا مثيل لها وخبرة وكفاءة عالية. فخور بقيادة فريق من المهنيين الشغوفين بخدمة مجتمعنا والمساهمة في ازدهار ونجاح دبي. نسعى باستمرار للابتكار وتطوير خدماتنا لتلبية الاحتياجات المتنامية لعملائنا. شكراً لاختياركم مركز الكرامة، ونتطلع إلى خدمتكم وأن نكون شريككم الموثوق في تحقيق أهدافكم.'
+      messageEn: 'At Al Karama Medical Fitness Center (Emirates Business Center), we believe in delivering exceptional service and creating a hassle-free experience for our valued clients. Our vision is to be the preferred choice for all government and business-related transactions by offering unparalleled convenience, expertise, and efficiency. I am proud to lead a team of professionals who are passionate about serving our community and contributing to the growth and success of Dubai. We continuously strive to innovate and improve our services to meet the evolving needs of our clients. Thank you for choosing Al Karama Medical Fitness Center. We look forward to serving you and being your trusted partner in achieving your goals.',
+      messageAr: 'في مركز الكرامة للياقة الطبية ومركز الإمارات للأعمال، نؤمن بتقديم خدمة استثنائية وخلق تجربة خالية من المتاعب لعملائنا الكرام. تتمثل رؤيتنا في أن نكون الخيار المفضل لكافة المعاملات الحكومية والتجارية عبر تقديم راحة لا مثيل لها وخبرة وكفاءة عالية. فخور بقيادة فريق من المهنيين الشغوفين بخدمة مجتمعنا والمساهمة في ازدهار ونجاح دبي. نسعى باستمرار للابتكار وتطوير خدماتنا لتلبية الاحتياجات المتنامية لعملائنا. شكراً لاختياركم مركز الكرامة، ونتطلع إلى خدمتكم وأن نكون شريككم الموثوق في تحقيق أهدافكم.'
     },
     board: [
       {
@@ -460,8 +460,8 @@ export const COMPANY_PROFILE = {
     }
   ],
   mission: {
-    en: 'At Al Karama Medical Fitness Center (Karama Business Center), our mission is to provide a comprehensive, efficient, and customer-centric platform for all government and business-related services. We strive to deliver excellence by combining convenience, expertise, and innovation to meet the diverse needs of our clients.',
-    ar: 'في مركز الكرامة للياقة الطبية (مركز الكرامة للأعمال)، تتمثل مهمتنا في توفير منصة شاملة وفعالة ومتمحورة حول المتعامل لكافة الخدمات الحكومية والتجارية. نسعى جاهدين لتحقيق التميز عبر الجمع بين الراحة والخبرة والابتكار لتلبية الاحتياجات المتنوعة لعملائنا.'
+    en: 'At Al Karama Medical Fitness Center (Emirates Business Center), our mission is to provide a comprehensive, efficient, and customer-centric platform for all government and business-related services. We strive to deliver excellence by combining convenience, expertise, and innovation to meet the diverse needs of our clients.',
+    ar: 'في مركز الكرامة للياقة الطبية (مركز الإمارات للأعمال)، تتمثل مهمتنا في توفير منصة شاملة وفعالة ومتمحورة حول المتعامل لكافة الخدمات الحكومية والتجارية. نسعى جاهدين لتحقيق التميز عبر الجمع بين الراحة والخبرة والابتكار لتلبية الاحتياجات المتنوعة لعملائنا.'
   },
   vision: {
     en: 'Our vision is to become the leading hub for integrated government and business services in Dubai, recognized for our reliability, professionalism, and commitment to simplifying complex processes. We aim to set new standards in customer satisfaction and operational efficiency.',
@@ -503,8 +503,8 @@ export const COMPANY_PROFILE = {
       companyAr: 'مجموعة الهاشمي للاستثمارات',
       rating: 5,
       date: '2024',
-      quoteEn: 'Karama Business Center completed our entire company establishment, Golden Visas, and medical fitness in record time. Having Amer, Tasheel, and Dubai Health under one roof next to Karama Post Office saves immense time.',
-      quoteAr: 'أنجز مركز الكرامة للأعمال تأسيس شركتنا بالكامل والإقامات الذهبية والفحص الطبي في وقت قياسي. وجود آمر وتسهيل وصحة دبي تحت سقف واحد بجوار بريد الكرامة وفر علينا وقتاً كبيراً.'
+      quoteEn: 'Emirates Business Center completed our entire company establishment, Golden Visas, and medical fitness in record time. Having Amer, Tasheel, and Dubai Health under one roof next to Karama Post Office saves immense time.',
+      quoteAr: 'أنجز مركز الإمارات للأعمال تأسيس شركتنا بالكامل والإقامات الذهبية والفحص الطبي في وقت قياسي. وجود آمر وتسهيل وصحة دبي تحت سقف واحد بجوار بريد الكرامة وفر علينا وقتاً كبيراً.'
     },
     {
       clientEn: 'Elena Rostova',
@@ -523,7 +523,7 @@ export const COMPANY_PROFILE = {
       companyAr: 'مجموعة برايم للتجزئة',
       rating: 5,
       date: '2025',
-      quoteEn: 'We manage over 80 employee visas every year. Tasheel and Tawjeeh contracts, quota applications, and medical typing are processed seamlessly by KBC team without a single delay.',
+      quoteEn: 'We manage over 80 employee visas every year. Tasheel and Tawjeeh contracts, quota applications, and medical typing are processed seamlessly by Emirates Business Center team without a single delay.',
       quoteAr: 'ندير أكثر من 80 تأشيرة موظف سنوياً. عقود تسهيل وتوجيه وتعديل الكوتا والطباعة الطبية تنجز بدقة تامة وبلا أي تأخير من فريق مركز الكرامة.'
     },
     {

@@ -10,8 +10,8 @@ import { ServiceRichDetails } from './amerServicesExtendedData';
 const DET_GALLERY: GalleryImage[] = [
   {
     url: heroCenterImage,
-    titleEn: 'Authorized DET Commercial Licensing Hall at Karama Business Center',
-    titleAr: 'صالة تراخيص اقتصادية دبي المعتمدة في مركز الكرامة للأعمال',
+    titleEn: 'Authorized DET Commercial Licensing Hall at Emirates Business Center',
+    titleAr: 'صالة تراخيص اقتصادية دبي المعتمدة في مركز الإمارات للأعمال',
     captionEn: 'Direct Dubai Department of Economy & Tourism (DET / DED) service counters with instant trade name reservation and license voucher issuance.',
     captionAr: 'منصات خدمة مباشرة لدائرة الاقتصاد والسياحة بدبي لإصدار شهادات الأسماء التجارية وأذونات دفع التراخيص فوراً.',
   },
@@ -43,12 +43,12 @@ export const DET_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   // 1. COMMERCIAL TRADE LICENSE (NEW LLC & SOLE ESTABLISHMENT)
   // =========================================================================
   'det-commercial-license-new': {
-    detailedOverviewEn: `Obtaining a mainland Commercial Trade License in Dubai through the Dubai Department of Economy and Tourism (DET — formerly DED) is the foundational legal step for entrepreneurs, trading enterprises, retail chains, and global corporations seeking unrestricted access to the UAE local and international markets. At Karama Business Center (KBC), operating under Authorized DET Service Partner Code #902 and managed by Emirates Secretarial Services (ESS), we execute complete 100% foreign-owned Limited Liability Company (LLC) and Sole Establishment setups with zero bureaucratic delays.
+    detailedOverviewEn: `Obtaining a mainland Commercial Trade License in Dubai through the Dubai Department of Economy and Tourism (DET — formerly DED) is the foundational legal step for entrepreneurs, trading enterprises, retail chains, and global corporations seeking unrestricted access to the UAE local and international markets. At Emirates Business Center, operating under Authorized DET Service Partner Code #902 and managed by Emirates Secretarial Services (ESS), we execute complete 100% foreign-owned Limited Liability Company (LLC) and Sole Establishment setups with zero bureaucratic delays.
 
 Under UAE Federal Decree-Law No. 32 of 2021 on Commercial Companies, foreign investors are entitled to 100% ownership across more than 2,000 commercial and industrial activities without requiring an Emirati local sponsor. Our senior corporate formation consultants guide you through the official DET activity catalog (ISIC4 classification), ensuring that compatible trading lines—such as electronics, building materials, textiles, foodstuff trading, automotive parts, or e-commerce—are grouped under a single license to maximize operational scope while minimizing annual government renewal fees.
 
 Because our Al Karama complex integrates DET licensing desks, Dubai Municipality (Ejari) tenancy registration, MoHRE (Tasheel) company establishment file opening, GDRFA (Amer) immigration card issuance, and the Karama Medical Fitness Center (KMFC) under a single roof, you can transition from trade name reservation to investor Golden/Partner residency visa stamping in one coordinated workflow. Every DET payment voucher is generated directly from the official Invest in Dubai portal with 100% tariff transparency.`,
-    detailedOverviewAr: `يُعد استخراج الرخصة التجارية الرئيسية (Mainland Commercial License) من دائرة الاقتصاد والسياحة بدبي (DET / DED سابقاً) الخطوة القانونية الأساسية لرواد الأعمال، شركات التجارة العامة، سلاسل التجزئة، والشركات العالمية الراغبة في مزاولة أعمالها بحرية تامة داخل سوق دبي وفي جميع أنحاء دولة الإمارات وخارجها. ومن خلال مركز الكرامة للأعمال (KBC) المعتمد رسمياً برمز شريك رقم 902 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نُنجز تأسيس الشركات ذات المسؤولية المحدودة (LLC) والمؤسسات الفردية بنسبة تملك أجنبي 100% دون أي تعقيدات إدارية.
+    detailedOverviewAr: `يُعد استخراج الرخصة التجارية الرئيسية (Mainland Commercial License) من دائرة الاقتصاد والسياحة بدبي (DET / DED سابقاً) الخطوة القانونية الأساسية لرواد الأعمال، شركات التجارة العامة، سلاسل التجزئة، والشركات العالمية الراغبة في مزاولة أعمالها بحرية تامة داخل سوق دبي وفي جميع أنحاء دولة الإمارات وخارجها. ومن خلال مركز الإمارات للأعمال المعتمد رسمياً برمز شريك رقم 902 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نُنجز تأسيس الشركات ذات المسؤولية المحدودة (LLC) والمؤسسات الفردية بنسبة تملك أجنبي 100% دون أي تعقيدات إدارية.
 
 بموجب المرسوم بقانون اتحادي رقم (32) لسنة 2021 بشأن الشركات التجارية، يحق للمستثمرين الأجانب التملك الكامل بنسبة 100% لأكثر من 2,000 نشاط تجاري وصناعي دون الحاجة إلى شريك أو كفيل مواطن. يتولى مستشارو تأسيس الشركات لدينا مطابقة أنشطتكم التجارية بدقة وفق الدليل الرسمي للأنشطة الاقتصادية في دبي، مع دمج الأنشطة المتجانسة تحت رخصة واحدة لتوسيع نطاق أعمالكم وتقليل الرسوم السنوية.
 
@@ -116,8 +116,8 @@ Because our Al Karama complex integrates DET licensing desks, Dubai Municipality
       {
         questionEn: 'How are official DET Commercial Trade License fees determined?',
         questionAr: 'كيف يتم احتساب الرسوم الرسمية لإصدار رخصة تجارية من اقتصادية دبي؟',
-        answerEn: 'Official DET government fees for a commercial trade license depend on the specific commercial activities selected, trade name type (Arabic vs. foreign name), and market fees calculated against the commercial lease. At KBC, our DET specialists provide an official itemized DET payment voucher directly from the government system before settlement.',
-        answerAr: 'تُحدد الرسوم الحكومية الرسمية لإصدار رخصة تجارية بناءً على الأنشطة الاقتصادية المحددة، ونوع الاسم التجاري، ورسوم السوق المقررة على عقد الإيجار. ويوفر خبراؤنا في مركز الكرامة للأعمال إذن الدفع الحكومي المعتمد والمفصل مباشرة قبل السداد.',
+        answerEn: 'Official DET government fees for a commercial trade license depend on the specific commercial activities selected, trade name type (Arabic vs. foreign name), and market fees calculated against the commercial lease. At Emirates Business Center, our DET specialists provide an official itemized DET payment voucher directly from the government system before settlement.',
+        answerAr: 'تُحدد الرسوم الحكومية الرسمية لإصدار رخصة تجارية بناءً على الأنشطة الاقتصادية المحددة، ونوع الاسم التجاري، ورسوم السوق المقررة على عقد الإيجار. ويوفر خبراؤنا في مركز الإمارات للأعمال إذن الدفع الحكومي المعتمد والمفصل مباشرة قبل السداد.',
       },
       {
         questionEn: 'How many investor and employee visas can I get on a Commercial License?',
@@ -135,8 +135,8 @@ Because our Al Karama complex integrates DET licensing desks, Dubai Municipality
         companyAr: 'كراون جلف لتجارة قطع غيار السيارات ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Set up our 100% foreign-owned auto parts trading LLC at Karama Business Center. They handled DET trade name, MOA, Ejari, and MoHRE company file in 24 hours.',
-        commentAr: 'أسسنا شركتنا لتجارة قطع غيار السيارات بتملك 100% عبر مركز الكرامة للأعمال. أنجزوا الاسم التجاري وعقد التأسيس وإيجاري وملف العمل خلال 24 ساعة فقط.',
+        commentEn: 'Set up our 100% foreign-owned auto parts trading LLC at Emirates Business Center. They handled DET trade name, MOA, Ejari, and MoHRE company file in 24 hours.',
+        commentAr: 'أسسنا شركتنا لتجارة قطع غيار السيارات بتملك 100% عبر مركز الإمارات للأعمال. أنجزوا الاسم التجاري وعقد التأسيس وإيجاري وملف العمل خلال 24 ساعة فقط.',
       },
       {
         name: 'Noura Al-Shamsi',
@@ -162,12 +162,12 @@ Because our Al Karama complex integrates DET licensing desks, Dubai Municipality
   'det-instant-license': {
     detailedOverviewEn: `The DET Instant License (الرخصة الفورية) is Dubai's premier fast-track commercial formation program, engineered by the Dubai Department of Economy and Tourism to issue a fully operational mainland business license in under 15 minutes. Ideal for entrepreneurs, international startups, and digital commerce founders who want to launch operations immediately, the Instant License waives the requirement for a physical office lease (Ejari) and a notarized paper Memorandum of Association (MOA) during the entire first year of business.
 
-At Karama Business Center (KBC), our authorized DET counter executes Instant License applications in a single sitting. When we submit your Instant License through the official Invest in Dubai gateway, the system simultaneously generates four official government registrations: (1) Your DET Mainland Trade License with an electronic MOA, (2) Dubai Chamber of Commerce Membership Certificate, (3) GDRFA Dubai Immigration Establishment Card, and (4) MoHRE (Tasheel) Labour Establishment File with pre-allocated employee work permit quota.
+At Emirates Business Center, our authorized DET counter executes Instant License applications in a single sitting. When we submit your Instant License through the official Invest in Dubai gateway, the system simultaneously generates four official government registrations: (1) Your DET Mainland Trade License with an electronic MOA, (2) Dubai Chamber of Commerce Membership Certificate, (3) GDRFA Dubai Immigration Establishment Card, and (4) MoHRE (Tasheel) Labour Establishment File with pre-allocated employee work permit quota.
 
-This means you can walk into Karama Business Center in the morning, receive your active Dubai company trade license before finishing your coffee, immediately apply for your 2-year Investor Residency Visa at our adjacent Amer Desk, and proceed directly to our on-site Karama Medical Fitness Center (KMFC) for your residency medical test—all without renting a physical office in Year 1.`,
+This means you can walk into Emirates Business Center in the morning, receive your active Dubai company trade license before finishing your coffee, immediately apply for your 2-year Investor Residency Visa at our adjacent Amer Desk, and proceed directly to our on-site Karama Medical Fitness Center (KMFC) for your residency medical test—all without renting a physical office in Year 1.`,
     detailedOverviewAr: `تُعد الرخصة الفورية (DET Instant License) المبادرة الأسرع لتأسيس الأعمال في إمارة دبي، حيث صُممت من قِبل دائرة الاقتصاد والسياحة لإصدار رخصة تجارية أو مهنية فعالة خلال دقائق معدودة. وتعتبر الخيار الأمثل لرواد الأعمال والمستثمرين الراغبين في الانطلاق الفوري في السوق الإماراتي، حيث تُعفي المتعامل من شرط توفير عقد إيجار مكتب فعلي (إيجاري) وتصديق عقد التأسيس الورقي طوال السنة الأولى من عمر الشركة.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز إصدار الرخصة الفورية في جلسة واحدة عبر الربط المباشر مع بوابة "استثمر في دبي". وفور اعتماد الطلب، يصدر النظام تلقائياً 4 وثائق حكومية رسمية في آن واحد: (1) الرخصة التجارية مع عقد تأسيس إلكتروني، (2) شهادة عضوية غرفة تجارة دبي، (3) بطاقة المنشأة للإدارة العامة للإقامة وشؤون الأجانب (GDRFA)، و(4) ملف المنشأة لدى وزارة الموارد البشرية والتوطين (تسهيل) مع حصة تصاريح عمل فورية.
+في مركز الإمارات للأعمال، نُنجز إصدار الرخصة الفورية في جلسة واحدة عبر الربط المباشر مع بوابة "استثمر في دبي". وفور اعتماد الطلب، يصدر النظام تلقائياً 4 وثائق حكومية رسمية في آن واحد: (1) الرخصة التجارية مع عقد تأسيس إلكتروني، (2) شهادة عضوية غرفة تجارة دبي، (3) بطاقة المنشأة للإدارة العامة للإقامة وشؤون الأجانب (GDRFA)، و(4) ملف المنشأة لدى وزارة الموارد البشرية والتوطين (تسهيل) مع حصة تصاريح عمل فورية.
 
 يتيح لك هذا التكامل استلام رخصة شركتك فوراً، والتوجه مباشرة إلى قسم "آمر" المجاور في نفس المبنى لإصدار إقامة مستثمر، وإجراء الفحص الطبي في مركز الكرامة الطبي (KMFC) تحت سقف واحد دون الحاجة لاستئجار مكتب في العام الأول.`,
     legalFrameworkEn: `DET Smart Instant Licensing Initiative under Dubai Economic Agenda (D33) and Invest in Dubai Unified Commercial Registry Regulations.`,
@@ -252,8 +252,8 @@ This means you can walk into Karama Business Center in the morning, receive your
         companyAr: 'فانس للتجارة الرقمية ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Incredible speed. Walked into Karama Business Center at 9:30 AM and held my active Dubai LLC Instant License and GDRFA establishment card by 10:15 AM without needing an office lease.',
-        commentAr: 'سرعة مذهلة! دخلت مركز الكرامة للأعمال الساعة 9:30 صباحاً واستلمت رخصتي الفورية وبطاقة المنشأة الساعة 10:15 صباحاً دون الحاجة لعقد إيجار مكتب.',
+        commentEn: 'Incredible speed. Walked into Emirates Business Center at 9:30 AM and held my active Dubai LLC Instant License and GDRFA establishment card by 10:15 AM without needing an office lease.',
+        commentAr: 'سرعة مذهلة! دخلت مركز الإمارات للأعمال الساعة 9:30 صباحاً واستلمت رخصتي الفورية وبطاقة المنشأة الساعة 10:15 صباحاً دون الحاجة لعقد إيجار مكتب.',
       },
     ],
     targetKeywords: {
@@ -270,12 +270,12 @@ This means you can walk into Karama Business Center in the morning, receive your
 
 Instead of operating informally and risking DET commercial compliance fines for unlicensed social media trading, the E-Trader License legalizes your online brand in Dubai with low-cost official government registration. It requires zero physical office space and zero Ejari tenancy registration, linking directly to your residential Makani number in Dubai.
 
-At Karama Business Center (KBC), our DET specialists verify your residential eligibility, register your social media handles and website domains under your official trade name, and issue your E-Trader License within 60 minutes. Your license grants you official intellectual property protection for your brand name, eligibility to apply for commercial payment gateways (Stripe, Tabby, Tamara, Network International), and legal authorization to participate in Dubai pop-up markets and exhibitions.`,
+At Emirates Business Center, our DET specialists verify your residential eligibility, register your social media handles and website domains under your official trade name, and issue your E-Trader License within 60 minutes. Your license grants you official intellectual property protection for your brand name, eligibility to apply for commercial payment gateways (Stripe, Tabby, Tamara, Network International), and legal authorization to participate in Dubai pop-up markets and exhibitions.`,
     detailedOverviewAr: `تُعد رخصة تاجر إلكتروني (DED E-Trader License) الصادرة عن دائرة الاقتصاد والسياحة بدبي الحل الحكومي الرسمي المخصص لرواد الأعمال المنزليين، تجار منصات التواصل الاجتماعي (إنستغرام، تيك توك، سناب شات)، المستقلين (Freelancers)، وأصحاب المتاجر الإلكترونية على منصات أمازون ونون والمواقع الخاصة.
 
 بدلاً من العمل غير المرخص والتعرض لغرامات الرقابة التجارية، تمنحك رخصة تاجر إلكتروني غطاءً قانونياً رسمياً لعلامتك التجارية في دبي بتكلفة حكومية ميسرة، دون الحاجة لاستئجار مكتب أو تقديم عقد إيجاري، حيث تُربط الرخصة مباشرة برقم "مكاني" لمقر سكنك في دبي.
 
-في مركز الكرامة للأعمال (KBC)، يقوم خبراؤنا بتدقيق الأهلية، تسجيل حسابات التواصل الاجتماعي والنطاقات الإلكترونية باسمك التجاري، وإصدار رخصة تاجر إلكتروني خلال 60 دقيقة، مما يتيح لك فتح حساب بنكي تجاري وتفعيل بوابات الدفع الإلكتروني (تبي، تمارا، سترايب) والمشاركة القانونية في المعارض والبازارات.`,
+في مركز الإمارات للأعمال، يقوم خبراؤنا بتدقيق الأهلية، تسجيل حسابات التواصل الاجتماعي والنطاقات الإلكترونية باسمك التجاري، وإصدار رخصة تاجر إلكتروني خلال 60 دقيقة، مما يتيح لك فتح حساب بنكي تجاري وتفعيل بوابات الدفع الإلكتروني (تبي، تمارا، سترايب) والمشاركة القانونية في المعارض والبازارات.`,
     legalFrameworkEn: `DET E-Trader Regulatory Program under the Consumer Protection and Commercial Compliance Sector of the Dubai Department of Economy and Tourism.`,
     legalFrameworkAr: `برنامج "تاجر" لتنظيم التجارة الإلكترونية والأعمال المنزلية التابع لقطاع الرقابة التجارية وحماية المستهلك بدائرة الاقتصاد والسياحة بدبي.`,
     eligibilityEn: [
@@ -352,8 +352,8 @@ At Karama Business Center (KBC), our DET specialists verify your residential eli
         companyAr: 'أتيليه دخون وعود',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Got my DED E-Trader license in 40 minutes at Karama Business Center. Immediately activated Tabby and Stripe on my Instagram store!',
-        commentAr: 'استخرجت رخصة تاجر إلكتروني خلال 40 دقيقة في مركز الكرامة للأعمال، وفعلت بوابات الدفع تبي وسترايب لمتجري على إنستغرام في نفس اليوم!',
+        commentEn: 'Got my DED E-Trader license in 40 minutes at Emirates Business Center. Immediately activated Tabby and Stripe on my Instagram store!',
+        commentAr: 'استخرجت رخصة تاجر إلكتروني خلال 40 دقيقة في مركز الإمارات للأعمال، وفعلت بوابات الدفع تبي وسترايب لمتجري على إنستغرام في نفس اليوم!',
       },
     ],
     targetKeywords: {
@@ -368,12 +368,12 @@ At Karama Business Center (KBC), our DET specialists verify your residential eli
   'det-professional-license': {
     detailedOverviewEn: `A DET Professional License (رخصة مهنية) is the official Dubai mainland authorization for service-oriented businesses, consultancies, technical contractors, healthcare clinics, IT development firms, accounting practices, beauty salons, and artisan businesses. Unlike commercial trading licenses that focus on physical commodity distribution, a Professional License is granted based on the intellectual qualifications, professional expertise, and specialized skills of its owners.
 
-At Karama Business Center (KBC), we structure 100% foreign-owned Sole Proprietorships (المؤسسة الفردية) and Civil Works Companies (شركة أعمال مدنية) under the Dubai Department of Economy and Tourism. Where required by DET regulations for specific regulated professions, we also provide a certified Emirati Local Service Agent (LSA / وكيل خدمات محلي) on a fixed, low annual fee with an ironclad legal agreement confirming that the LSA holds 0% equity, 0% profit share, and zero management interference in your company.
+At Emirates Business Center, we structure 100% foreign-owned Sole Proprietorships (المؤسسة الفردية) and Civil Works Companies (شركة أعمال مدنية) under the Dubai Department of Economy and Tourism. Where required by DET regulations for specific regulated professions, we also provide a certified Emirati Local Service Agent (LSA / وكيل خدمات محلي) on a fixed, low annual fee with an ironclad legal agreement confirming that the LSA holds 0% equity, 0% profit share, and zero management interference in your company.
 
 Our corporate advisory desk handles the entire workflow: verifying professional academic credentials, securing any external technical NOCs (such as DHA for medical clinics, KHDA for training institutes, RERA for real estate consultancy, or Dubai Municipality for salons and restaurants), drafting the Civil Company partnership contract or LSA agreement, and issuing your full mainland license with investor and employee visa eligibility.`,
     detailedOverviewAr: `تُعد الرخصة المهنية (DET Professional License) الصادرة عن دائرة الاقتصاد والسياحة بدبي الترخيص الرسمي المخصص للشركات الخدمية، مكاتب الاستشارات الإدارية والهندسية، شركات البرمجيات وتقنية المعلومات، الصالونات ومراكز التجميل، المطاعم، وشركات الصيانة الفنية. وتتميز الرخصة المهنية بأنها تمنح المستثمرين الأجانب حق التملك الكامل بنسبة 100% لحصص الشركة وأرباحها وإدارتها.
 
-في مركز الكرامة للأعمال (KBC)، نقوم بتأسيس المؤسسات الفردية المهنية وشركات الأعمال المدنية (Civil Company) باحترافية عالية. وفي الأنشطة المهنية التي تتطلب تعيين "وكيل خدمات محلي" مواطن، نوفر وكيل خدمات إماراتي معتمد بموجب عقد قانوني موثق يضمن لك التملك الكامل بنسبة 100% للأصول والأرباح والإدارة، مع تقاضي وكيل الخدمات أتعاباً سنوية مقطوعة ومحددة مسبقاً دون أي تدخل في شؤون الشركة.
+في مركز الإمارات للأعمال، نقوم بتأسيس المؤسسات الفردية المهنية وشركات الأعمال المدنية (Civil Company) باحترافية عالية. وفي الأنشطة المهنية التي تتطلب تعيين "وكيل خدمات محلي" مواطن، نوفر وكيل خدمات إماراتي معتمد بموجب عقد قانوني موثق يضمن لك التملك الكامل بنسبة 100% للأصول والأرباح والإدارة، مع تقاضي وكيل الخدمات أتعاباً سنوية مقطوعة ومحددة مسبقاً دون أي تدخل في شؤون الشركة.
 
 يتولى فريقنا تنسيق كافة الموافقات الفنية الخارجية عند الحاجة (مثل هيئة المعرفة والتنمية البشرية KHDA لمعاهد التدريب، هيئة الصحة بدبي DHA للعيادات، أو بلدية دبي للصالونات والمطاعم)، وصولاً إلى إصدار الرخصة المهنية وفتح ملف الإقامة والعمل.`,
     legalFrameworkEn: `Dubai Law No. 13 of 2011 and UAE Civil Transactions Law (Federal Law No. 5 of 1985) governing Civil Works Companies and Sole Professional Establishments.`,
@@ -452,8 +452,8 @@ Our corporate advisory desk handles the entire workflow: verifying professional 
         companyAr: 'نورديك للاستشارات الإدارية والاستراتيجية',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'KBC handled our DET Management Consultancy Professional License with 100% foreign ownership. Clear pricing, fast processing, and seamless Investor Visa stamping.',
-        commentAr: 'أنجز مركز الكرامة للأعمال رخصتنا المهنية للاستشارات الإدارية بتملك أجنبي 100%. أسعار واضحة وإجراءات سريعة وتثبيت سلس لإقامة المستثمر.',
+        commentEn: 'Emirates Business Center handled our DET Management Consultancy Professional License with 100% foreign ownership. Clear pricing, fast processing, and seamless Investor Visa stamping.',
+        commentAr: 'أنجز مركز الإمارات للأعمال رخصتنا المهنية للاستشارات الإدارية بتملك أجنبي 100%. أسعار واضحة وإجراءات سريعة وتثبيت سلس لإقامة المستثمر.',
       },
     ],
     targetKeywords: {
@@ -470,12 +470,12 @@ Our corporate advisory desk handles the entire workflow: verifying professional 
 
 DET enforces strict statutory naming conventions: trade names must reflect the company's legal activity, must not violate public morals or religious sensibilities, must not contain geographic or governmental names without special cabinet decree, and must undergo bilingual phonetic matching in both Arabic and English. Furthermore, DET differentiates between standard Arabic trade names and Foreign/Non-Arabic/Numeric trade names (which carry an annual DET foreign name surcharge of AED 1,000 to AED 2,000).
 
-At Karama Business Center (KBC), our licensed DET typists run an instant live availability check against the unified UAE Economic Registry database before submitting your application—saving you from rejected applications and forfeited search fees. Within 30 minutes, we issue both your official DET Trade Name Reservation Certificate and Initial Approval Certificate so you can immediately sign your office lease (Ejari) and draft your MOA.`,
+At Emirates Business Center, our licensed DET typists run an instant live availability check against the unified UAE Economic Registry database before submitting your application—saving you from rejected applications and forfeited search fees. Within 30 minutes, we issue both your official DET Trade Name Reservation Certificate and Initial Approval Certificate so you can immediately sign your office lease (Ejari) and draft your MOA.`,
     detailedOverviewAr: `يُعد حجز الاسم التجاري وإصدار شهادة الموافقة المبدئية من دائرة الاقتصاد والسياحة بدبي (DET) الخطوة القانونية الأولى والإلزامية لتأسيس أي شركة أو فرع أو علامة تجارية في دبي. وتكفل شهادة حجز الاسم التجاري حماية اسم شركتك قانونياً لمدة 6 أشهر، مما يمنع أي جهة أخرى من تسجيل اسم مطابق أو مشابه.
 
 تُطبق اقتصادية دبي ضوابط دقيقة لاختيار الأسماء التجارية؛ إذ يجب أن يتوافق الاسم مع نوع النشاط الاقتصادي، وألا يخالف النظام العام أو يتضمن أسماء دول أو هيئات حكومية، مع ضرورة التطابق اللفظي (وليس الترجمة الحرفية) بين اللغتين العربية والإنجليزية. كما تختلف الرسوم الحكومية بين الأسماء العربية الأصيلة والأسماء الأجنبية أو الرقمية أو المعرّبة (التي تخضع لرسوم اسم أجنبي إضافية تتراوح بين 1,000 و2,000 درهم).
 
-في مركز الكرامة للأعمال (KBC)، يجري خبراؤنا فحصاً استباقياً فورياً في قاعدة بيانات السجل التجاري الموحد للتأكد من توفر الاسم وقبوله قبل التقديم، ونُصدر شهادة حجز الاسم التجاري والموافقة المبدئية خلال 30 دقيقة فقط لتمكينك من توقيع عقد الإيجار وعقد التأسيس فوراً.`,
+في مركز الإمارات للأعمال، يجري خبراؤنا فحصاً استباقياً فورياً في قاعدة بيانات السجل التجاري الموحد للتأكد من توفر الاسم وقبوله قبل التقديم، ونُصدر شهادة حجز الاسم التجاري والموافقة المبدئية خلال 30 دقيقة فقط لتمكينك من توقيع عقد الإيجار وعقد التأسيس فوراً.`,
     legalFrameworkEn: `DET Commercial Trade Name Nomenclature Guidelines and UAE Ministry of Economy Unified Commercial Registry Rules.`,
     legalFrameworkAr: `ضوابط ومعايير الأسماء التجارية الصادرة عن دائرة الاقتصاد والسياحة بدبي ولوائح السجل التجاري الموحد بوزارة الاقتصاد.`,
     eligibilityEn: [
@@ -543,8 +543,8 @@ At Karama Business Center (KBC), our licensed DET typists run an instant live av
         companyAr: 'زيتون وزعتر للضيافة ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Had three names rejected online before coming to KBC. Their DET officer adjusted the Arabic phrasing and got our trade name and initial approval approved in 20 minutes!',
-        commentAr: 'تم رفض 3 أسماء لي عبر الإنترنت قبل زيارتي لمركز الكرامة للأعمال. قام الموظف المختص بتعديل الصياغة اللغوية وحصلنا على الموافقة وشهادة الاسم خلال 20 دقيقة!',
+        commentEn: 'Had three names rejected online before coming to Emirates Business Center. Their DET officer adjusted the Arabic phrasing and got our trade name and initial approval approved in 20 minutes!',
+        commentAr: 'تم رفض 3 أسماء لي عبر الإنترنت قبل زيارتي لمركز الإمارات للأعمال. قام الموظف المختص بتعديل الصياغة اللغوية وحصلنا على الموافقة وشهادة الاسم خلال 20 دقيقة!',
       },
     ],
     targetKeywords: {
@@ -559,12 +559,12 @@ At Karama Business Center (KBC), our licensed DET typists run an instant live av
   'det-moa-lsa-signing': {
     detailedOverviewEn: `The Memorandum of Association (MOA / عقد التأسيس) is the supreme constitutional charter of any Limited Liability Company (LLC) or Civil Company in Dubai. It legally defines shareholding percentages, capital contributions, profit and loss distribution ratios, and—most critically—the statutory powers of the appointed General Manager (including authority to open and operate corporate bank accounts, sign checks, obtain credit facilities, and represent the company before UAE courts and ministries).
 
-At Karama Business Center (KBC), our bilingual corporate legal drafters prepare custom-tailored Memorandums of Association, Share Transfer Addendums (ملحق تعديل عقد تأسيس), and Local Service Agent (LSA) agreements in strict compliance with UAE Federal Decree-Law No. 32 of 2021. We also facilitate immediate Electronic MOA Signing (توقيع عقد التأسيس إلكترونياً) directly through the DET Invest in Dubai and Dubai Courts Digital Notary systems.
+At Emirates Business Center, our bilingual corporate legal drafters prepare custom-tailored Memorandums of Association, Share Transfer Addendums (ملحق تعديل عقد تأسيس), and Local Service Agent (LSA) agreements in strict compliance with UAE Federal Decree-Law No. 32 of 2021. We also facilitate immediate Electronic MOA Signing (توقيع عقد التأسيس إلكترونياً) directly through the DET Invest in Dubai and Dubai Courts Digital Notary systems.
 
 With electronic MOA authentication, shareholders do not need to queue at physical Notary Public halls; partners can review and digitally sign the bilingual contract from their smartphones using UAE Pass biometric verification—even if one or more partners are currently traveling outside the UAE.`,
     detailedOverviewAr: `يُعد عقد التأسيس (Memorandum of Association - MOA) الدستور القانوني الحاكم لأي شركة ذات مسؤولية محدودة (LLC) أو شركة أعمال مدنية في دبي، حيث يحدد بدقة حصص الشركاء في رأس المال، نسب توزيع الأرباح والخسائر، والأهم من ذلك: الصلاحيات الإدارية والمالية للمدير العام (بما يشمل صلاحيات فتح وإدارة الحسابات البنكية، التوقيع على الشيكات، الاقتراض، وتمثيل الشركة أمام المحاكم والوزارات).
 
-في مركز الكرامة للأعمال (KBC)، يتولى مستشارونا القانونيون صياغة عقود التأسيس الجديدة، ملاحق تعديل العقود والتنازل عن الحصص، وعقود وكيل الخدمات المحلي باللغتين العربية والإنجليزية وفق أحدث أحكام قانون الشركات التجارية الاتحادي. كما نوفر خدمة التوثيق والتوقيع الإلكتروني لعقد التأسيس مباشرة عبر بوابة اقتصادية دبي والكاتب العدل الرقمي لمحاكم دبي.
+في مركز الإمارات للأعمال، يتولى مستشارونا القانونيون صياغة عقود التأسيس الجديدة، ملاحق تعديل العقود والتنازل عن الحصص، وعقود وكيل الخدمات المحلي باللغتين العربية والإنجليزية وفق أحدث أحكام قانون الشركات التجارية الاتحادي. كما نوفر خدمة التوثيق والتوقيع الإلكتروني لعقد التأسيس مباشرة عبر بوابة اقتصادية دبي والكاتب العدل الرقمي لمحاكم دبي.
 
 بفضل التوقيع الإلكتروني عبر تطبيق الهوية الرقمية (UAE Pass)، يمكن لجميع الشركاء اعتماد وتوثيق عقد التأسيس عن بُعد من هواتفهم الذكية في دقائق معدودة دون الحاجة للحضور الشخصي أمام الكاتب العدل، حتى وإن كان أحد الشركاء خارج دولة الإمارات.`,
     legalFrameworkEn: `UAE Federal Decree-Law No. 32 of 2021 on Commercial Companies (Articles 71–104 governing LLC Memorandums of Association) and Dubai Courts Digital Notary Regulations.`,
@@ -615,8 +615,8 @@ With electronic MOA authentication, shareholders do not need to queue at physica
       {
         questionEn: 'Why did my UAE bank reject our standard electronic MOA when opening a corporate account?',
         questionAr: 'لماذا ترفض بعض البنوك عقد التأسيس الإلكتروني القياسي عند فتح حساب للشركة؟',
-        answerEn: 'Standard auto-generated electronic MOAs sometimes lack explicit banking power clauses (such as authority to open multi-currency accounts, request checkbooks, use online corporate banking, or sign indemnities). At KBC, our legal drafters specifically include bank-compliant management power clauses accepted by Emirates NBD, ADCB, FAB, Mashreq, and Wio Bank.',
-        answerAr: 'تفتقر بعض العقود الآلية المختصرة إلى النص الصريح على صلاحيات المدير البنكية التفصيلية (مثل فتح الحسابات بالعملات الأجنبية، إصدار دفاتر الشيكات، وتفعيل الخدمات المصرفية الإلكترونية). في مركز الكرامة للأعمال، نصيغ بنود الإدارة بما يتوافق تماماً مع متطلبات الإدارات القانونية في بنك الإمارات دبي الوطني، أبوظبي التجاري، أبوظبي الأول، المشرق، وبنك ويو (Wio).',
+        answerEn: 'Standard auto-generated electronic MOAs sometimes lack explicit banking power clauses (such as authority to open multi-currency accounts, request checkbooks, use online corporate banking, or sign indemnities). At Emirates Business Center, our legal drafters specifically include bank-compliant management power clauses accepted by Emirates NBD, ADCB, FAB, Mashreq, and Wio Bank.',
+        answerAr: 'تفتقر بعض العقود الآلية المختصرة إلى النص الصريح على صلاحيات المدير البنكية التفصيلية (مثل فتح الحسابات بالعملات الأجنبية، إصدار دفاتر الشيكات، وتفعيل الخدمات المصرفية الإلكترونية). في مركز الإمارات للأعمال، نصيغ بنود الإدارة بما يتوافق تماماً مع متطلبات الإدارات القانونية في بنك الإمارات دبي الوطني، أبوظبي التجاري، أبوظبي الأول، المشرق، وبنك ويو (Wio).',
       },
       {
         questionEn: 'Can a partner sign the DET MOA if they are outside the UAE?',
@@ -650,14 +650,14 @@ With electronic MOA authentication, shareholders do not need to queue at physica
   'det-license-amendment-partner-activity': {
     detailedOverviewEn: `As your business evolves in Dubai, your official DET Trade License must accurately reflect your current corporate structure, management leadership, and commercial scope. Operating an additional activity not listed on your license, or failing to update a change in general manager or shareholding structure, exposes the company to steep DET inspection fines and frozen corporate bank accounts.
 
-At Karama Business Center (KBC), our authorized DET corporate desk processes all categories of Mainland License Amendments (تعديل الرخصة التجارية):
+At Emirates Business Center, our authorized DET corporate desk processes all categories of Mainland License Amendments (تعديل الرخصة التجارية):
 1. **Adding or Removing Business Activities**: Expanding your existing license with new trading, e-commerce, or consultancy lines from the DET catalog.
 2. **Partner Addition, Withdrawal & Share Transfer**: Converting a multi-partner LLC into a One-Person LLC, removing a legacy 51% local sponsor to achieve 100% foreign ownership, or onboarding new investors.
 3. **General Manager Appointment or Change**: Updating the authorized signatory on the license and MOA so the new director can immediately manage bank accounts and sign MoHRE/GDRFA portals.
 4. **Trade Name Change, Capital Amendment & Address Relocation**: Moving your company to a new Ejari office or rebranding your corporate trade name.`,
     detailedOverviewAr: `مع نمو وتوسع أعمال شركتك في دبي، يتعين تحديث بيانات الرخصة التجارية لدى دائرة الاقتصاد والسياحة (DET) لتعكس بدقة هيكل الملكية الحالي، الإدارة التنفيذية، والأنشطة الفعلية الممارسة. إن ممارسة نشاط إضافي غير مدرج في الرخصة أو عدم تحديث بيانات المدير العام قد يعرض المنشأة لمخالفات الرقابة التجارية أو تجميد الحساب البنكي للشركة.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز كافة معاملات تعديل الرخص التجارية والمهنية في دبي بسرعة فائقة:
+في مركز الإمارات للأعمال، نُنجز كافة معاملات تعديل الرخص التجارية والمهنية في دبي بسرعة فائقة:
 1. **إضافة أو حذف الأنشطة التجارية**: توسيع نطاق رخصتك الحالية بإضافة أنشطة تجارية أو مهنية أو تجارة إلكترونية جديدة.
 2. **إدخال أو إخراج شريك والتنازل عن الحصص**: تحويل الشركة إلى تملك أجنبي كامل بنسبة 100% عبر تنازل الشريك المحلي، أو ضم مستثمرين جدد وتعديل الحصص.
 3. **تغيير المدير العام وتحديث الصلاحيات**: تعديل اسم المدير المسؤول في الرخصة وعقد التأسيس لاعتماد التوقيع البنكي وإدارة ملفات الإقامة والعمل.
@@ -738,8 +738,8 @@ At Karama Business Center (KBC), our authorized DET corporate desk processes all
         companyAr: 'سينوتيك لمواد البناء ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Converted our 2018 LLC to 100% foreign ownership and added e-commerce activity at Karama Business Center. Everything was done digitally and our MoHRE/Amer cards were updated together.',
-        commentAr: 'قمنا بتحويل شركتنا المؤسسة منذ 2018 إلى تملك أجنبي 100% مع إضافة نشاط التجارة الإلكترونية في مركز الكرامة للأعمال، وتم تحديث بطاقات المنشأة في آمر وتسهيل في نفس الزيارة.',
+        commentEn: 'Converted our 2018 LLC to 100% foreign ownership and added e-commerce activity at Emirates Business Center. Everything was done digitally and our MoHRE/Amer cards were updated together.',
+        commentAr: 'قمنا بتحويل شركتنا المؤسسة منذ 2018 إلى تملك أجنبي 100% مع إضافة نشاط التجارة الإلكترونية في مركز الإمارات للأعمال، وتم تحديث بطاقات المنشأة في آمر وتسهيل في نفس الزيارة.',
       },
     ],
     targetKeywords: {
@@ -754,12 +754,12 @@ At Karama Business Center (KBC), our authorized DET corporate desk processes all
   'det-license-renewal-ejari': {
     detailedOverviewEn: `Timely annual renewal of your Dubai Mainland Trade License (تجديد الرخصة التجارية) is essential to keep your corporate bank accounts active, preserve your MoHRE employee visa quota, and avoid DET late renewal penalties (AED 200 per month) as well as GDRFA establishment card blocks.
 
-At Karama Business Center (KBC), we offer a 30-minute express Trade License Renewal service. Because a valid commercial Ejari tenancy contract (with at least 1 to 3 months remaining validity) is the primary prerequisite for DET license renewal, our co-located Dubai Municipality / Real Estate Ejari desk audits and registers your commercial lease renewal on the spot before generating your official DET renewal payment voucher.
+At Emirates Business Center, we offer a 30-minute express Trade License Renewal service. Because a valid commercial Ejari tenancy contract (with at least 1 to 3 months remaining validity) is the primary prerequisite for DET license renewal, our co-located Dubai Municipality / Real Estate Ejari desk audits and registers your commercial lease renewal on the spot before generating your official DET renewal payment voucher.
 
 Furthermore, if your company is eligible for DET commercial fee reductions, installment plans through participating UAE banks, or fine waiver petitions for long-expired licenses, our senior DET liaison officers submit the formal reduction request to minimize your renewal outlay. Once the DET voucher is settled, we also renew your Dubai Chamber of Commerce membership and sync your new license expiry date with both MoHRE (Tasheel) and GDRFA (Amer) so your company's visa systems never experience a single hour of downtime.`,
     detailedOverviewAr: `يُعد التجديد السنوي للرخصة التجارية في موعدها خطوة حيوية لضمان استمرارية الحسابات المصرفية للشركة، والحفاظ على صلاحية ملف العمل (تسهيل) وبطاقة المنشأة (آمر)، وتجنب غرامات التأخير الشهرية لاقتصادية دبي.
 
-في مركز الكرامة للأعمال (KBC)، نقدم خدمة التجديد السريع للرخص التجارية والمهنية خلال 30 دقيقة فقط. ونظراً لأن وجود عقد إيجار تجاري موثق وساري المفعول (إيجاري) هو الشرط الأساسي للتجديد، يتولى مكتب "إيجاري" المدمج في مركزنا توثيق وتجديد عقد إيجار مكتبك أو محلك التجاري فوراً، ثم إصدار إذن دفع تجديد الرخصة مباشرة.
+في مركز الإمارات للأعمال، نقدم خدمة التجديد السريع للرخص التجارية والمهنية خلال 30 دقيقة فقط. ونظراً لأن وجود عقد إيجار تجاري موثق وساري المفعول (إيجاري) هو الشرط الأساسي للتجديد، يتولى مكتب "إيجاري" المدمج في مركزنا توثيق وتجديد عقد إيجار مكتبك أو محلك التجاري فوراً، ثم إصدار إذن دفع تجديد الرخصة مباشرة.
 
 كما نساعد أصحاب الرخص المنتهية منذ فترات طويلة في تقديم طلبات تخفيض الغرامات المتراكمة، أو الاستفادة من خطط تقسيط رسوم الرخصة عبر البنوك الإماراتية المعتمدة. وفور صدور الرخصة المجددة، نقوم بتجديد شهادة عضوية غرفة تجارة دبي وتحديث تاريخ انتهاء الرخصة تلقائياً في أنظمة وزارة الموارد البشرية وإقامة دبي لضمان عدم توقف معاملات موظفيك.`,
     legalFrameworkEn: `Dubai Law No. 13 of 2011 and DET Annual Commercial Licensing Renewal & Market Fee Regulations.`,
@@ -808,10 +808,10 @@ Furthermore, if your company is eligible for DET commercial fee reductions, inst
     ],
     faqs: [
       {
-        questionEn: 'Can I renew my DET Trade License via SMS, and why should I use KBC?',
-        questionAr: 'كيف يتم تجديد الرخصة التجارية، وما ميزة التجديد عبر مركز الكرامة للأعمال؟',
-        answerEn: 'While simple licenses can trigger an auto-renewal voucher by texting the license number to 6969, many renewals fail due to unlinked Ejari contracts, expired Civil Defense certificates, unupdated Ultimate Beneficial Owner (UBO / المستفيد الحقيقي) declarations, or expired partner passports. At KBC, we resolve all system blocks, file your mandatory UBO registry update, renew your Ejari, and sync your renewed license with Tasheel and Amer in one step.',
-        answerAr: 'رغم توفر التجديد الآلي، إلا أن العديد من الرخص تواجه إيقافاً بسبب عدم ربط عقد إيجاري الجديد، أو انتهاء شهادة الدفاع المدني، أو عدم تحديث سجل المستفيد الحقيقي (UBO)، أو انتهاء جوازات الشركاء. في مركز الكرامة للأعمال، نقوم برفع كافة القيود، تسجيل بيانات المستفيد الحقيقي، توثيق إيجاري، وتحديث الرخصة في أنظمة تسهيل وآمر في خطوة واحدة.',
+        questionEn: 'Can I renew my DET Trade License via SMS, and why should I use Emirates Business Center?',
+        questionAr: 'كيف يتم تجديد الرخصة التجارية، وما ميزة التجديد عبر مركز الإمارات للأعمال؟',
+        answerEn: 'While simple licenses can trigger an auto-renewal voucher by texting the license number to 6969, many renewals fail due to unlinked Ejari contracts, expired Civil Defense certificates, unupdated Ultimate Beneficial Owner (UBO / المستفيد الحقيقي) declarations, or expired partner passports. At Emirates Business Center, we resolve all system blocks, file your mandatory UBO registry update, renew your Ejari, and sync your renewed license with Tasheel and Amer in one step.',
+        answerAr: 'رغم توفر التجديد الآلي، إلا أن العديد من الرخص تواجه إيقافاً بسبب عدم ربط عقد إيجاري الجديد، أو انتهاء شهادة الدفاع المدني، أو عدم تحديث سجل المستفيد الحقيقي (UBO)، أو انتهاء جوازات الشركاء. في مركز الإمارات للأعمال، نقوم برفع كافة القيود، تسجيل بيانات المستفيد الحقيقي، توثيق إيجاري، وتحديث الرخصة في أنظمة تسهيل وآمر في خطوة واحدة.',
       },
       {
         questionEn: 'How can I get a discount or fine reduction on an expired Dubai Trade License?',
@@ -845,14 +845,14 @@ Furthermore, if your company is eligible for DET commercial fee reductions, inst
   'det-commercial-permits-mulin': {
     detailedOverviewEn: `Running seasonal discount sales, promotional raffle draws, clearance campaigns, exhibition kiosks, or outdoor/digital commercial advertisements in Dubai requires an official Commercial Permit from the Dubai Department of Economy and Tourism through the unified **Mu'lin (مُعلن)** and DET Commercial Permits platform. Displaying "Sale / Discount" signs in a retail store or advertising promotional offers on social media without an active DET permit carries immediate commercial compliance fines starting from AED 5,000 to AED 10,000.
 
-At Karama Business Center (KBC), our commercial permits desk secures rapid same-day approvals for all DET marketing and retail operations:
+At Emirates Business Center, our commercial permits desk secures rapid same-day approvals for all DET marketing and retail operations:
 - **Promotional & Discount Sale Permits (تصاريح التنزيلات والعروض الترويجية)**: Authorizing 25% to 90% retail discounts, Buy-One-Get-One offers, and Dubai Shopping Festival (DSF) / Dubai Summer Surprises (DSS) campaigns.
 - **Mu'lin Advertising & Signage Permits (تصاريح الإعلانات واللوحات التجارية)**: Approving indoor/outdoor store signboards, vehicle branding NOCs, promotional flyers, and digital billboard artwork.
 - **Kiosk, Pop-Up Stand & Exhibition Permits**: Authorizing temporary retail stands inside Dubai malls, trade shows, and seasonal events.
 - **Extended Operating Hours & 24/7 Permits**: Official DET authorization for restaurants, supermarkets, and pharmacies to operate past midnight or 24 hours.`,
     detailedOverviewAr: `يتطلب تنظيم حملات التنزيلات الموسمية، العروض الترويجية، السحوبات على الجوائز، منصات البيع المؤقتة (Kiosks)، أو اللوحات الإعلانية في إمارة دبي استخراج تصريح تجاري رسمي مسبق من دائرة الاقتصاد والسياحة عبر منصة **"مُعلن" (Mu'lin)** ونظام التصاريح التجارية. إن وضع ملصقات "تنزيلات" أو الإعلان عن عروض ترويجية دون تصريح ساري المفعول يعرض المنشأة لمخالفات فورية تبدأ من 5,000 إلى 10,000 درهم.
 
-في مركز الكرامة للأعمال (KBC)، نُصدر كافة التصاريح التجارية والتسويقية في نفس اليوم:
+في مركز الإمارات للأعمال، نُصدر كافة التصاريح التجارية والتسويقية في نفس اليوم:
 - **تصاريح التنزيلات والتصفيات والعروض الترويجية**: اعتماد نسب الخصم (من 25% حتى 90%)، عروض الهدايا المجانية، والمشاركة في مهرجان دبي للتسوق ومفاجآت صيف دبي.
 - **تصاريح الإعلانات واللوحات عبر منصة "مُعلن"**: ترخيص اللوحات التجارية للمحلات، إعلانات المركبات، المطبوعات الإعلانية، والحملات التسويقية.
 - **تصاريح الأكشاك (Kiosks) والمعارض المؤقتة**: ترخيص منصات العرض والبيع داخل المراكز التجارية والفعاليات في دبي.
@@ -918,8 +918,8 @@ At Karama Business Center (KBC), our commercial permits desk secures rapid same-
         companyAr: 'لوكس مودا للأزياء ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'KBC gets all our seasonal sale permits and mall kiosk approvals done within hours. Their team always checks our Arabic artwork so it never gets rejected.',
-        commentAr: 'ينجز مركز الكرامة للأعمال كافة تصاريح التنزيلات الموسمية وتصاريح الأكشاك في المولات خلال ساعات، مع مراجعة دقيقة للتصاميم العربية لضمان القبول من المرة الأولى.',
+        commentEn: 'Emirates Business Center gets all our seasonal sale permits and mall kiosk approvals done within hours. Their team always checks our Arabic artwork so it never gets rejected.',
+        commentAr: 'ينجز مركز الإمارات للأعمال كافة تصاريح التنزيلات الموسمية وتصاريح الأكشاك في المولات خلال ساعات، مع مراجعة دقيقة للتصاميم العربية لضمان القبول من المرة الأولى.',
       },
     ],
     targetKeywords: {
@@ -934,14 +934,14 @@ At Karama Business Center (KBC), our commercial permits desk secures rapid same-
   'det-license-cancellation-liquidation': {
     detailedOverviewEn: `When winding down a business in Dubai, simply letting your trade license expire is a costly mistake: an uncancelled DET license continues to accrue annual license renewal fees, AED 200 monthly late penalties, Dubai Chamber dues, MoHRE establishment fines, and Federal Tax Authority (FTA) corporate tax filing penalties. To permanently extinguish all legal and financial liabilities of shareholders and managers, a formal **DET Trade License Cancellation (إلغاء الرخصة التجارية)** must be completed.
 
-At Karama Business Center (KBC), we manage both tracks of official company deregistration:
+At Emirates Business Center, we manage both tracks of official company deregistration:
 1. **Single-Stage Cancellation (Sole Establishments & E-Trader)**: Immediate electronic cancellation after clearing visas, MoHRE company file, DEWA, and Ejari.
 2. **Two-Stage Company Liquidation (LLCs & Civil Companies)**: Drafting the notarized Partners' Liquidation Resolution, appointing a licensed UAE Auditor/Liquidator, publishing the mandatory 45-day liquidation notice in two daily local newspapers (Arabic and English), obtaining clearances from MoHRE (Tasheel), GDRFA (Amer), Dubai Customs, DEWA, and FTA, and issuing the Final DET License Deregistration Certificate.
 
-Because KBC houses Amer, Tasheel, Ejari, and Notary services in the same building, we cancel all employee and partner visas, close your MoHRE labor file, cancel your GDRFA establishment card, and finalize your DET license liquidation under one roof.`,
+Because Emirates Business Center houses Amer, Tasheel, Ejari, and Notary services in the same building, we cancel all employee and partner visas, close your MoHRE labor file, cancel your GDRFA establishment card, and finalize your DET license liquidation under one roof.`,
     detailedOverviewAr: `عند اتخاذ قرار إغلاق النشاط التجاري في دبي، فإن ترك الرخصة التجارية تنتهي دون إلغاء رسمي يُعد خطأً مكلفاً للغاية؛ إذ تستمر الرخصة غير الملغاة في مراكمة رسوم التجديد السنوية، غرامات التأخير الشهرية، رسوم الغرفة، وغرامات ملف العمل والضرائب. ولإبراء ذمة الملاك والشركاء والمديرين بشكل نهائي وقانوني، يجب إتمام إجراءات **إلغاء الرخصة التجارية وتصفية الشركة** رسمياً لدى دائرة الاقتصاد والسياحة.
 
-في مركز الكرامة للأعمال (KBC)، نتولى إدارة مساري الإلغاء القانوني بالكامل:
+في مركز الإمارات للأعمال، نتولى إدارة مساري الإلغاء القانوني بالكامل:
 1. **الإلغاء الفوري (للمؤسسات الفردية ورخص تاجر إلكتروني)**: إلغاء الرخصة في مرحلة واحدة فور إلغاء الإقامات وإغلاق ملف وزارة العمل وإيجاري.
 2. **تصفية الشركات على مرحلتين (للشركات ذات المسؤولية المحدودة LLC والأعمال المدنية)**: صياغة وتوثيق قرار الشركاء بالتصفية وتعيين مصفٍ قانوني معتمد، نشر إعلان التصفية الإلزامي في صحيفتين محليتين باللغتين العربية والإنجليزية، استخراج براءات الذمة من وزارة الموارد البشرية (تسهيل)، إقامة دبي (آمر)، جمارك دبي، وهيئة كهرباء ومياه دبي، وصولاً إلى إصدار شهادة شطب وإلغاء الرخصة النهائية.
 

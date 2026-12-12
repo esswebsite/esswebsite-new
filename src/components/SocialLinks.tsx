@@ -22,28 +22,28 @@ export const TikTokIcon: React.FC<{ className?: string }> = ({ className = 'w-4 
 export const SOCIAL_ITEMS = [
   {
     name: 'Instagram',
-    handle: '@karamacenter.ae',
+    handle: '@karamamedicalfitnesscenter',
     url: OFFICIAL_SOCIAL_LINKS.instagram,
     color: 'hover:text-pink-500 hover:border-pink-500/40 hover:bg-pink-50/10',
     icon: Instagram,
   },
   {
     name: 'Facebook',
-    handle: 'karamabusiness.ae',
+    handle: 'KaramaMedicalFitnessCenter',
     url: OFFICIAL_SOCIAL_LINKS.facebook,
     color: 'hover:text-blue-500 hover:border-blue-500/40 hover:bg-blue-50/10',
     icon: Facebook,
   },
   {
     name: 'LinkedIn',
-    handle: 'karamacenter-ae',
+    handle: 'karamamedicalfitnesscenter',
     url: OFFICIAL_SOCIAL_LINKS.linkedin,
     color: 'hover:text-sky-500 hover:border-sky-500/40 hover:bg-sky-50/10',
     icon: Linkedin,
   },
   {
     name: 'TikTok',
-    handle: '@karamabusinesscenter',
+    handle: '@karamamedicalcenter.kmfc',
     url: OFFICIAL_SOCIAL_LINKS.tiktok,
     color: 'hover:text-neutral-100 hover:border-neutral-400 hover:bg-neutral-800/40',
     icon: TikTokIcon,

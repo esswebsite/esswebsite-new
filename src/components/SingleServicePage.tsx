@@ -89,7 +89,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
     const metaDesc = isAr
       ? (isAmer
           ? `معاملة ${currentService.titleAr} في دبي عبر مركز آمر الكرامة بترخيص #772 وإشراف إقامة دبي. تدقيق استباقي للمستندات وإنجاز خلال ${currentService.processingTimeAr}.`
-          : `إنجاز ${currentService.titleAr} في دبي عبر مركز الكرامة للفحص الطبي واللياقة (KMFC) ومركز الكرامة للأعمال. تدقيق فوري وإنجاز خلال ${currentService.processingTimeAr}.`)
+          : `إنجاز ${currentService.titleAr} في دبي عبر مركز الكرامة للفحص الطبي واللياقة (KMFC) ومركز الإمارات للأعمال. تدقيق فوري وإنجاز خلال ${currentService.processingTimeAr}.`)
       : routeSeo.description;
 
     document.title = pageTitle;
@@ -142,9 +142,9 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
             'Karama Medical Center',
             'Karama Medical Fitness Express service Center - KMFC',
             'KMFC',
-            'Karama Business Center',
-            'KBC',
-            'Karama Business Center Dubai',
+            'Emirates Business Center',
+            'Emirates Business Center',
+            'Emirates Business Center Dubai',
             'Emirates Secretarial Services',
             'ESS',
           ],
@@ -287,7 +287,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                   </span>
 
                   <span className="text-xs font-semibold text-teal-100 bg-teal-900/40 px-2.5 py-1 rounded border border-teal-300/30">
-                    {isAr ? 'مركز الكرامة للأعمال (KBC)' : 'Karama Business Center (KBC)'}
+                    {isAr ? 'مركز الإمارات للأعمال' : 'Emirates Business Center'}
                   </span>
 
                   <span className="text-xs font-semibold text-teal-100 bg-teal-900/40 px-2.5 py-1 rounded border border-teal-300/30">
@@ -316,8 +316,8 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                       ? 'خدمات آمر الحكومية الرسمية بترخيص #772 · متكامل مع مركز الكرامة للفحص الطبي واللياقة (KMFC)'
                       : 'Official Amer Center (#772) Immigration Services · Integrated with Karama Medical and Fitness Center')
                   : (isAr
-                      ? 'خدمات معتمدة في مركز الكرامة للفحص الطبي واللياقة (KMFC) ومركز الكرامة للأعمال'
-                      : 'Authorized Processing at Karama Medical and Fitness Center · Karama Business Center')}
+                      ? 'خدمات معتمدة في مركز الكرامة للفحص الطبي واللياقة (KMFC) ومركز الإمارات للأعمال'
+                      : 'Authorized Processing at Karama Medical and Fitness Center · Emirates Business Center')}
               </p>
 
               <p className="mt-4 text-base sm:text-lg text-teal-50 leading-relaxed font-normal">
@@ -364,7 +364,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
               <div className="space-y-2.5">
                 <a
                   href={getWhatsAppUrl(
-                    `Hello, I would like to inquire about ${currentService.titleEn} (ID: ${currentService.id}) at Karama Business Center`
+                    `Hello, I would like to inquire about ${currentService.titleEn} (ID: ${currentService.id}) at Emirates Business Center`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -412,8 +412,8 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E2528] tracking-tight">
                   {isAr
-                    ? `دليل الإجراءات الشامل لـ ${currentService.titleAr} في مركز الكرامة للأعمال`
-                    : `Comprehensive Overview of ${currentService.titleEn} at Karama Business Center`}
+                    ? `دليل الإجراءات الشامل لـ ${currentService.titleAr} في مركز الإمارات للأعمال`
+                    : `Comprehensive Overview of ${currentService.titleEn} at Emirates Business Center`}
                 </h2>
               </div>
 
@@ -485,7 +485,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-500">{isAr ? 'المركز المعتمد:' : 'Center Hub:'}</span>
-                    <span className="font-bold text-[#128B94]">Karama Business Center</span>
+                    <span className="font-bold text-[#128B94]">Emirates Business Center</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-slate-500">{isAr ? 'الفحص الطبي:' : 'Medical Hub:'}</span>
@@ -514,7 +514,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                 <div className="space-y-2 pt-1">
                   <a
                     href={getWhatsAppUrl(
-                      `Hello, I would like to inquire and initiate an application for ${currentService.titleEn} at Karama Business Center`
+                      `Hello, I would like to inquire and initiate an application for ${currentService.titleEn} at Emirates Business Center`
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -572,7 +572,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
               <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-lg group">
                 <img
                   src={facilityImage}
-                  alt={isAr ? 'مركز الكرامة للأعمال ومركز الكرامة الطبي' : 'Karama Business Center & Karama Medical Center'}
+                  alt={isAr ? 'مركز الإمارات للأعمال ومركز الكرامة الطبي' : 'Emirates Business Center & Karama Medical Center'}
                   className="w-full h-[320px] sm:h-[400px] object-cover group-hover:scale-102 transition-transform duration-300"
                 />
                 <div className="absolute top-4 left-4 bg-slate-950/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center gap-1.5">
@@ -584,8 +584,8 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                     <div>
                       <p className="text-xs sm:text-sm font-bold text-white">
                         {isAr
-                          ? 'مركز الكرامة للأعمال (KBC) & مركز الكرامة للياقة الطبية السريعة (KMFC)'
-                          : 'Karama Business Center (KBC) & Karama Medical Fitness Express Service Center (KMFC)'}
+                          ? 'مركز الإمارات للأعمال & مركز الكرامة للياقة الطبية السريعة (KMFC)'
+                          : 'Emirates Business Center & Karama Medical Fitness Express Service Center (KMFC)'}
                       </p>
                       <p className="text-[11px] text-teal-200 flex items-center gap-1 mt-0.5">
                         <MapPin className="w-3 h-3 text-teal-300" />
@@ -658,7 +658,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg text-xs font-bold text-white bg-[#128B94] hover:bg-[#01403F] transition-all shadow-sm cursor-pointer"
                 >
                   <Calendar className="w-3.5 h-3.5" />
-                  <span>{isAr ? 'حجز موعد بالمركز' : 'Schedule Appointment at KBC'}</span>
+                  <span>{isAr ? 'حجز موعد بالمركز' : 'Schedule Appointment at Emirates Business Center'}</span>
                 </button>
               </div>
             </div>
@@ -746,7 +746,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
               {isAr ? 'ميثاق التميز ودقة الإنجاز' : 'Our Service Standards'}
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E2528] tracking-tight">
-              {isAr ? 'ميثاق التميز الحكومي لدى إي إس إس ومركز الكرامة' : 'The ESS & KBC Service Excellence Charter'}
+              {isAr ? 'ميثاق التميز الحكومي لدى إي إس إس ومركز الكرامة' : 'The Emirates Secretarial Services (ESS) Service Excellence Charter'}
             </h2>
             <p className="mt-2 text-sm text-slate-600">
               {isAr
@@ -886,8 +886,8 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
             </h2>
             <p className="mt-2 text-sm text-slate-600">
               {isAr
-                ? 'تواصل مع مستشارينا المعتمدين بمركز الكرامة للأعمال لإنجاز معاملتك بالمسار السريع.'
-                : 'Connect with our accredited relationship officers at Karama Business Center for express transaction processing.'}
+                ? 'تواصل مع مستشارينا المعتمدين بمركز الإمارات للأعمال لإنجاز معاملتك بالمسار السريع.'
+                : 'Connect with our accredited relationship officers at Emirates Business Center for express transaction processing.'}
             </p>
           </div>
 
@@ -929,14 +929,14 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
                   </h4>
                   <p className="text-xs text-slate-500 mt-0.5">
                     {isAr
-                      ? 'احجز موعدك الآن لدى مركز الكرامة للأعمال للتدقيق المباشر وتنفيذ المعاملة فوراً.'
-                      : 'Schedule an appointment at Karama Business Center for same-day document review and processing.'}
+                      ? 'احجز موعدك الآن لدى مركز الإمارات للأعمال للتدقيق المباشر وتنفيذ المعاملة فوراً.'
+                      : 'Schedule an appointment at Emirates Business Center for same-day document review and processing.'}
                   </p>
                 </div>
 
                 <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 shrink-0">
                   <a
-                    href={getWhatsAppUrl(`Hello, I would like a consultation regarding ${currentService.titleEn} at Karama Business Center`)}
+                    href={getWhatsAppUrl(`Hello, I would like a consultation regarding ${currentService.titleEn} at Emirates Business Center`)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-5 py-3 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-lg text-xs sm:text-sm font-bold transition-all shadow-md flex items-center gap-2 cursor-pointer active:scale-[0.98]"
@@ -1032,7 +1032,7 @@ export const SingleServicePage: React.FC<SingleServicePageProps> = ({
       {/* 12. Sticky Mobile Conversion Bar */}
       <div className="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/90 py-2.5 px-3 shadow-xl sm:hidden flex items-center justify-between gap-2">
         <a
-          href={getWhatsAppUrl(`Inquiry about ${currentService.titleEn} at Karama Business Center`)}
+          href={getWhatsAppUrl(`Inquiry about ${currentService.titleEn} at Emirates Business Center`)}
           target="_blank"
           rel="noopener noreferrer"
           className="flex-1 py-2 px-2 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-lg text-xs font-bold text-center flex items-center justify-center gap-1.5 shadow-xs"

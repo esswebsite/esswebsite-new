@@ -52,7 +52,7 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
                 <Shield className="w-3.5 h-3.5" />
                 <span>{language === 'ar' ? service.authorityAr : service.authorityEn}</span>
               </div>
-              <span className="text-[11px] text-teal-100/80">Karama Business Center Official Service</span>
+              <span className="text-[11px] text-teal-100/80">Emirates Business Center Official Service</span>
             </div>
           </div>
 
@@ -142,8 +142,8 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
             <a
               href={getWhatsAppUrl(
                 language === 'ar'
-                  ? `مرحباً، أود الاستفسار عن خدمة: ${service.titleAr} في مركز كرامة للأعمال.`
-                  : `Hello, I would like to inquire about ${service.titleEn} at Karama Business Center.`
+                  ? `مرحباً، أود الاستفسار عن خدمة: ${service.titleAr} في مركز الإمارات للأعمال.`
+                  : `Hello, I would like to inquire about ${service.titleEn} at Emirates Business Center.`
               )}
               target="_blank"
               rel="noopener noreferrer"

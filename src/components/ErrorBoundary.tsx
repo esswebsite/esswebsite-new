@@ -20,7 +20,7 @@ export class ErrorBoundary extends Component<Props, State> {
   }
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
-    console.error('Uncaught error in Karama Business Center portal:', error, errorInfo);
+    console.error('Uncaught error in Emirates Secretarial Services portal:', error, errorInfo);
   }
 
   private handleReset = () => {
@@ -33,9 +33,9 @@ export class ErrorBoundary extends Component<Props, State> {
         <div className="min-h-screen bg-[#F8FAFA] flex items-center justify-center p-6 text-center">
           <div className="max-w-md w-full bg-white rounded-2xl shadow-xl border border-slate-200 p-8">
             <div className="w-16 h-16 bg-teal-50 border border-teal-200 text-[#128B94] rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl font-bold">
-              KBC
+              ESS
             </div>
-            <h1 className="text-xl font-bold text-slate-900 mb-2">Karama Business Center Portal</h1>
+            <h1 className="text-xl font-bold text-slate-900 mb-2">Emirates Secretarial Services Portal</h1>
             <p className="text-sm text-slate-600 mb-6">
               A temporary interface issue occurred while loading this view. You can safely return to the home page or reload the session.
             </p>

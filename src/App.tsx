@@ -28,6 +28,7 @@ import { AwardsPage } from './components/AwardsPage';
 import { ClientsPage } from './components/ClientsPage';
 import { EventsPage } from './components/EventsPage';
 import { InternalAuditPage } from './components/InternalAuditPage';
+import { BusinessSetupLandingPage } from './components/BusinessSetupLandingPage';
 import { SERVICES } from './data/departmentsData';
 import { applyRouteSeo } from './utils/routeSeo';
 import { resolveRoute, getDepartmentPath, getServicePath } from './utils/router';
@@ -198,6 +199,8 @@ export default function App() {
       navigateToClients();
     } else if (page === 'events') {
       navigateToEvents();
+    } else if (page === 'business-setup-dubai' || page === 'Business-setup-dubai') {
+      navigateTo('/Business-setup-dubai', { type: 'business_setup_lp' });
     } else if (page === 'pricelist' || page === 'prices' || page === 'pricing' || page === 'calculator') {
       navigateToDepartments();
     } else if (page.startsWith('department/')) {
@@ -255,6 +258,18 @@ export default function App() {
   const handleBookWithEstimate = (service: ServiceItem, channel: 'flagship' | 'vip_majlis' | 'doorstep_van') => {
     handleOpenBooking(service, channel);
   };
+
+  if (pageView.type === 'business_setup_lp') {
+    return (
+      <div className={`min-h-screen bg-[#F8FAFA] text-[#1E2528] ${language === 'ar' ? 'font-arabic' : ''}`}>
+        <BusinessSetupLandingPage
+          language={language}
+          onLanguageToggle={toggleLanguage}
+          onNavigateToHome={navigateToHome}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className={`min-h-screen flex flex-col bg-white text-neutral-900 ${language === 'ar' ? 'font-arabic' : ''}`}>

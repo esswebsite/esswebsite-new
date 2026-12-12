@@ -10,8 +10,8 @@ import { ServiceRichDetails } from './amerServicesExtendedData';
 const TASHEEL_GALLERY: GalleryImage[] = [
   {
     url: smartDeskImage,
-    titleEn: 'Authorized Tasheel (MoHRE) Counter Hall at Karama Business Center',
-    titleAr: 'صالة مركز تسهيل المعتمد (وزارة الموارد البشرية) في مركز الكرامة للأعمال',
+    titleEn: 'Authorized Tasheel (MoHRE) Counter Hall at Emirates Business Center',
+    titleAr: 'صالة مركز تسهيل المعتمد (وزارة الموارد البشرية) في مركز الإمارات للأعمال',
     captionEn: 'Direct Ministry of Human Resources & Emiratisation (MoHRE License #4108) counters processing corporate quotas, work permits, and labour contracts.',
     captionAr: 'منصات خدمة معتمدة من وزارة الموارد البشرية والتوطين (ترخيص #4108) لإنجاز الكوتا وتصاريح وعقود العمل.',
   },
@@ -43,12 +43,12 @@ export const TASHEEL_SERVICES_RICH_MAP: Record<string, ServiceRichDetails> = {
   // 1. NEW ELECTRONIC WORK PERMIT (INITIAL APPROVAL & RECRUITMENT)
   // =========================================================================
   'tasheel-electronic-work-permit-new': {
-    detailedOverviewEn: `Issuing a New Electronic Work Permit (إصدار تصريح عمل جديد) from the Ministry of Human Resources and Emiratisation (MoHRE) is the mandatory statutory authorization required for any UAE mainland private-sector company to recruit and employ a foreign or resident worker. At Karama Business Center (KBC), operating under Authorized Tasheel Center License #4108 and managed by Emirates Secretarial Services (ESS), we execute complete 3-stage MoHRE work permit applications for both overseas recruitment and in-country transfer of sponsorship.
+    detailedOverviewEn: `Issuing a New Electronic Work Permit (إصدار تصريح عمل جديد) from the Ministry of Human Resources and Emiratisation (MoHRE) is the mandatory statutory authorization required for any UAE mainland private-sector company to recruit and employ a foreign or resident worker. At Emirates Business Center, operating under Authorized Tasheel Center License #4108 and managed by Emirates Secretarial Services (ESS), we execute complete 3-stage MoHRE work permit applications for both overseas recruitment and in-country transfer of sponsorship.
 
 Under UAE Federal Decree-Law No. 33 of 2021 and the MoHRE 3-Category Establishment Classification System, government work permit fees are determined by your company's cultural diversity and Tawteen compliance tier (Category 1, Category 2 Tiers A/B/C/D, or Category 3) as well as whether the employee holds an attested university/diploma qualification (Skilled Worker Levels 1–5) or non-degree classification (Levels 6–9).
 
 Our senior Tasheel officers pre-audit your candidate’s academic attestation, verify your company's active electronic quota and WPS status, submit the Work Permit Initial Approval, process the mandatory Workers Protection Programme (WPP) employee insurance (replacing the legacy cash bank guarantee with a low-cost insurance policy), and synchronize the approved work permit directly with our adjacent Amer (GDRFA) desk to issue the employee's Employment Entry Permit (Pink Visa) and schedule their DHA Medical Fitness Test at our on-site Karama Medical Center (KMFC).`,
-    detailedOverviewAr: `يُعد إصدار تصريح العمل الإلكتروني الجديد من وزارة الموارد البشرية والتوطين (MoHRE) الموافقة القانونية الإلزامية لأي منشأة في القطاع الخاص لتوظيف واستقدام عامل من داخل أو خارج دولة الإمارات. ومن خلال مركز الكرامة للأعمال (KBC) المعتمد رسمياً كمركز "تسهيل" بترخيص رقم 4108 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نُنجز كافة مراحل إصدار تصاريح العمل الجديدة بسرعة ودقة تضمن عدم الرفض.
+    detailedOverviewAr: `يُعد إصدار تصريح العمل الإلكتروني الجديد من وزارة الموارد البشرية والتوطين (MoHRE) الموافقة القانونية الإلزامية لأي منشأة في القطاع الخاص لتوظيف واستقدام عامل من داخل أو خارج دولة الإمارات. ومن خلال مركز الإمارات للأعمال المعتمد رسمياً كمركز "تسهيل" بترخيص رقم 4108 تحت إدارة الإمارات لخدمات رجال الأعمال (ESS)، نُنجز كافة مراحل إصدار تصاريح العمل الجديدة بسرعة ودقة تضمن عدم الرفض.
 
 بموجب المرسوم بقانون اتحادي رقم (33) لسنة 2021 ونظام تصنيف المنشآت (الفئات 1 و2 و3)، تُحتسب الرسوم الحكومية لتصريح العمل لمدة سنتين بناءً على فئة الشركة ومدى التزامها بتنوع الثقافات ومستهدفات التوطين، وكذلك المستوى المهني للعامل (عمالة ماهرة للمؤهلات الجامعية والدبلوم المصدق في المستويات 1 إلى 5، أو عمالة محدودة المهارة في المستويات 6 إلى 9).
 
@@ -129,8 +129,8 @@ Our senior Tasheel officers pre-audit your candidate’s academic attestation, v
         companyAr: 'الراوي للمقاولات الكهروميكانيكية ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Processed 22 new engineering and technician work permits through Karama Business Center Tasheel desk. Having Tasheel, Amer, and Karama Medical Center in one building saves our PROs days of travel.',
-        commentAr: 'أنجزنا 22 تصريح عمل جديد للمهندسين والفنيين عبر قسم تسهيل في مركز الكرامة للأعمال. وجود تسهيل وآمر ومركز الكرامة الطبي في مبنى واحد يوفر على مناديبنا أياماً من التنقل.',
+        commentEn: 'Processed 22 new engineering and technician work permits through Emirates Business Center Tasheel desk. Having Tasheel, Amer, and Karama Medical Center in one building saves our PROs days of travel.',
+        commentAr: 'أنجزنا 22 تصريح عمل جديد للمهندسين والفنيين عبر قسم تسهيل في مركز الإمارات للأعمال. وجود تسهيل وآمر ومركز الكرامة الطبي في مبنى واحد يوفر على مناديبنا أياماً من التنقل.',
       },
     ],
     targetKeywords: {
@@ -145,13 +145,13 @@ Our senior Tasheel officers pre-audit your candidate’s academic attestation, v
   'tasheel-work-permit-renewal': {
     detailedOverviewEn: `Renewing an employee's Electronic Work Permit and Labour Card (تجديد تصريح وعقد العمل) with the Ministry of Human Resources and Emiratisation (MoHRE) is a mandatory biennial procedure that must be completed before or within the statutory grace period of the employee's residency visa expiry. Under UAE Labour Law, a mainland residency visa cannot be renewed at GDRFA (Amer) until the underlying MoHRE work permit and unified employment contract have been renewed and electronically attested.
 
-At Karama Business Center (KBC), our integrated Tasheel, Karama Medical Fitness Center (KMFC), ICP Biometrics, and Amer Residency desks allow your employees to complete their entire 2-year renewal cycle in a single visit:
+At Emirates Business Center, our integrated Tasheel, Karama Medical Fitness Center (KMFC), ICP Biometrics, and Amer Residency desks allow your employees to complete their entire 2-year renewal cycle in a single visit:
 1. **Step 1 (KMFC Medical)**: The employee completes their DHA Medical Fitness Test on-site at Karama Medical Center.
 2. **Step 2 (Tasheel Desk)**: Our Tasheel officers generate the renewed 2-year Unified Labour Contract, capture the employer's E-Signature, renew the Workers Protection Insurance, and settle the MoHRE 2-year work permit renewal fee.
 3. **Step 3 (Amer & ICP Desk)**: Immediately upon MoHRE contract activation, our adjacent Amer desk submits the 2-year Emirates ID renewal and GDRFA Residency Visa stamping—delivering a seamless, zero-friction corporate renewal experience.`,
     detailedOverviewAr: `يُعد تجديد تصريح وعقد العمل الإلكتروني لدى وزارة الموارد البشرية والتوطين (MoHRE) إجراءً قانونياً إلزامياً كل سنتين للحفاظ على شرعية عمل الموظف في القطاع الخاص؛ إذ لا يمكن تجديد تأشيرة الإقامة لدى إقامة دبي (آمر) إلا بعد إتمام تجديد تصريح العمل وتوثيق عقد العمل المجدد في نظام "تسهيل".
 
-ينفرد مركز الكرامة للأعمال (KBC) بتوفير دورة التجديد الكاملة للموظف في زيارة واحدة وتحت سقف واحد بفضل تكامل أقسامه الأربعة:
+ينفرد مركز الإمارات للأعمال بتوفير دورة التجديد الكاملة للموظف في زيارة واحدة وتحت سقف واحد بفضل تكامل أقسامه الأربعة:
 1. **الخطوة الأولى (مركز الكرامة الطبي KMFC)**: يجري الموظف فحص اللياقة الطبية لتجديد الإقامة في مركزنا الطبي المعتمد بنفس المبنى.
 2. **الخطوة الثانية (قسم تسهيل)**: يقوم موظفو تسهيل بطباعة عقد العمل الموحد المجدد لمدة سنتين، اعتماده ببطاقة التوقيع الإلكتروني، تجديد التأمين العمالي، وسداد رسوم تجديد تصريح العمل الوزارية.
 3. **الخطوة الثالثة (قسم آمر والهوية)**: فور تفعيل تصريح العمل في النظام، يقوم قسم "آمر" المجاور بتجديد بطاقة الهوية الإماراتية وتثبيت الإقامة الجديدة لمدة سنتين في دقائق معدودة.`,
@@ -212,7 +212,7 @@ At Karama Business Center (KBC), our integrated Tasheel, Karama Medical Fitness 
       {
         questionEn: 'What is the penalty for late renewal of a MoHRE Work Permit / Labour Card?',
         questionAr: 'ما هي غرامة تأخير تجديد تصريح وبطاقة العمل لدى وزارة الموارد البشرية؟',
-        answerEn: 'If a work permit is not renewed or cancelled within the statutory grace period after expiry, MoHRE imposes a late renewal fine of AED 200 per month (or part of a month). Completing the renewal on time at KBC prevents both MoHRE fines and GDRFA overstay fines.',
+        answerEn: 'If a work permit is not renewed or cancelled within the statutory grace period after expiry, MoHRE imposes a late renewal fine of AED 200 per month (or part of a month). Completing the renewal on time at Emirates Business Center prevents both MoHRE fines and GDRFA overstay fines.',
         answerAr: 'في حال عدم تجديد أو إلغاء تصريح العمل بعد انتهاء فترة السماح القانونية، تفرض وزارة الموارد البشرية والتوطين غرامة تأخير قدرها 200 درهم عن كل شهر تأخير (أو جزء من الشهر). التجديد المبكر في مركزنا يجنبك غرامات العمل وغرامات الإقامة معاً.',
       },
       {
@@ -249,12 +249,12 @@ At Karama Business Center (KBC), our integrated Tasheel, Karama Medical Fitness 
 
 The MoHRE Job Offer Letter is not a casual company memo—it is a legally binding bilingual government instrument bearing a unique MoHRE barcode. The terms stipulated in the Job Offer (basic salary, housing/transport allowances, annual leave, probation period, notice period, and occupational code) are locked into the Ministry’s database and automatically populate the final Unified Employment Contract; no clause can later be altered to the employee's detriment.
 
-At Karama Business Center (KBC), our certified Tasheel legal typists prepare error-free Job Offer Letters, Fixed-Term Unified Labour Contracts (up to 3 years / standard 2-year visa alignment), and Contract Amendment Annexes (تعديل بيانات عقد العمل) for salary adjustments or job title promotions, ensuring 100% compliance with UAE Labour Law and the Wage Protection System (WPS).`,
+At Emirates Business Center, our certified Tasheel legal typists prepare error-free Job Offer Letters, Fixed-Term Unified Labour Contracts (up to 3 years / standard 2-year visa alignment), and Contract Amendment Annexes (تعديل بيانات عقد العمل) for salary adjustments or job title promotions, ensuring 100% compliance with UAE Labour Law and the Wage Protection System (WPS).`,
     detailedOverviewAr: `وفقاً للمرسوم بقانون اتحادي رقم (33) لسنة 2021 بشأن تنظيم علاقات العمل، تخضع كافة علاقات التوظيف في القطاع الخاص بدبي لسلسلة تعاقدية إلكترونية إلزامية عبر نظام "تسهيل" تشمل وثيقتين رسميتين: **عرض العمل الإلكتروني الموحد** و**عقد العمل الموحد محدد المدة**.
 
 إن عرض العمل الصادر عبر وزارة الموارد البشرية والتوطين ليس مجرد خطاب داخلي، بل هو وثيقة حكومية ملزمة ثنائية اللغة تحمل رمزاً شريطياً (Barcode) رسمياً؛ حيث تُحفظ كافة الشروط الواردة فيه (الراتب الأساسي، البدلات، الإجازات السنوية، فترة التجربة، فترة الإنذار، والرمز المهني) في قاعدة بيانات الوزارة وتنتقل تلقائياً إلى عقد العمل النهائي دون جواز انتقاص أي حق من حقوق العامل لاحقاً.
 
-في مركز الكرامة للأعمال (KBC)، يقوم خبراء تسهيل المعتمدون بإعداد وصياغة عروض العمل، توثيق عقود العمل الموحدة الجديدة، وإجراء معاملات **تعديل عقد العمل** (عند ترقية الموظف لتغيير المسمى الوظيفي أو زيادة الراتب لأغراض كفالة الأسرة)، مع ضمان التوافق التام مع قانون العمل الإماراتي ونظام حماية الأجور (WPS).`,
+في مركز الإمارات للأعمال، يقوم خبراء تسهيل المعتمدون بإعداد وصياغة عروض العمل، توثيق عقود العمل الموحدة الجديدة، وإجراء معاملات **تعديل عقد العمل** (عند ترقية الموظف لتغيير المسمى الوظيفي أو زيادة الراتب لأغراض كفالة الأسرة)، مع ضمان التوافق التام مع قانون العمل الإماراتي ونظام حماية الأجور (WPS).`,
     legalFrameworkEn: `UAE Federal Decree-Law No. 33 of 2021 (Article 8 on Fixed-Term Employment Contracts) and Federal Decree-Law No. 14 of 2022.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (33) لسنة 2021 (المادة 8 بشأن عقود العمل محددة المدة) والمرسوم بقانون اتحادي رقم (14) لسنة 2022.`,
     eligibilityEn: [
@@ -322,8 +322,8 @@ At Karama Business Center (KBC), our certified Tasheel legal typists prepare err
         companyAr: 'الخليج للاستشارات المالية ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Needed to amend my salary on my MoHRE labour contract from AED 3,500 to AED 6,500 after my promotion so I could sponsor my wife. KBC Tasheel and Amer desks completed both my contract update and my wife’s entry permit on the same day.',
-        commentAr: 'احتجت لتعديل راتبي في عقد العمل بعد ترقيتي لأتمكن من كفالة زوجتي. أنجز قسم تسهيل وقسم آمر في مركز الكرامة للأعمال تعديل العقد وإصدار إذن دخول زوجتي في نفس اليوم.',
+        commentEn: 'Needed to amend my salary on my MoHRE labour contract from AED 3,500 to AED 6,500 after my promotion so I could sponsor my wife. Emirates Business Center Tasheel and Amer desks completed both my contract update and my wife’s entry permit on the same day.',
+        commentAr: 'احتجت لتعديل راتبي في عقد العمل بعد ترقيتي لأتمكن من كفالة زوجتي. أنجز قسم تسهيل وقسم آمر في مركز الإمارات للأعمال تعديل العقد وإصدار إذن دخول زوجتي في نفس اليوم.',
       },
     ],
     targetKeywords: {
@@ -340,12 +340,12 @@ At Karama Business Center (KBC), our certified Tasheel legal typists prepare err
 
 MoHRE evaluates corporate quota applications based on specific statutory criteria: the nature of the licensed DET economic activity (trading, contracting, restaurant, cleaning, consultancy), the square footage and capacity of the company’s registered Ejari premises, current workforce cultural diversity (to maintain Category 2 Tier A/B incentives), compliance with the Wage Protection System (WPS), and fulfillment of mandatory Emiratisation (Tawteen) targets for companies with 20+ or 50+ skilled employees.
 
-At Karama Business Center (KBC), our senior Tasheel corporate specialists audit your company’s space-to-quota ratio, prepare the required project contracts, DEWA bills, and Ejari documentation, and submit your electronic quota request via our priority MoHRE enterprise gateway—securing rapid approvals without unnecessary ministry inspection rejections.`,
+At Emirates Business Center, our senior Tasheel corporate specialists audit your company’s space-to-quota ratio, prepare the required project contracts, DEWA bills, and Ejari documentation, and submit your electronic quota request via our priority MoHRE enterprise gateway—securing rapid approvals without unnecessary ministry inspection rejections.`,
     detailedOverviewAr: `قبل أن تتمكن أي شركة في دبي من التقديم على تصريح عمل لموظف جديد، يجب أن يتوفر في ملف المنشأة لديها **رصيد كوتا إلكترونية شاغر ومعتمد** من وزارة الموارد البشرية والتوطين (MoHRE). وعند توسع أعمال الشركة، أو الفوز بعقود ومشاريع جديدة، أو استئجار مكاتب ومستودعات أكبر، يتعين تقديم **طلب إصدار أو زيادة كوتا العمالة** عبر مركز تسهيل.
 
 تعتمد وزارة الموارد البشرية في تقييم ومنح الكوتا على معايير دقيقة تشمل: طبيعة النشاط الاقتصادي المرخص من اقتصادية دبي (تجارة، مقاولات، مطاعم، استشارات)، المساحة الإجمالية للمقر الموثق في عقد "إيجاري"، مدى الالتزام بالتنوع الثقافي للعمالة، انتظام تحويل الرواتب في نظام حماية الأجور (WPS)، واستيفاء نسب التوطين المقررة للشركات المشمولة.
 
-في مركز الكرامة للأعمال (KBC)، يقوم مستشارو الشركات في قسم تسهيل بدراسة ملف منشأتك وحساب الطاقة الاستيعابية للمكتب قبل التقديم، وتجهيز كافة المرفقات الداعمة (عقد إيجاري، فاتورة ديوا، عقود المشاريع للمقاولات) لرفع طلب الكوتا إلكترونياً والحصول على الموافقة السريعة.`,
+في مركز الإمارات للأعمال، يقوم مستشارو الشركات في قسم تسهيل بدراسة ملف منشأتك وحساب الطاقة الاستيعابية للمكتب قبل التقديم، وتجهيز كافة المرفقات الداعمة (عقد إيجاري، فاتورة ديوا، عقود المشاريع للمقاولات) لرفع طلب الكوتا إلكترونياً والحصول على الموافقة السريعة.`,
     legalFrameworkEn: `MoHRE Ministerial Resolutions on Establishment Workforce Quota Allocation, Office Capacity Ratios, and Tawteen Emiratisation Compliance.`,
     legalFrameworkAr: `القرارات الوزارية الصادرة عن وزارة الموارد البشرية والتوطين بشأن ضوابط منح وتعديل الحصص الإلكترونية لتصاريح العمل (الكوتا) ومعايير الطاقة الاستيعابية.`,
     eligibilityEn: [
@@ -400,7 +400,7 @@ At Karama Business Center (KBC), our senior Tasheel corporate specialists audit 
       {
         questionEn: 'Why was my company’s electronic quota request rejected by MoHRE?',
         questionAr: 'ما هي أبرز أسباب رفض طلب زيادة الكوتا لدى وزارة الموارد البشرية؟',
-        answerEn: 'Common reasons include: requesting a quota exceeding your Ejari office area, having unused existing quota still sitting in your file, delayed WPS salary transfers, or an unfulfilled Tawteen Emiratisation requirement (for companies with 20–49 employees in targeted sectors or 50+ skilled employees). Our KBC Tasheel consultants diagnose and resolve the exact cause before re-applying.',
+        answerEn: 'Common reasons include: requesting a quota exceeding your Ejari office area, having unused existing quota still sitting in your file, delayed WPS salary transfers, or an unfulfilled Tawteen Emiratisation requirement (for companies with 20–49 employees in targeted sectors or 50+ skilled employees). Our Emirates Business Center Tasheel consultants diagnose and resolve the exact cause before re-applying.',
         answerAr: 'تشمل الأسباب الشائعة: طلب عدد يفوق مساحة المكتب في إيجاري، وجود رصيد كوتا سابق غير مستخدم في الملف، تأخر تحويل الرواتب في نظام حماية الأجور، أو عدم استيفاء نسبة التوطين المطلوبة. يقوم خبراؤنا بفحص الملف ومعالجة السبب بدقة قبل تقديم الطلب.',
       },
     ],
@@ -413,8 +413,8 @@ At Karama Business Center (KBC), our senior Tasheel corporate specialists audit 
         companyAr: 'الهاشمي للتجهيزات الداخلية والديكور ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We needed 35 additional technician quotas for a new hotel fit-out project. KBC Tasheel team structured our project contract submission and got the full quota approved in 48 hours.',
-        commentAr: 'كنا بحاجة لـ 35 كوتا إضافية للفنيين لتنفيذ مشروع فندقي جديد. قام فريق تسهيل في مركز الكرامة للأعمال بتجهيز ملف عقود المشاريع وحصلنا على الموافقة الكاملة خلال 48 ساعة.',
+        commentEn: 'We needed 35 additional technician quotas for a new hotel fit-out project. Emirates Business Center Tasheel team structured our project contract submission and got the full quota approved in 48 hours.',
+        commentAr: 'كنا بحاجة لـ 35 كوتا إضافية للفنيين لتنفيذ مشروع فندقي جديد. قام فريق تسهيل في مركز الإمارات للأعمال بتجهيز ملف عقود المشاريع وحصلنا على الموافقة الكاملة خلال 48 ساعة.',
       },
     ],
     targetKeywords: {
@@ -429,12 +429,12 @@ At Karama Business Center (KBC), our senior Tasheel corporate specialists audit 
   'tasheel-company-establishment-card': {
     detailedOverviewEn: `Opening a **MoHRE Company Establishment File / Labour Establishment Card (فتح ملف منشأة بوزارة الموارد البشرية والتوطين)** is the mandatory bridge between obtaining your DET Trade License and hiring your first employee in Dubai. Every mainland business—whether an LLC, Sole Establishment, or Civil Company—must be registered in the Ministry of Human Resources and Emiratisation database and assigned a unique **MoHRE Company Code (رقم المنشأة بوزارة العمل)** before it can request electronic quotas, issue E-Signature cards, or enroll in the Wage Protection System (WPS).
 
-At Karama Business Center (KBC), our authorized Tasheel desk opens new MoHRE Company Establishment Files on the spot as soon as your DET Trade License is issued. We also handle **Company Establishment File Updates (تحديث بيانات المنشأة)** whenever you renew your trade license, add or remove partners, change the General Manager, relocate to a new Ejari office, or reactivate a suspended establishment file.
+At Emirates Business Center, our authorized Tasheel desk opens new MoHRE Company Establishment Files on the spot as soon as your DET Trade License is issued. We also handle **Company Establishment File Updates (تحديث بيانات المنشأة)** whenever you renew your trade license, add or remove partners, change the General Manager, relocate to a new Ejari office, or reactivate a suspended establishment file.
 
 Because our Karama center integrates DET Licensing, Tasheel (MoHRE), and Amer (GDRFA) in one hall, we open both your MoHRE Labour Establishment File and your GDRFA Immigration Establishment Card simultaneously in a single 45-minute visit.`,
     detailedOverviewAr: `يُعد **فتح ملف المنشأة وإصدار بطاقة المنشأة لدى وزارة الموارد البشرية والتوطين (MoHRE)** الخطوة الإلزامية المباشرة بعد استخراج الرخصة التجارية لتتمكن الشركة من توظيف العمالة وإصدار تصاريح العمل في دبي. إذ يتوجب تسجيل كل شركة في قاعدة بيانات الوزارة والحصول على **رمز المنشأة الموحد (Labour Company Code)** لتفعيل خدمات الكوتا الإلكترونية، وإصدار بطاقة التوقيع الإلكتروني، والتسجيل في نظام حماية الأجور (WPS).
 
-في مركز الكرامة للأعمال (KBC)، نقوم بفتح ملف المنشأة الجديد لدى "تسهيل" فوراً بمجرد صدور الرخصة التجارية. كما نُنجز معاملات **تحديث بيانات المنشأة** عند تجديد الرخصة التجارية سنوياً، أو تعديل الشركاء والمدير العام، أو تغيير عنوان المكتب (إيجاري)، أو إعادة تفعيل ملف المنشأة الموقوف.
+في مركز الإمارات للأعمال، نقوم بفتح ملف المنشأة الجديد لدى "تسهيل" فوراً بمجرد صدور الرخصة التجارية. كما نُنجز معاملات **تحديث بيانات المنشأة** عند تجديد الرخصة التجارية سنوياً، أو تعديل الشركاء والمدير العام، أو تغيير عنوان المكتب (إيجاري)، أو إعادة تفعيل ملف المنشأة الموقوف.
 
 وبفضل تواجد أقسام اقتصادية دبي وتسهيل وآمر في قاعة واحدة بمركزنا في الكرامة، نفتح لك ملف المنشأة في وزارة العمل وبطاقة المنشأة في إقامة دبي في آن واحد وخلال 45 دقيقة فقط.`,
     legalFrameworkEn: `UAE Federal Decree-Law No. 33 of 2021 and MoHRE Establishment Registration & Classification Directives.`,
@@ -485,8 +485,8 @@ Because our Karama center integrates DET Licensing, Tasheel (MoHRE), and Amer (G
       {
         questionEn: 'What is the difference between the Amer Establishment Card and the Tasheel Establishment Card?',
         questionAr: 'ما الفرق بين بطاقة المنشأة في "آمر" وبطاقة المنشأة في "تسهيل"؟',
-        answerEn: 'Every Dubai mainland company employing staff needs BOTH: (1) The **Tasheel (MoHRE) Establishment Card** registers your company with the Ministry of Human Resources and Emiratisation to issue work permits and labour contracts; (2) The **Amer (GDRFA) Establishment Card** registers your company with Dubai Immigration to issue entry permits and residency visas. At KBC, we issue and update both cards together.',
-        answerAr: 'تحتاج كل شركة توظف عمالة في دبي إلى البطاقتين معاً: (1) **بطاقة منشأة تسهيل (وزارة الموارد البشرية)** وهي مخصصة لإصدار الكوتا وعروض وتصاريح وعقود العمل؛ و(2) **بطاقة منشأة آمر (إقامة دبي)** وهي مخصصة لإصدار أذونات الدخول وتثبيت تأشيرات الإقامة. في مركز الكرامة للأعمال، نصدر ونحدث البطاقتين معاً في نفس الزيارة.',
+        answerEn: 'Every Dubai mainland company employing staff needs BOTH: (1) The **Tasheel (MoHRE) Establishment Card** registers your company with the Ministry of Human Resources and Emiratisation to issue work permits and labour contracts; (2) The **Amer (GDRFA) Establishment Card** registers your company with Dubai Immigration to issue entry permits and residency visas. At Emirates Business Center, we issue and update both cards together.',
+        answerAr: 'تحتاج كل شركة توظف عمالة في دبي إلى البطاقتين معاً: (1) **بطاقة منشأة تسهيل (وزارة الموارد البشرية)** وهي مخصصة لإصدار الكوتا وعروض وتصاريح وعقود العمل؛ و(2) **بطاقة منشأة آمر (إقامة دبي)** وهي مخصصة لإصدار أذونات الدخول وتثبيت تأشيرات الإقامة. في مركز الإمارات للأعمال، نصدر ونحدث البطاقتين معاً في نفس الزيارة.',
       },
       {
         questionEn: 'Do I need to update my Tasheel Establishment file every time I renew my DET Trade License?',
@@ -520,12 +520,12 @@ Because our Karama center integrates DET Licensing, Tasheel (MoHRE), and Amer (G
   'tasheel-esignature-card-issuance': {
     detailedOverviewEn: `The **MoHRE Electronic Signature Card (بطاقة التوقيع الإلكتروني - E-Signature Smart Card)** is the official biometric cryptographic credential issued by the Ministry of Human Resources and Emiratisation for company owners, partners, managing directors, and authorized signatories. Equipped with an encrypted microchip storing the signatory's verified Emirates ID biometrics and specimen signature, the E-Signature Card is mandatory to digitally authorize Job Offer Letters, Unified Employment Contracts, Work Permit Applications, and Cancellation documents across all Tasheel and MoHRE platforms.
 
-At Karama Business Center (KBC), we issue new E-Signature Cards, process lost/damaged replacements, add additional company licenses onto a single owner's existing E-Signature Card, and register **Authorized Company PRO Cards (بطاقة مندوب العلاقات العامة)** in less than 20 minutes.
+At Emirates Business Center, we issue new E-Signature Cards, process lost/damaged replacements, add additional company licenses onto a single owner's existing E-Signature Card, and register **Authorized Company PRO Cards (بطاقة مندوب العلاقات العامة)** in less than 20 minutes.
 
 Because the Ministry verifies the applicant’s live fingerprint against the Federal Authority for Identity and Citizenship (ICP) database during activation, the company owner or authorized manager simply presents their original Emirates ID at our Karama Tasheel counter for a 2-minute biometric thumbprint scan—activating the card immediately.`,
     detailedOverviewAr: `تُعد **بطاقة التوقيع الإلكتروني (MoHRE E-Signature Smart Card)** الهوية الرقمية المشفرة المعتمدة من وزارة الموارد البشرية والتوطين لأصحاب الشركات، الشركاء، المديرين العامين، والمخولين بالتوقيع. تحتوي هذه البطاقة الذكية على شريحة إلكترونية تحفظ البصمة البيومترية ونموذج التوقيع المعتمد لصاحب العمل، وهي أداة إلزامية لا غنى عنها لاعتماد عروض العمل، توثيق عقود العمل الموحدة، التقديم على الكوتا وتصاريح العمل، وإلغاء بطاقات العمل.
 
-في مركز الكرامة للأعمال (KBC)، نُنجز إصدار بطاقة التوقيع الإلكتروني الجديدة، استبدال البطاقات التالفة أو المفقودة، ربط عدة شركات ورخص تجارية على بطاقة توقيع إلكتروني واحدة للمالك، بالإضافة إلى إصدار وتجديد **بطاقة المندوب المعتمد (PRO Card)** خلال أقل من 20 دقيقة.
+في مركز الإمارات للأعمال، نُنجز إصدار بطاقة التوقيع الإلكتروني الجديدة، استبدال البطاقات التالفة أو المفقودة، ربط عدة شركات ورخص تجارية على بطاقة توقيع إلكتروني واحدة للمالك، بالإضافة إلى إصدار وتجديد **بطاقة المندوب المعتمد (PRO Card)** خلال أقل من 20 دقيقة.
 
 تتطلب عملية التفعيل حضور المالك أو المدير المخول لمرة واحدة فقط حاملاً بطاقة الهوية الإماراتية الأصلية لمطابقة البصمة الحية على جهاز القارئ البيومتري في مركزنا، لتعمل البطاقة فوراً.`,
     legalFrameworkEn: `MoHRE Smart Services Digital Identity & Electronic Signature Authentication Directives.`,
@@ -582,7 +582,7 @@ Because the Ministry verifies the applicant’s live fingerprint against the Fed
       {
         questionEn: 'Can an investor on a tourist visa get an E-Signature Card before their Emirates ID is issued?',
         questionAr: 'هل يمكن للمستثمر الجديد استخراج بطاقة التوقيع الإلكتروني قبل صدور هويته الإماراتية؟',
-        answerEn: 'An original Emirates ID is required to issue a permanent E-Signature Card. However, if a new foreign investor has just issued their DET Trade License and needs to process their own visa or urgent company transactions before receiving their physical Emirates ID, our KBC Amer & Tasheel desks assist with temporary PRO/signatory delegation or Investor Visa issuance through GDRFA first.',
+        answerEn: 'An original Emirates ID is required to issue a permanent E-Signature Card. However, if a new foreign investor has just issued their DET Trade License and needs to process their own visa or urgent company transactions before receiving their physical Emirates ID, our Emirates Business Center Amer & Tasheel desks assist with temporary PRO/signatory delegation or Investor Visa issuance through GDRFA first.',
         answerAr: 'يتطلب إصدار بطاقة التوقيع الإلكتروني الدائمة وجود بطاقة الهوية الإماراتية الأصلية. ولكن للمستثمر الجديد الذي استخرج رخصته للتو، يقوم قسم آمر وتسهيل لدينا بإصدار إقامة المستثمر والهوية الإماراتية أولاً أو تفعيل التفويض القانوني اللازم لتسيير أعمال الشركة.',
       },
     ],
@@ -595,8 +595,8 @@ Because the Ministry verifies the applicant’s live fingerprint against the Fed
         companyAr: 'مجموعة شركات الزرعوني',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Linked all 5 of my commercial licenses onto one MoHRE E-Signature card in 15 minutes at Karama Business Center. Zero queue in the VIP lounge.',
-        commentAr: 'تم ربط 5 رخص تجارية تابعة لمجموعتنا في بطاقة توقيع إلكتروني واحدة خلال 15 دقيقة في مركز الكرامة للأعمال عبر صالة كبار الشخصيات.',
+        commentEn: 'Linked all 5 of my commercial licenses onto one MoHRE E-Signature card in 15 minutes at Emirates Business Center. Zero queue in the VIP lounge.',
+        commentAr: 'تم ربط 5 رخص تجارية تابعة لمجموعتنا في بطاقة توقيع إلكتروني واحدة خلال 15 دقيقة في مركز الإمارات للأعمال عبر صالة كبار الشخصيات.',
       },
     ],
     targetKeywords: {
@@ -614,13 +614,13 @@ Because the Ministry verifies the applicant’s live fingerprint against the Fed
 - **Mission Work Permit (تصريح عمل مهمة — Overseas Recruitment)**: Issued to recruit a worker from outside the UAE for a 90-day mission (renewable once for an additional 90 days — up to 180 days total) to execute a specific technical, engineering, or consulting project.
 - **Temporary Work Permit (تصريح عمل مؤقت — Inside UAE)**: Authorizes an employer to hire a UAE resident (or someone whose previous visa is in grace period / pending court claim) for a short-term assignment of up to 6 months without transferring their permanent residency sponsorship.
 
-At Karama Business Center (KBC), our Tasheel desk processes Mission Quota allocations, Mission Entry Permits, and Temporary Work Permits within 24 hours—keeping your short-term project teams 100% legal during MoHRE site inspections.`,
+At Emirates Business Center, our Tasheel desk processes Mission Quota allocations, Mission Entry Permits, and Temporary Work Permits within 24 hours—keeping your short-term project teams 100% legal during MoHRE site inspections.`,
     detailedOverviewAr: `عندما تحتاج شركتك في دبي إلى استقدام خبير فني، مهندس مشاريع، مدقق، أو فني متخصص من خارج الدولة لتنفيذ مهمة محددة لمدة قصيرة (من 3 إلى 6 أشهر)، أو تشغيل مقيم داخل الدولة لفترة مؤقتة دون الالتزام بإصدار إقامة كاملة لمدة سنتين، فإن **تصريح عمل مهمة (Mission Work Permit)** و**تصريح العمل المؤقت (Temporary Work Permit)** الصادرين عبر "تسهيل" يوفران الغطاء القانوني المثالي:
 
 - **تصريح عمل مهمة (استقدام من خارج الدولة)**: يُصدر لاستقدام عامل من الخارج لمدة 90 يوماً (قابلة للتجديد لمرة واحدة لمدة 90 يوماً إضافية — بإجمالي 180 يوماً) لإنجاز مشروع فني أو عقد محدد.
 - **تصريح العمل المؤقت (للمتواجدين داخل الدولة)**: يتيح للشركة تشغيل مقيم داخل الدولة لمدة تصل إلى 6 أشهر لإنجاز عمل تقتضي طبيعته فترة محددة دون الحاجة لنقل كفالة إقامته الدائمة.
 
-في مركز الكرامة للأعمال (KBC)، ينجز فريق تسهيل طلبات كوتا المهمة وتصاريح العمل المؤقتة خلال 24 ساعة لضمان قانونية تواجد فرق المشاريع في مواقع العمل وتفادي غرامات التفتيش العمالي.`,
+في مركز الإمارات للأعمال، ينجز فريق تسهيل طلبات كوتا المهمة وتصاريح العمل المؤقتة خلال 24 ساعة لضمان قانونية تواجد فرق المشاريع في مواقع العمل وتفادي غرامات التفتيش العمالي.`,
     legalFrameworkEn: `UAE Federal Decree-Law No. 33 of 2021 and Cabinet Resolution No. 1 of 2022 (Article 6 Defining Temporary and Mission Work Permits).`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (33) لسنة 2021 وقرار مجلس الوزراء رقم (1) لسنة 2022 (المادة 6 المنظمة لتصاريح العمل المؤقتة وتصاريح المهمة).`,
     eligibilityEn: [
@@ -682,8 +682,8 @@ At Karama Business Center (KBC), our Tasheel desk processes Mission Quota alloca
         companyAr: 'بافاريا للأتمتة الصناعية الشرق الأوسط',
         rating: 5,
         date: 'September 2026',
-        commentEn: 'Brought 6 German commissioning engineers to Dubai on 90-day Mission Work Permits arranged by KBC Tasheel. 100% compliant for factory site security clearance.',
-        commentAr: 'استقدمنا 6 مهندسين ألمان إلى دبي بموجب تصاريح عمل مهمة لمدة 90 يوماً عبر قسم تسهيل في مركز الكرامة للأعمال، مما منحنا موافقات دخول المواقع الصناعية فوراً وبشكل قانوني تام.',
+        commentEn: 'Brought 6 German commissioning engineers to Dubai on 90-day Mission Work Permits arranged by Emirates Business Center Tasheel. 100% compliant for factory site security clearance.',
+        commentAr: 'استقدمنا 6 مهندسين ألمان إلى دبي بموجب تصاريح عمل مهمة لمدة 90 يوماً عبر قسم تسهيل في مركز الإمارات للأعمال، مما منحنا موافقات دخول المواقع الصناعية فوراً وبشكل قانوني تام.',
       },
     ],
     targetKeywords: {
@@ -700,12 +700,12 @@ At Karama Business Center (KBC), our Tasheel desk processes Mission Quota alloca
 
 A **MoHRE Part-Time Work Permit** allows a skilled employee (who is already employed full-time with another UAE mainland or free zone company, or holding a Golden Visa / Freelance Visa) to work legally for a second employer for less than normal full-time working hours. Crucially, under updated MoHRE regulations for Skilled Workers (Levels 1–5), obtaining a Part-Time Work Permit is streamlined, valid for 1 year, with zero visa quota deduction from your company's main MoHRE establishment file!
 
-At Karama Business Center (KBC), our Tasheel specialists issue Part-Time Work Permits within 24 hours, protecting both the secondary employer and the professional from illegal employment penalties.`,
+At Emirates Business Center, our Tasheel specialists issue Part-Time Work Permits within 24 hours, protecting both the secondary employer and the professional from illegal employment penalties.`,
     detailedOverviewAr: `تحتاج الكثير من الشركات في دبي إلى الاستعانة بخبرات وكفاءات متخصصة — كالمحاسبين القانونيين، مهندسي التقنية، المصممين، مسؤولي التسويق الرقمي، أو طلاب الجامعات — للعمل لساعات محددة أسبوعياً دون الحاجة لنقل كفالتهم أو إصدار إقامة كاملة لهم. وبموجب قانون العمل الإماراتي، توفر وزارة الموارد البشرية والتوطين (تسهيل) **تصريح العمل الجزئي (Part-Time Work Permit)**، وتصريح عمل الأحداث (15-18 سنة)، وتصريح تدريب الطلاب.
 
 يتيح **تصريح العمل الجزئي** للموظف المقيم (سواء كان يعمل لدى شركة أخرى في الدولة، أو يحمل الإقامة الذهبية، أو الإقامة الخضراء) العمل بشكل قانوني تماماً لدى صاحب عمل ثانٍ لساعات عمل جزئية، والأهم من ذلك أنه **لا يستهلك من رصيد الكوتا الرئيسية** للشركة!
 
-في مركز الكرامة للأعمال (KBC)، نصدر تصاريح العمل الجزئي خلال 24 ساعة، مما يحمي الشركة والموظف من مخالفات العمل لدى الغير دون تصريح.`,
+في مركز الإمارات للأعمال، نصدر تصاريح العمل الجزئي خلال 24 ساعة، مما يحمي الشركة والموظف من مخالفات العمل لدى الغير دون تصريح.`,
     legalFrameworkEn: `UAE Federal Decree-Law No. 33 of 2021 (Article 7 Defining Part-Time and Flexible Work Models) and Cabinet Resolution No. 1 of 2022.`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (33) لسنة 2021 (المادة 7 بشأن أنماط العمل الجزئي والمرن) وقرار مجلس الوزراء رقم (1) لسنة 2022.`,
     eligibilityEn: [
@@ -773,8 +773,8 @@ At Karama Business Center (KBC), our Tasheel specialists issue Part-Time Work Pe
         companyAr: 'أورا ستوديو للإبداع ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Issued Part-Time Work Permits for our accountant and social media photographer at KBC Tasheel smoothly. Now our team is 100% legal without needing extra office quota!',
-        commentAr: 'أصدرنا تصاريح عمل جزئي للمحاسب والمصور لدينا عبر قسم تسهيل في مركز الكرامة للأعمال بسهولة وسرعة، وأصبح عملهم قانونياً 100% دون استهلاك كوتا المكتب!',
+        commentEn: 'Issued Part-Time Work Permits for our accountant and social media photographer at Emirates Business Center Tasheel smoothly. Now our team is 100% legal without needing extra office quota!',
+        commentAr: 'أصدرنا تصاريح عمل جزئي للمحاسب والمصور لدينا عبر قسم تسهيل في مركز الإمارات للأعمال بسهولة وسرعة، وأصبح عملهم قانونياً 100% دون استهلاك كوتا المكتب!',
       },
     ],
     targetKeywords: {
@@ -791,12 +791,12 @@ At Karama Business Center (KBC), our Tasheel specialists issue Part-Time Work Pe
 
 Even better: under MoHRE Establishment Classification incentives, issuing a Family Sponsorship Work Permit enjoys the lowest government fee tier for a full 2-year Labour Card—and **does NOT deduct from your company's electronic visa quota**!
 
-At Karama Business Center (KBC), our Tasheel desk drafts the bilingual **Family Sponsor No Objection Certificate (NOC / شهادة عدم ممانعة من الكفيل)**, generates the Unified Employment Contract, and issues the 2-year Family Sponsorship Labour Card within 24 hours.`,
+At Emirates Business Center, our Tasheel desk drafts the bilingual **Family Sponsor No Objection Certificate (NOC / شهادة عدم ممانعة من الكفيل)**, generates the Unified Employment Contract, and issues the 2-year Family Sponsorship Labour Card within 24 hours.`,
     detailedOverviewAr: `يُعد **تصريح العمل لمن هم على إقامة ذويهم (Family Sponsorship Work Permit)** الصادر عن وزارة الموارد البشرية والتوطين (تسهيل) الخيار الأذكى والأقل تكلفة للشركات في دبي لتوظيف الكفاءات المقيمة داخل الدولة؛ حيث يتيح للزوجة أو الزوج أو الأبناء والبنات المكفولين على إقامة أسرهم العمل بشكل قانوني كامل في القطاع الخاص مع الاحتفاظ بإقامتهم العائلية كما هي — مما يوفر على صاحب العمل رسوم إذن الدخول، تعديل الوضع، الفحص الطبي، والهوية الإماراتية!
 
 والأفضل من ذلك أن تصريح العمل على كفالة الأسرة يتميز برسوم حكومية مخفضة للغاية لمدة سنتين، كما أنه **لا يستهلك من رصيد الكوتا الإلكترونية للمنشأة** في معظم الأنشطة!
 
-في مركز الكرامة للأعمال (KBC)، يقوم قسم تسهيل بصياغة **شهادة عدم الممانعة من الكفيل (NOC)**، وإعداد عرض وعقد العمل الموحد، وإصدار بطاقة العمل لمدة سنتين خلال 24 ساعة فقط.`,
+في مركز الإمارات للأعمال، يقوم قسم تسهيل بصياغة **شهادة عدم الممانعة من الكفيل (NOC)**، وإعداد عرض وعقد العمل الموحد، وإصدار بطاقة العمل لمدة سنتين خلال 24 ساعة فقط.`,
     legalFrameworkEn: `UAE Federal Decree-Law No. 33 of 2021 and Cabinet Resolution No. 1 of 2022 (Work Permits for Residents Sponsored by Their Families).`,
     legalFrameworkAr: `المرسوم بقانون اتحادي رقم (33) لسنة 2021 وقرار مجلس الوزراء رقم (1) لسنة 2022 بشأن تصاريح العمل للمقيمين على كفالة ذويهم.`,
     eligibilityEn: [
@@ -864,8 +864,8 @@ At Karama Business Center (KBC), our Tasheel desk drafts the bilingual **Family 
         companyAr: 'مركز العقول المشرقة للتعليم المبكر',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'We hire many teachers who are on their husbands’ sponsorship. KBC Tasheel processes their 2-year MoHRE work permits in 24 hours for a fraction of the cost of a full visa.',
-        commentAr: 'نوظف العديد من المعلمات المقيمات على كفالة أزواجهن. ينجز قسم تسهيل في مركز الكرامة للأعمال تصاريح عملهن لمدة سنتين خلال 24 ساعة وبتكلفة حكومية رمزية جداً.',
+        commentEn: 'We hire many teachers who are on their husbands’ sponsorship. Emirates Business Center Tasheel processes their 2-year MoHRE work permits in 24 hours for a fraction of the cost of a full visa.',
+        commentAr: 'نوظف العديد من المعلمات المقيمات على كفالة أزواجهن. ينجز قسم تسهيل في مركز الإمارات للأعمال تصاريح عملهن لمدة سنتين خلال 24 ساعة وبتكلفة حكومية رمزية جداً.',
       },
     ],
     targetKeywords: {
@@ -880,13 +880,13 @@ At Karama Business Center (KBC), our Tasheel desk drafts the bilingual **Family 
   'tasheel-labour-cancellation-absconding': {
     detailedOverviewEn: `Properly terminating an employment contract and executing an official **MoHRE Work Permit & Labour Card Cancellation (إلغاء تصريح وبطاقة العمل)** is mandatory whenever an employee resigns, completes their contract, or transfers to a new UAE employer. Until the MoHRE Labour Card is cancelled, the employee continues to appear on the company's Wage Protection System (WPS) payroll roster—triggering automatic company file blocks if salaries are not transferred—and the employee cannot have their GDRFA Residency Visa cancelled or transferred.
 
-At Karama Business Center (KBC), our integrated Tasheel and Amer desks execute the complete end-of-service workflow in a single 30-minute session:
+At Emirates Business Center, our integrated Tasheel and Amer desks execute the complete end-of-service workflow in a single 30-minute session:
 1. **Tasheel Labour Card Cancellation**: Typing the bilingual End-of-Service Entitlement & Final Settlement Receipt, capturing the employee's signature confirming receipt of all gratuity and leave dues, authenticating via the employer's E-Signature card, and cancelling the MoHRE Work Permit immediately.
 2. **Amer Residency Visa Cancellation**: Walking 10 steps to our Amer desk to cancel the GDRFA Residency Visa and generate the 30-to-60-day grace period paper for job transfer or departure.
 3. **Unilateral Cancellation, Absconding & Labour Dispute Petitions**: Assisting employers when an employee is outside the UAE for more than 6 months, has absconded (انقطاع عن العمل), or refuses to sign cancellation papers, as well as helping employees register legitimate unpaid wage/cancellation complaints with MoHRE.`,
     detailedOverviewAr: `يُعد **إلغاء تصريح وبطاقة العمل لدى وزارة الموارد البشرية والتوطين (تسهيل)** إجراءً قانونياً إلزامياً عند انتهاء علاقة العمل بالاستقالة أو انتهاء العقد أو انتقال الموظف إلى شركة جديدة؛ إذ يبقى الموظف مدرجاً في كشف رواتب نظام حماية الأجور (WPS) للشركة لحين إلغاء بطاقة عمله رسمياً، كما لا يمكن إلغاء تأشيرة إقامته لدى إقامة دبي (آمر) إلا بعد إتمام إلغاء بطاقة العمل في "تسهيل".
 
-ينفرد مركز الكرامة للأعمال (KBC) بإنجاز معاملة الإلغاء الكاملة (عمل + إقامة) في زيارة واحدة خلال 30 دقيقة بفضل تجاور قسمي تسهيل وآمر:
+ينفرد مركز الإمارات للأعمال بإنجاز معاملة الإلغاء الكاملة (عمل + إقامة) في زيارة واحدة خلال 30 دقيقة بفضل تجاور قسمي تسهيل وآمر:
 1. **إلغاء تصريح العمل في تسهيل**: طباعة نموذج مخالصة مستحقات نهاية الخدمة والإلغاء، توقيع العامل باستلام كافة مستحقاته، واعتماد الطلب ببطاقة التوقيع الإلكتروني لصاحب العمل لإلغاء بطاقة العمل فوراً.
 2. **إلغاء الإقامة في آمر**: الانتقال مباشرة إلى كاونتر "آمر" المجاور لإلغاء تأشيرة الإقامة وإصدار ورقة الإلغاء بفترة السماح القانونية لنقل الكفالة أو المغادرة.
 3. **إلغاء تصاريح العمل لمن هم خارج الدولة وبلاغات الانقطاع والشكاوى**: إنجاز إلغاء بطاقات العمل للموظفين المتواجدين خارج الدولة لأكثر من 6 أشهر، وتسوية بلاغات الانقطاع عن العمل، وتقديم الطلبات العمالية الرسمية.`,
@@ -957,8 +957,8 @@ At Karama Business Center (KBC), our integrated Tasheel and Amer desks execute t
         companyAr: 'دلتا للإنشاءات والهندسة ذ.م.م',
         rating: 5,
         date: 'October 2026',
-        commentEn: 'Cancelled 4 resigning staff members’ Tasheel labour cards and Amer residency visas in 35 minutes flat at Karama Business Center.',
-        commentAr: 'أنهينا إلغاء بطاقات عمل تسهيل وإقامات آمر لـ 4 موظفين مستقيلين خلال 35 دقيقة فقط في مركز الكرامة للأعمال.',
+        commentEn: 'Cancelled 4 resigning staff members’ Tasheel labour cards and Amer residency visas in 35 minutes flat at Emirates Business Center.',
+        commentAr: 'أنهينا إلغاء بطاقات عمل تسهيل وإقامات آمر لـ 4 موظفين مستقيلين خلال 35 دقيقة فقط في مركز الإمارات للأعمال.',
       },
     ],
     targetKeywords: {

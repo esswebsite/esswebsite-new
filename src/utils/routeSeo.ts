@@ -1,6 +1,6 @@
 /**
  * Comprehensive SEO, Canonical & Schema.org Structured Data Provider for
- * Emirates Secretarial Services (ESS) & Karama Business Center
+ * Emirates Secretarial Services (ESS) & Karama Medical Fitness Center (KMFC)
  * 
  * Strict Google Requirements:
  * - Meta Title: 50 to 60 characters (~600px desktop width, 6 to 10 words)
@@ -91,13 +91,13 @@ export const BASE_ORGANIZATION_SCHEMA = {
   '@id': 'https://ess.ae/#organization',
   name: 'Karama Medical and Fitness Center',
   alternateName: [
+    'Karama Medical Fitness Center',
     'Karama Medical Center',
     'Karama Medical Fitness Express Service Center',
     'KMFC',
-    'Karama Business Center',
-    'Emirates Secretarial Services Al Karama',
+    'Emirates Business Center',
+    'Emirates Secretarial Services',
     'ESS',
-    'KBC',
   ],
   url: 'https://ess.ae',
   telephone: '+971-4-342-6666',
@@ -132,11 +132,11 @@ export const BASE_ORGANIZATION_SCHEMA = {
     },
   ],
   sameAs: [
-    'https://share.google/PfQfd6K27OYYur1ai',
-    'https://www.facebook.com/karamabusiness.ae/',
-    'https://www.instagram.com/karamacenter.ae/',
-    'https://www.linkedin.com/company/karamacenter-ae/posts/?viewAsMember=true',
-    'https://www.tiktok.com/@karamabusinesscenter',
+    'https://share.google/ZfP0R890gVJxn7aG0',
+    'https://www.facebook.com/KaramaMedicalFitnessCenter',
+    'https://www.instagram.com/karamamedicalfitnesscenter/',
+    'https://www.linkedin.com/company/karamamedicalfitnesscenter/',
+    'https://www.tiktok.com/@karamamedicalcenter.kmfc',
   ],
 };
 
@@ -214,7 +214,7 @@ export const CORE_PAGES_META: Record<string, { title: string; desc: string; keyw
   '/about': {
     title: 'About Karama Medical and Fitness Center | Dubai PRO Hub',
     desc: 'Over 20 years of authorized Dubai DHA medical fitness and government PRO services at Karama Medical and Fitness Center. Fast, certified processing.',
-    keywords: 'About Karama Medical and Fitness Center, Karama Medical Center, Karama Business Center, Tasheel Dubai, Dubai PRO center, authorized government typing Dubai',
+    keywords: 'About Karama Medical Fitness Center, Karama Medical Center, Emirates Business Center, Emirates Secretarial Services, Tasheel Dubai, Dubai PRO center, authorized government typing Dubai',
   },
   '/departments': {
     title: '14 Dubai Service Centers | Karama Medical & Fitness Hub',
@@ -234,7 +234,7 @@ export const CORE_PAGES_META: Record<string, { title: string; desc: string; keyw
   '/contact': {
     title: 'Contact Karama Medical and Fitness Center | Location Map',
     desc: 'Visit Karama Medical and Fitness Center next to Karama Post Office Dubai. Call +971 4 342 6666 for DHA Salem medicals & express VIP PRO support.',
-    keywords: 'Contact Karama Medical and Fitness Center, Karama Medical Center location, DHA Salem Karama contact, Karama Business Center phone, government services Karama',
+    keywords: 'Contact Karama Medical Fitness Center, Karama Medical Center location, DHA Salem Karama contact, Emirates Secretarial Services phone, Emirates Business Center, government services Karama',
   },
   '/team': {
     title: 'Our PRO & Medical Team | Karama Medical & Fitness Center',
@@ -265,6 +265,11 @@ export const CORE_PAGES_META: Record<string, { title: string; desc: string; keyw
     title: 'Facility Gallery & VIP Majlis | Karama Medical & Fitness',
     desc: 'View photos of our DHA Salem medical fitness clinic, 14-counter government hall, and private VIP Majlis lounge at Karama Medical and Fitness Center.',
     keywords: 'Karama Medical and Fitness Center gallery, Karama Medical Center photos, VIP Majlis lounge Dubai, DHA Salem clinic Al Karama',
+  },
+  '/Business-setup-dubai': {
+    title: 'Business Setup in Dubai UAE | From AED 3,838 | ESS Dubai',
+    desc: 'Start your business in Dubai, UAE from AED 3,838 with Emirates Business Center & ESS. Free Zone & Mainland packages, 60-min setup, visas & medical support.',
+    keywords: 'Business Setup in Dubai, Business Setup UAE, Dubai Company Formation, Free Zone License Dubai, Dubai Mainland License, Emirates Business Center, Emirates Secretarial Services',
   },
 };
 
@@ -841,7 +846,7 @@ export function getSchemaForRoute(
           },
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'Ground Floor, Karama Business Center, Fajer Building, Al Karama',
+            streetAddress: 'Ground Floor, Karama Medical Fitness Center, Fajer Building, Al Karama',
             addressLocality: 'Dubai',
             addressRegion: 'Dubai',
             addressCountry: 'AE',
@@ -1337,6 +1342,82 @@ export function getSchemaForRoute(
   }
 
   // 8. General Core Pages (/about, /departments, /pricelist, /faq, etc.)
+  // Business Setup Dubai Promotional Landing Page (/Business-setup-dubai)
+  if (cleanRoute.toLowerCase() === '/business-setup-dubai') {
+    const lpCanonical = `${CANONICAL_BASE}/Business-setup-dubai`;
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${lpCanonical}#breadcrumb`,
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: 'https://ess.ae',
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'Business Setup in Dubai, UAE',
+              item: lpCanonical,
+            },
+          ],
+        },
+        {
+          '@type': 'Service',
+          '@id': `${lpCanonical}#service`,
+          name: 'Business Setup in Dubai, UAE — Free Zone & Mainland Packages',
+          description:
+            'Fast, transparent UAE business setup and company formation in Dubai starting from AED 3,838 with Emirates Business Center & Emirates Secretarial Services (ESS).',
+          provider: {
+            '@id': 'https://ess.ae/#organization',
+          },
+          areaServed: {
+            '@type': 'AdministrativeArea',
+            name: 'Dubai, United Arab Emirates',
+          },
+          hasOfferCatalog: {
+            '@type': 'OfferCatalog',
+            name: 'Dubai Business Setup Packages',
+            itemListElement: [
+              {
+                '@type': 'Offer',
+                name: 'UAE Free Zone License (0 Visa Starter)',
+                price: '3838',
+                priceCurrency: 'AED',
+                url: lpCanonical,
+              },
+              {
+                '@type': 'Offer',
+                name: 'Free Zone License + 1 Residency Visa Package',
+                price: '7999',
+                priceCurrency: 'AED',
+                url: lpCanonical,
+              },
+              {
+                '@type': 'Offer',
+                name: 'Free Zone License + 2 Residency Visas Package',
+                price: '12999',
+                priceCurrency: 'AED',
+                url: lpCanonical,
+              },
+              {
+                '@type': 'Offer',
+                name: 'Free Zone License + 3 Residency Visas Package',
+                price: '15999',
+                priceCurrency: 'AED',
+                url: lpCanonical,
+              },
+            ],
+          },
+        },
+      ],
+    };
+  }
+
   const pageName = cleanRoute.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
   return {
     '@context': 'https://schema.org',
@@ -1381,6 +1462,11 @@ export function getSeoForRoute(route: string): RouteSeoData {
     cleanRoute = cleanRoute.replace(/^\/ar/, '') || '/';
   } else if (cleanRoute === '/ar') {
     cleanRoute = '/';
+  }
+
+  // Normalize case-insensitive landing page URL to exact canonical /Business-setup-dubai
+  if (cleanRoute.toLowerCase() === '/business-setup-dubai') {
+    cleanRoute = '/Business-setup-dubai';
   }
 
   const canonicalUrl = cleanRoute === '/' ? `${CANONICAL_BASE}/` : `${CANONICAL_BASE}${cleanRoute}`;

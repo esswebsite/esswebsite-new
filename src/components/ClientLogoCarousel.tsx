@@ -106,8 +106,8 @@ export const ClientLogoCarousel: React.FC<ClientLogoCarouselProps> = ({
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
               {isAr
-                ? 'نخبة الشركات والمجموعات التي تثق بمركز الكرامة للأعمال'
-                : 'Leading Enterprises That Rely on Karama Business Center'}
+                ? 'نخبة الشركات والمجموعات التي تثق بمركز الإمارات للأعمال'
+                : 'Leading Enterprises That Rely on Emirates Business Center'}
             </h2>
             <p className="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl leading-relaxed">
               {isAr

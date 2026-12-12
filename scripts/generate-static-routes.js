@@ -81,12 +81,13 @@ while ((match = locRegex.exec(sitemapContent)) !== null) {
 const BASE_ORGANIZATION_SCHEMA = {
   '@type': 'GovernmentBuilding',
   '@id': 'https://ess.ae/#organization',
-  name: 'Karama Business Center - ESS',
+  name: 'Karama Medical Fitness Center',
   alternateName: [
-    'Emirates Secretarial Services Al Karama',
-    'Karama Business Center',
+    'Karama Medical Center',
+    'Karama Medical Fitness Express Service Center',
+    'Emirates Secretarial Services',
+    'Emirates Business Center',
     'ESS',
-    'Amer Center Karama',
     'KMFC',
   ],
   url: 'https://ess.ae',
@@ -122,11 +123,11 @@ const BASE_ORGANIZATION_SCHEMA = {
     },
   ],
   sameAs: [
-    'https://share.google/PfQfd6K27OYYur1ai',
-    'https://www.facebook.com/karamabusiness.ae/',
-    'https://www.instagram.com/karamacenter.ae/',
-    'https://www.linkedin.com/company/karamacenter-ae/posts/?viewAsMember=true',
-    'https://www.tiktok.com/@karamabusinesscenter',
+    'https://share.google/ZfP0R890gVJxn7aG0',
+    'https://www.facebook.com/KaramaMedicalFitnessCenter',
+    'https://www.instagram.com/karamamedicalfitnesscenter/',
+    'https://www.linkedin.com/company/karamamedicalfitnesscenter/',
+    'https://www.tiktok.com/@karamamedicalcenter.kmfc',
   ],
 };
 
@@ -243,7 +244,7 @@ const GOV_OPERATORS = {
     url: 'https://www.mohre.gov.ae',
   },
   'vip-mobile': {
-    name: 'Karama Business Center VIP Concierge',
+    name: 'Karama Medical Fitness Center VIP Concierge',
     url: 'https://ess.ae',
   },
 };
@@ -251,59 +252,64 @@ const GOV_OPERATORS = {
 // Specific metadata for core pages (50-60 chars title, 120-160 chars desc)
 const CORE_PAGES_META = {
   '/about': {
-    title: 'About ESS Karama | Authorized Dubai PRO & Amer Center',
-    desc: 'Over 20 years of authorized Dubai government typing & PRO services at Karama Business Center. Amer Center #772, Tasheel & Salem medical.',
-    keywords: 'About ESS Dubai, Karama Business Center, Amer Center Karama, Tasheel Dubai, Dubai PRO center, authorized government typing Dubai',
+    title: 'About Karama Medical Fitness Center | Dubai PRO & ESS',
+    desc: 'Over 20 years of authorized Dubai DHA medical fitness and government PRO services at Karama Medical Fitness Center & Emirates Secretarial Services.',
+    keywords: 'About Karama Medical Fitness Center, Karama Medical Center, Emirates Business Center, Emirates Secretarial Services, Tasheel Dubai, Dubai PRO center',
   },
   '/departments': {
-    title: 'Government Centers Dubai | Amer, Tasheel & Salem ESS',
-    desc: 'Access 14 official government departments under one roof at Karama Business Center: Amer GDRFA, Tasheel MOHRE, DET, ICP ID & DHA Salem.',
-    keywords: 'Government departments Dubai, Amer Center Karama, DET licensing Dubai, Tasheel MOHRE Dubai, ICP Emirates ID typing, DHA Salem medical',
+    title: '14 Dubai Service Centers | Karama Medical Fitness Center',
+    desc: 'Access 14 official departments under one roof at Karama Medical Fitness Center & Emirates Business Center: DHA Salem, Tasheel, DET, ICP & notary.',
+    keywords: 'Government departments Dubai, Karama Medical Fitness Center, DET licensing Dubai, Tasheel MOHRE Dubai, ICP Emirates ID typing, DHA Salem medical',
   },
   '/knowledge-hub': {
-    title: 'Dubai Visa & Immigration Guides 2026 | ESS Amer Hub',
-    desc: 'Authoritative UAE visa guides, Golden Visa rules, Emirates ID procedures, DET trade license renewal, and labor regulations by Dubai PROs.',
-    keywords: 'UAE visa guide, Dubai residence renewal guide, Golden Visa eligibility rules, Emirates ID renewal steps, Dubai corporate tax guide',
+    title: 'UAE Visa & Medical Guides | Karama Medical Fitness Hub',
+    desc: 'Authoritative UAE visa guides, DHA Salem medical tips, Golden Visa rules, Emirates ID steps & DET business setup by Karama Medical Fitness Center.',
+    keywords: 'UAE visa guide, Dubai residence renewal guide, Golden Visa eligibility rules, Emirates ID renewal steps, Karama Medical Fitness Center',
   },
   '/faq': {
-    title: 'Dubai Visa & Amer Center FAQ | Frequently Asked ESS',
-    desc: 'Find answers to common questions about UAE residence visas, Golden Visa eligibility, DET trade licenses, Tasheel, and Salem medical tests.',
-    keywords: 'Dubai visa FAQ, Amer center FAQ, Golden Visa questions Dubai, Salem medical fitness test FAQ, trade license renewal FAQ',
+    title: 'Dubai Visa & Medical FAQ | Karama Medical Fitness Center',
+    desc: 'Find answers on DHA Salem medical fitness tests, UAE residence visas, Golden Visa eligibility, DET trade licenses & Tasheel at Karama Medical Center.',
+    keywords: 'Dubai visa FAQ, Salem medical fitness test FAQ, Golden Visa questions Dubai, trade license renewal FAQ, Karama Medical Fitness Center',
   },
   '/contact': {
-    title: 'Contact Amer Center Karama | Dubai Location & Phone',
-    desc: 'Visit Emirates Secretarial Services & Amer Center next to Karama Post Office Dubai. Call +971 4 342 6666 for express VIP PRO assistance.',
-    keywords: 'Contact ESS Dubai, Karama Business Center location, Amer center phone number, DHA Salem Karama contact, government services Karama',
+    title: 'Contact Karama Medical Fitness Center | Location & Phone',
+    desc: 'Visit Karama Medical Fitness Center & Emirates Secretarial Services next to Karama Post Office Dubai. Call +971 4 342 6666 for express VIP support.',
+    keywords: 'Contact Karama Medical Fitness Center, Karama Medical Center location, Emirates Secretarial Services phone, DHA Salem Karama contact, Emirates Business Center',
   },
   '/team': {
-    title: 'Certified PRO Team & Immigration Officers | ESS Dubai',
-    desc: 'Meet our team of licensed PROs, immigration consultants, and legal specialists at Emirates Secretarial Services Karama Business Center.',
-    keywords: 'ESS team Dubai, certified PRO Dubai, government liaison officers, immigration consultants Karama, Karama Business Center team',
+    title: 'Our PRO & Medical Team | Karama Medical Fitness Center',
+    desc: 'Meet our team of licensed PROs, DHA medical fitness staff, and legal specialists at Emirates Secretarial Services & Karama Medical Fitness Center.',
+    keywords: 'ESS team Dubai, certified PRO Dubai, government liaison officers, DHA medical staff Karama, Karama Medical Fitness Center team',
   },
   '/ceo': {
     title: 'CEO Message & Vision | Emirates Secretarial Services',
-    desc: 'Leadership message from Emirates Secretarial Services & Karama Business Center on delivering premier, zero-delay government services in Dubai.',
-    keywords: 'CEO Emirates Secretarial Services, Karama Business Center leadership, Dubai government services vision, ESS corporate governance',
+    desc: 'Leadership message from Emirates Secretarial Services & Karama Medical Fitness Center on delivering premier, zero-delay government services in Dubai.',
+    keywords: 'CEO Emirates Secretarial Services, Karama Medical Fitness Center leadership, Dubai government services vision, ESS corporate governance',
   },
   '/awards': {
-    title: 'Government Awards & Accreditations | Amer Center ESS',
-    desc: 'Recognized excellence: Official GDRFA Amer ratings, DHA Salem accreditations, and Dubai government awards earned by Karama Business Center.',
-    keywords: 'GDRFA awards, Amer center accreditation, DHA approved center Dubai, ESS certifications, Karama business center awards',
+    title: 'Awards & Accreditations | Karama Medical Fitness Center',
+    desc: 'Recognized excellence: Official DHA Salem accreditations, GDRFA honors, and Dubai government awards earned by Karama Medical Fitness Center.',
+    keywords: 'GDRFA awards, DHA approved center Dubai, ESS certifications, Karama Medical Fitness Center awards, Emirates Business Center accreditation',
   },
   '/clients': {
-    title: 'Corporate PRO Clients & Enterprise Partners | ESS KBC',
+    title: 'Corporate PRO Clients & Enterprise Partners | ESS Dubai',
     desc: 'Trusted corporate PRO partner for multinational firms, hotel groups, and enterprise business setup across Dubai and the United Arab Emirates.',
     keywords: 'Corporate PRO Dubai, enterprise immigration management, group visa processing Dubai, corporate secretarial services UAE',
   },
   '/events': {
-    title: 'Community Events & Delegations | Amer Center Karama',
-    desc: 'Explore community outreach, government delegation visits, and customer appreciation milestones at Karama Business Center & Amer Center ESS.',
-    keywords: 'ESS events Dubai, government delegations Karama, community initiatives Dubai, business center milestones',
+    title: 'Community Events & Delegations | Karama Medical Center',
+    desc: 'Explore community outreach, government delegation visits, and customer appreciation milestones at Karama Medical Fitness Center & ESS Dubai.',
+    keywords: 'ESS events Dubai, government delegations Karama, community initiatives Dubai, Karama Medical Fitness Center milestones',
   },
   '/gallery': {
-    title: 'Center Gallery & VIP Majlis Lounge | Amer Karama ESS',
-    desc: 'View photos of our 14-counter government hall, luxury VIP Majlis lounge, DHA Salem medical clinic, and doorstep mobile service van in Dubai.',
-    keywords: 'Karama business center photo gallery, Amer center Karama photos, VIP Majlis lounge Dubai, mobile government van UAE',
+    title: 'Center Gallery & VIP Majlis | Karama Medical Fitness',
+    desc: 'View photos of our 14-counter government hall, luxury VIP Majlis lounge, DHA Salem medical clinic, and corporate suites in Al Karama, Dubai.',
+    keywords: 'Karama Medical Fitness Center photo gallery, Karama Medical Center photos, VIP Majlis lounge Dubai, Emirates Business Center Dubai',
+  },
+  '/Business-setup-dubai': {
+    title: 'Business Setup in Dubai UAE | From AED 3,838 | ESS Dubai',
+    desc: 'Start your business in Dubai, UAE from AED 3,838 with Emirates Business Center & ESS. Free Zone & Mainland packages, 60-min setup, visas & medical support.',
+    keywords: 'Business Setup in Dubai, Business Setup UAE, Dubai Company Formation, Free Zone License Dubai, Dubai Mainland License, Emirates Business Center, Emirates Secretarial Services',
   },
 };
 
@@ -320,12 +326,12 @@ const DEPARTMENTS_META = {
     keywords: 'Golden Visa Dubai, golden visa uae, 10 year visa UAE, Golden Visa Karama, property investor Golden Visa, executive Golden Visa Dubai',
   },
   ded: {
-    title: 'DET Business Setup Dubai | Trade License Center KBC',
+    title: 'DET Business Setup Dubai | Trade License Center ESS',
     desc: 'Authorized DET center in Karama Dubai. New commercial trade licenses, Instant license, e-Trader, renewals, and Ejari registration.',
     keywords: 'DET Dubai, DED Dubai license renewal, instant license Dubai, e-trader license, trade name reservation, business setup Karama',
   },
   tasheel: {
-    title: 'Tasheel Center Karama Dubai | MOHRE Work Permits KBC',
+    title: 'Tasheel Center Karama Dubai | MOHRE Work Permits ESS',
     desc: 'Authorized Tasheel Center (#4108) in Karama. Electronic work permits, MOHRE labor contracts, quota verification & company establishment.',
     keywords: 'Tasheel Karama, tasheel dubai, Tasheel center Dubai, MOHRE work permit, electronic work permit renewal, labor contract Dubai',
   },
@@ -340,7 +346,7 @@ const DEPARTMENTS_META = {
     keywords: 'Ejari registration Karama, ejari services, DLD Ejari cancellation, Dubai Municipality permits, Montaji registration, Foodwatch Dubai',
   },
   ohc: {
-    title: 'OHC Occupational Health Card Dubai | Food & Salon KBC',
+    title: 'OHC Occupational Health Card Dubai | Food & Salon ESS',
     desc: 'Authorized Occupational Health Card (OHC) typing in Dubai. Mandatory medical screening for food handlers, salon staff, and drivers.',
     keywords: 'OHC card Dubai, occupational health card Karama, food handlers card Dubai, salon health card, DHA occupational health screening',
   },
@@ -424,7 +430,7 @@ const ARTICLES_META = {
     keywords: 'dubai instant licence, instant trade license dubai, DET instant license, start business dubai, trade license without office',
   },
   'dubai-trade-licence-renewal': {
-    title: 'Dubai Trade License Renewal Guide | Ejari & DET KBC',
+    title: 'Dubai Trade License Renewal Guide | Ejari & DET ESS',
     desc: 'Step-by-step trade license renewal in Dubai. Required Ejari certificate, partner passport copies, DET penalty avoidance, and official voucher steps.',
     keywords: 'dubai trade license renewal, renew trade license dubai, ejari trade license renewal, DET license renewal, avoid trade license penalties',
   },
@@ -450,7 +456,7 @@ const ARTICLES_META = {
   },
   'ejari-digital-services': {
     title: 'Digital Ejari & Tenancy Verification Guide | Dubai',
-    desc: 'Explore digital Ejari renewal, cancellation, and title deed verification online and at Karama Business Center. Fast-track DLD compliance.',
+    desc: 'Explore digital Ejari renewal, cancellation, and title deed verification online and at Emirates Business Center. Fast-track DLD compliance.',
     keywords: 'digital ejari, ejari cancellation dubai, title deed verification, dld cube, ejari services near me',
   },
   'uae-residency-medical-fitness': {
@@ -485,8 +491,8 @@ const ARTICLES_META = {
   },
   'dubai-sme-business-support': {
     title: 'Dubai SME Business Setup Support Guide | DET Karama',
-    desc: 'Learn about Dubai SME incentives, licensing fee exemptions, government procurement preferences, and startup support at Karama Business Center.',
-    keywords: 'dubai sme business support, DET startup incentives, entrepreneur business setup, trade license exemption, business center dubai',
+    desc: 'Learn about Dubai SME incentives, licensing fee exemptions, government procurement preferences, and startup support at Emirates Business Center.',
+    keywords: 'dubai sme business support, DET startup incentives, entrepreneur business setup, trade license exemption, emirates business center dubai',
   },
 };
 
@@ -609,9 +615,9 @@ function buildServiceTitle(service) {
   const title = service.titleEn;
   const dept = service.departmentId;
   const suffixes = DEPT_SUFFIXES[dept] || [
-    ' | Karama Business Center Dubai',
-    ' | Karama Business Center ESS',
-    ' | ESS Karama Dubai',
+    ' | Emirates Business Center Dubai',
+    ' | Emirates Secretarial Services',
+    ' | Karama Medical Fitness Center',
     ' | ESS Dubai Center',
     ' | ESS Dubai',
   ];
@@ -660,7 +666,7 @@ function buildServiceDesc(service) {
     } else if (dept === 'salem') {
       desc = `DHA Salem medical fitness testing for ${title} at Karama Medical Center (KMFC). VIP 2-hour, urgent 6-hour & 24-hour visa medical results.`;
     } else {
-      desc = `Authorized Karama Business Center processing for ${title} in Dubai. Fast-track government typing, document verification, and VIP support.`;
+      desc = `Authorized Emirates Secretarial Services processing for ${title} in Dubai. Fast-track government typing, document verification, and VIP support.`;
     }
   }
 
@@ -713,7 +719,7 @@ function buildServiceKeywords(service) {
     'vip-mobile': 'vip mobile government van dubai, doorstep visa service dubai, VIP majlis government service',
   };
 
-  const specificKws = baseKws[dept] || 'government services dubai, karama business center, ESS dubai';
+  const specificKws = baseKws[dept] || 'government services dubai, emirates business center, emirates secretarial services, ESS dubai';
   return `${title}, ${title} Dubai, ${specificKws}`;
 }
 
@@ -748,7 +754,7 @@ function getSchemaForRoute(route, canonicalUrl, options) {
           '@type': 'WebSite',
           '@id': 'https://ess.ae/#website',
           url: 'https://ess.ae',
-          name: 'Karama Business Center - Emirates Secretarial Services',
+          name: 'Karama Medical Fitness Center - Emirates Secretarial Services',
           publisher: {
             '@id': 'https://ess.ae/#organization',
           },
@@ -810,7 +816,7 @@ function getSchemaForRoute(route, canonicalUrl, options) {
           },
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'Ground Floor, Karama Business Center, Fajer Building, Al Karama',
+            streetAddress: 'Ground Floor, Karama Medical Fitness Center, Fajer Building, Al Karama',
             addressLocality: 'Dubai',
             addressRegion: 'Dubai',
             addressCountry: 'AE',
@@ -1077,7 +1083,7 @@ function getSchemaForRoute(route, canonicalUrl, options) {
           mainEntity: {
             '@type': 'GovernmentBuilding',
             '@id': 'https://ess.ae/#organization',
-            name: 'Karama Business Center - Emirates Secretarial Services (ESS)',
+            name: 'Karama Medical Fitness Center - Emirates Secretarial Services (ESS)',
             contactPoint: [
               {
                 '@type': 'ContactPoint',
@@ -1374,9 +1380,9 @@ function getMetadataForRoute(route) {
 
   const fallbackSchema = getSchemaForRoute(route, canonicalUrl);
   return {
-    title: 'Amer Center Karama Dubai | Government Services ESS KBC',
-    description: 'Authorized private center for Amer (#772), Tasheel (#4108), DET, and DHA Salem medical fitness under one roof in Karama Dubai.',
-    keywords: 'Amer Center Karama, amer center near me, uae visa, golden visa dubai, tasheel dubai, pro services dubai',
+    title: 'Karama Medical Fitness Center | Dubai Visa & PRO Hub',
+    description: 'Authorized private center for DHA Salem medical fitness, Tasheel (#4108), DET, and Dubai PRO services under one roof at Emirates Secretarial Services.',
+    keywords: 'Karama Medical Fitness Center, Karama Medical Center, Emirates Business Center, Emirates Secretarial Services, uae visa, golden visa dubai, tasheel dubai, pro services dubai',
     canonicalUrl,
     schema: fallbackSchema,
   };

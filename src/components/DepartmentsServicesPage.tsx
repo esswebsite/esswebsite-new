@@ -121,7 +121,7 @@ export const DepartmentsServicesPage: React.FC<DepartmentsServicesPageProps> = (
 
             <p className="text-sm sm:text-base text-teal-50/90 leading-relaxed">
               {isAr
-                ? 'استعرض جميع الدوائر الحكومية والوزارات المعتمدة تحت سقف واحد في مركز الكرامة للأعمال والإمارات لخدمات رجال الأعمال. شفافية كاملة في الرسوم وإنجاز فوري موثق.'
+                ? 'استعرض جميع الدوائر الحكومية والوزارات المعتمدة تحت سقف واحد في مركز الإمارات للأعمال والإمارات لخدمات رجال الأعمال. شفافية كاملة في الرسوم وإنجاز فوري موثق.'
                 : 'Browse accredited government entities and official service categories under one roof. Instant requirement audits, transparent fee breakdowns, and verified government turnaround times.'}
             </p>
 
@@ -437,8 +437,8 @@ export const DepartmentsServicesPage: React.FC<DepartmentsServicesPageProps> = (
           customEyebrow={isAr ? 'استكشف خدماتنا' : 'EXPLORE OUR SERVICES'}
           customDescription={
             isAr
-              ? 'تصفح باقة المعاملات الحكومية الأكثر ارتباطاً وتكاملاً والمتوفرة في مركز الكرامة للأعمال'
-              : 'Browse closely connected government transactions and ministerial services coordinated at Karama Business Center.'
+              ? 'تصفح باقة المعاملات الحكومية الأكثر ارتباطاً وتكاملاً والمتوفرة في مركز الإمارات للأعمال'
+              : 'Browse closely connected government transactions and ministerial services coordinated at Emirates Business Center.'
           }
           className="border-0 bg-transparent px-0 py-4 mb-4"
         />

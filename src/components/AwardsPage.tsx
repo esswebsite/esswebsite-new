@@ -43,7 +43,7 @@ export const AwardsPage: React.FC<AwardsPageProps> = ({
     {
       titleEn: 'MoHRE Tasheel Authorized Government Hub',
       titleAr: 'الترخيص الوزاري لمركز تسهيل - وزارة الموارد البشرية',
-      number: 'MoHRE Hub #KBC-2013',
+      number: 'MoHRE Hub #ESS-2013',
       authorityEn: 'Ministry of Human Resources and Emiratisation (MoHRE)',
       authorityAr: 'وزارة الموارد البشرية والتوطين',
     },

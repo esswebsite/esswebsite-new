@@ -31,7 +31,7 @@ export interface GoogleReview {
   verified: boolean;
 }
 
-const GOOGLE_MAPS_URL = 'https://share.google/fEhpJuPHlHoSHmlbp';
+const GOOGLE_MAPS_URL = 'https://share.google/ZfP0R890gVJxn7aG0';
 
 export const ALL_GOOGLE_REVIEWS: GoogleReview[] = [
   // 1. Salem Medical
@@ -88,9 +88,9 @@ export const ALL_GOOGLE_REVIEWS: GoogleReview[] = [
     serviceCategoryEn: 'Mainland LLC License & DET Instant Permit',
     serviceCategoryAr: 'تأسيس شركة ورخصة اقتصادية دبي الفورية',
     reviewTextEn:
-      'Established our consultancy firm through Karama Business Center. Sameer Ali and the team guided us from trade name reservation to final license printing and Ejari in 48 hours. Absolute 5-star service!',
+      'Established our consultancy firm through Emirates Business Center. Sameer Ali and the team guided us from trade name reservation to final license printing and Ejari in 48 hours. Absolute 5-star service!',
     reviewTextAr:
-      'أسسنا شركتنا الاستشارية عبر مركز الكرامة للأعمال. قام السيد سمير علي وفريق العمل بتوجيهنا من حجز الاسم التجاري وحتى طباعة الرخصة وعقد إيجاري خلال 48 ساعة فقط. خدمة 5 نجوم حقيقية!',
+      'أسسنا شركتنا الاستشارية عبر مركز الإمارات للأعمال. قام السيد سمير علي وفريق العمل بتوجيهنا من حجز الاسم التجاري وحتى طباعة الرخصة وعقد إيجاري خلال 48 ساعة فقط. خدمة 5 نجوم حقيقية!',
     helpfulCount: 19,
     verified: true,
   },
@@ -248,9 +248,9 @@ export const ALL_GOOGLE_REVIEWS: GoogleReview[] = [
     serviceCategoryEn: 'Corporate PRO Retainer & MoHRE Contracts',
     serviceCategoryAr: 'خدمات العلاقات الحكومية للشركات وعقود العمل',
     reviewTextEn:
-      'We have been using Karama Business Center for our corporate PRO services since 2019. Mohammed Eissa and the operations team deliver top-tier SLA compliance. Always on time, zero errors.',
+      'We have been using Emirates Secretarial Services for our corporate PRO services since 2019. Mohammed Eissa and the operations team deliver top-tier SLA compliance. Always on time, zero errors.',
     reviewTextAr:
-      'نتعامل مع مركز الكرامة للأعمال لإدارة معاملات شركاتنا منذ عام 2019. الأخ محمد عيسى وفريق العمل ملتزمون بأعلى معايير السرعة والدقة. مواعيدهم دقيقة دائماً وبلا أي أخطاء.',
+      'نتعامل مع الإمارات لخدمات السكرتارية لإدارة معاملات شركاتنا منذ عام 2019. الأخ محمد عيسى وفريق العمل ملتزمون بأعلى معايير السرعة والدقة. مواعيدهم دقيقة دائماً وبلا أي أخطاء.',
     helpfulCount: 34,
     verified: true,
   },
@@ -268,9 +268,9 @@ export const ALL_GOOGLE_REVIEWS: GoogleReview[] = [
     serviceCategoryEn: 'Emirates ID Biometrics & Visa Stamping',
     serviceCategoryAr: 'بصمة الهوية الاتحادية وإصدار أول إقامة',
     reviewTextEn:
-      'As a newcomer to Dubai, government paperwork felt overwhelming until I walked into KBC. Their multilingual team guided me step-by-step through Emirates ID, DHA medical, and visa stamping. Truly exceptional!',
+      'As a newcomer to Dubai, government paperwork felt overwhelming until I walked into Emirates Secretarial Services. Their multilingual team guided me step-by-step through Emirates ID, DHA medical, and visa stamping. Truly exceptional!',
     reviewTextAr:
-      'كمقيمة جديدة في دبي، شعرت بالقلق من كثرة المعاملات حتى زرت مركز الكرامة. أرشدني فريقهم المتحدث بلغات متعددة خطوة بخطوة من الهيئة الاتحادية حتى الفحص الطبي وتثبيت الإقامة. تجربة ممتازة!',
+      'كمقيمة جديدة في دبي، شعرت بالقلق من كثرة المعاملات حتى زرت مركز الكرامة الطبي والإمارات لخدمات السكرتارية. أرشدني فريقهم المتحدث بلغات متعددة خطوة بخطوة من الهيئة الاتحادية حتى الفحص الطبي وتثبيت الإقامة. تجربة ممتازة!',
     helpfulCount: 29,
     verified: true,
   },
@@ -368,9 +368,9 @@ export const ALL_GOOGLE_REVIEWS: GoogleReview[] = [
     serviceCategoryEn: 'Dubai Chamber Certificate of Origin & Attestation',
     serviceCategoryAr: 'شهادة المنشأ وتصديقات غرفة دبي',
     reviewTextEn:
-      'We regularly process export Certificates of Origin and chamber membership renewals through Karama Business Center. Fast approvals, instant electronic stamps, and zero delays for our international shipping cargo.',
+      'We regularly process export Certificates of Origin and chamber membership renewals through Emirates Business Center. Fast approvals, instant electronic stamps, and zero delays for our international shipping cargo.',
     reviewTextAr:
-      'ننجز شهادات المنشأ التصديرية وتجديد عضوية غرفة تجارة دبي بانتظام عبر مركز الكرامة. اعتماد إلكتروني فوري ودون أي تأخير لشحناتنا التجارية الدولية.',
+      'ننجز شهادات المنشأ التصديرية وتجديد عضوية غرفة تجارة دبي بانتظام عبر مركز الإمارات للأعمال. اعتماد إلكتروني فوري ودون أي تأخير لشحناتنا التجارية الدولية.',
     helpfulCount: 18,
     verified: true,
   },

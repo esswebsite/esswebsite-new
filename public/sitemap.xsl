@@ -298,7 +298,7 @@
 
           <div class="footer">
             <div>
-              Generated for <strong>Emirates Secretarial Services LLC (ESS)</strong> · Karama Business Center
+              Generated for <strong>Emirates Secretarial Services LLC (ESS)</strong> · Karama Medical Fitness Center · Emirates Business Center
             </div>
             <div>
               <a href="https://ess.ae/">Return to Home</a> · 

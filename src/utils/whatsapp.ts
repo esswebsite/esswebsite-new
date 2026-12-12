@@ -1,6 +1,6 @@
 /**
  * WhatsApp & Phone Communication Utilities
- * Official Contact: Karama Business Center & Emirates Secretarial Services
+ * Official Contact: Emirates Secretarial Services & Emirates Business Center
  * Phone / WhatsApp: +971 4 342 6666 (International: 97143426666)
  */
 
@@ -112,7 +112,7 @@ export const formatContactWhatsAppMessage = (c: ContactFormPayload): string => {
   const channelText = c.channel ? channelLabels[c.channel] || c.channel : 'Karama Flagship Center';
 
   const lines = [
-    '📩 *NEW DIRECT INQUIRY - ESS & KBC*',
+    '📩 *NEW DIRECT INQUIRY - EMIRATES SECRETARIAL SERVICES (ESS)*',
     '--------------------------------------',
     `👤 *Name:* ${c.name}`,
     `📞 *Phone / WhatsApp:* ${c.phone}`,
@@ -138,7 +138,50 @@ export const formatCallbackWhatsAppMessage = (name: string, phone: string): stri
     `📞 *Phone Number:* ${phone}`,
     '⏱️ *Requested Action:* Please call me back within 15 minutes regarding government transactions.',
     '--------------------------------------',
-    'Karama Business Center & Emirates Secretarial Services',
+    'Emirates Secretarial Services & Emirates Business Center',
   ];
+  return lines.join('\n');
+};
+
+export interface BusinessSetupLeadPayload {
+  source: 'Hero Consultation Form' | 'Package Offer Inquiry' | 'Cost Calculator Estimate' | 'Call Back Request';
+  name: string;
+  phone: string;
+  email?: string;
+  businessType?: string;
+  startTimeline?: string;
+  selectedPackage?: string;
+  jurisdiction?: string;
+  visaCount?: string;
+  officeType?: string;
+  addons?: string[];
+  estimatedTotalAed?: number;
+  notes?: string;
+}
+
+/**
+ * Formats Business Setup Dubai landing page form/calculator submissions for direct WhatsApp
+ */
+export const formatBusinessSetupWhatsAppMessage = (lead: BusinessSetupLeadPayload): string => {
+  const lines = [
+    '🏢 *DUBAI BUSINESS SETUP INQUIRY — EMIRATES BUSINESS CENTER (ESS)*',
+    `📍 *Source:* ${lead.source} (ess.ae/Business-setup-dubai)`,
+    '--------------------------------------',
+    `👤 *Name:* ${lead.name}`,
+    `📞 *Phone / WhatsApp:* ${lead.phone}`,
+    lead.email ? `✉️ *Email:* ${lead.email}` : '',
+    lead.selectedPackage ? `📦 *Selected Package:* ${lead.selectedPackage}` : '',
+    lead.jurisdiction ? `🏛️ *Jurisdiction:* ${lead.jurisdiction}` : '',
+    lead.businessType ? `💼 *Business Activity:* ${lead.businessType}` : '',
+    lead.visaCount ? `🛂 *Residency Visas:* ${lead.visaCount}` : '',
+    lead.officeType ? `🏢 *Office / Workspace:* ${lead.officeType}` : '',
+    lead.addons && lead.addons.length > 0 ? `✨ *Add-ons:* ${lead.addons.join(', ')}` : '',
+    lead.estimatedTotalAed ? `💰 *Estimated Cost:* AED ${lead.estimatedTotalAed.toLocaleString()}` : '',
+    lead.startTimeline ? `🗓️ *Planned Start:* ${lead.startTimeline}` : '',
+    lead.notes ? `📝 *Notes:* ${lead.notes}` : '',
+    '--------------------------------------',
+    'Please share the complete license breakdown and next steps on WhatsApp. Thank you!',
+  ].filter(Boolean);
+
   return lines.join('\n');
 };

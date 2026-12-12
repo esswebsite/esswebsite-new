@@ -174,7 +174,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
   };
 
   const handleDirectWhatsAppQuick = () => {
-    const quickMsg = `Hello Karama Business Center & ESS, I would like to quickly book an appointment for: ${
+    const quickMsg = `Hello Emirates Business Center & ESS, I would like to quickly book an appointment for: ${
       isAr ? activeService.titleAr : activeService.titleEn
     } (${activeService.id}). Please assist me directly on WhatsApp.`;
     openWhatsApp(quickMsg);
@@ -551,7 +551,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
                   </p>
                   <p>
                     <strong>{language === 'ar' ? 'المقر:' : 'Location:'}</strong>{' '}
-                    {language === 'ar' ? 'مركز الكرامة للأعمال (المقر الرئيسي بالكرامة)' : 'Karama Business Center (Main Branch, Al Karama)'}
+                    {language === 'ar' ? 'مركز الإمارات للأعمال (المقر الرئيسي بالكرامة)' : 'Emirates Business Center (Main Branch, Al Karama)'}
                   </p>
                   <p>
                     <strong>{language === 'ar' ? 'الموعد:' : 'Date & Time:'}</strong>{' '}

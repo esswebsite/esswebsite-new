@@ -52,7 +52,7 @@ export const VipExperience: React.FC<VipExperienceProps> = ({
             <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-100">
               <img
                 src={vipMajlisLoungeImg}
-                alt="Karama Business Center & ESS Authentic Private VIP Majlis Lounge in Dubai"
+                alt="Emirates Business Center & ESS Authentic Private VIP Majlis Lounge in Dubai"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 referrerPolicy="no-referrer"
                 loading="lazy"
@@ -108,8 +108,8 @@ export const VipExperience: React.FC<VipExperienceProps> = ({
                   <a
                     href={getWhatsAppUrl(
                       language === 'ar'
-                        ? 'مرحباً، أود الاستفسار وحجز مجلس كبار الشخصيات VIP Majlis في مركز كرامة للأعمال.'
-                        : 'Hello, I would like to inquire about and book the VIP Majlis Executive Lounge at Karama Business Center.'
+                        ? 'مرحباً، أود الاستفسار وحجز مجلس كبار الشخصيات VIP Majlis في مركز الإمارات للأعمال.'
+                        : 'Hello, I would like to inquire about and book the VIP Majlis Executive Lounge at Emirates Business Center.'
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -195,8 +195,8 @@ export const VipExperience: React.FC<VipExperienceProps> = ({
                   <a
                     href={getWhatsAppUrl(
                       language === 'ar'
-                        ? 'مرحباً، أود الاستفسار عن الخدمات الحكومية والتنفيذية في مركز كرامة للأعمال.'
-                        : 'Hello, I would like to inquire about executive government services at Karama Business Center.'
+                        ? 'مرحباً، أود الاستفسار عن الخدمات الحكومية والتنفيذية في مركز الإمارات للأعمال.'
+                        : 'Hello, I would like to inquire about executive government services at Emirates Business Center.'
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -250,7 +250,7 @@ export const VipExperience: React.FC<VipExperienceProps> = ({
             <div className="w-full sm:w-2/5 rounded-lg overflow-hidden border border-slate-200 shrink-0">
               <img
                 src={goldenVisaOfficeImg}
-                alt="Karama Business Center Golden Visa Holder Executive Suite"
+                alt="Emirates Business Center Golden Visa Holder Executive Suite"
                 className="w-full h-44 object-cover object-center"
                 referrerPolicy="no-referrer"
                 loading="lazy"

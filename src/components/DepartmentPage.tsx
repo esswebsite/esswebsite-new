@@ -393,7 +393,7 @@ export const DepartmentPage: React.FC<DepartmentPageProps> = ({
 
               <div className="space-y-2.5">
                 <a
-                  href={getWhatsAppUrl(`Hello, I would like to inquire about services under ${language === 'ar' ? currentDept.nameAr : currentDept.nameEn} at Karama Business Center`)}
+                  href={getWhatsAppUrl(`Hello, I would like to inquire about services under ${language === 'ar' ? currentDept.nameAr : currentDept.nameEn} at Emirates Business Center`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full py-3 px-4 text-xs sm:text-sm font-bold bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-lg transition-all shadow-md flex items-center justify-center gap-2 cursor-pointer active:scale-[0.98]"
@@ -754,7 +754,7 @@ export const DepartmentPage: React.FC<DepartmentPageProps> = ({
 
                       {/* Direct WhatsApp CTA */}
                       <a
-                        href={getWhatsAppUrl(`Hello, I would like to inquire about ${service.titleEn} at Karama Business Center`)}
+                        href={getWhatsAppUrl(`Hello, I would like to inquire about ${service.titleEn} at Emirates Business Center`)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="w-full py-1.5 px-3 text-[11px] font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 rounded-lg transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
@@ -908,8 +908,8 @@ export const DepartmentPage: React.FC<DepartmentPageProps> = ({
                         ? 'الطابق الأرضي، بناية الفجر، مقابل بريد الكرامة المركزي، الكرامة، دبي · الإثنين - الجمعة: 8:00 ص - 8:00 م | السبت: 8:00 ص - 5:00 م'
                         : 'Ground Floor, Al Fajer Building, Opposite Central Karama Post Office, Al Karama, Dubai · Mon-Fri: 8:00 AM - 8:00 PM | Sat: 8:00 AM - 5:00 PM')
                     : (language === 'ar'
-                        ? 'مركز الكرامة للأعمال، الكرامة، بجوار بريد الكرامة، دبي · مواقف متاحة لمتعاملي المركز'
-                        : 'Karama Business Center, Al Karama, Next to Karama Post Office, Dubai · Easy Visitor Parking')}
+                        ? 'مركز الإمارات للأعمال، الكرامة، بجوار بريد الكرامة، دبي · مواقف متاحة لمتعاملي المركز'
+                        : 'Emirates Business Center, Al Karama, Next to Karama Post Office, Dubai · Easy Visitor Parking')}
                 </p>
                 <p className="text-[11px] text-teal-300 mt-1">
                   {language === 'ar' ? deptDetails.contactDeskAr : deptDetails.contactDeskEn}

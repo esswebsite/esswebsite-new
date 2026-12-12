@@ -254,7 +254,7 @@ export const FaqPage: React.FC<FaqPageProps> = ({
 
           <div className="flex items-center gap-2">
             <span className="text-[11px] text-slate-500">
-              {isAr ? '14 إدارة حكومية متكاملة بمجمع الكرامة' : '14 Government Desks Co-located at KBC'}
+              {isAr ? '14 إدارة حكومية متكاملة بمجمع الكرامة' : '14 Government Desks Co-located at Emirates Business Center'}
             </span>
           </div>
         </div>
@@ -395,7 +395,7 @@ export const FaqPage: React.FC<FaqPageProps> = ({
               </h3>
               <p className="text-xs sm:text-sm text-teal-100 leading-relaxed">
                 {isAr
-                  ? 'مستشارونا القانونيون وخبراء العلاقات الحكومية (PRO) في مركز الكرامة للأعمال متواجدون للرد على كافة استفسارات الإقامات، تأسيس الشركات، عقود العمل، وتسوية الغرامات.'
+                  ? 'مستشارونا القانونيون وخبراء العلاقات الحكومية (PRO) في مركز الإمارات للأعمال متواجدون للرد على كافة استفسارات الإقامات، تأسيس الشركات، عقود العمل، وتسوية الغرامات.'
                   : 'Speak directly with our senior government PROs and immigration consultants for an upfront evaluation of your file, statutory tariffs, and exact document prerequisites.'}
               </p>
             </div>
