@@ -271,6 +271,11 @@ export const CORE_PAGES_META: Record<string, { title: string; desc: string; keyw
     desc: 'Start your business in Dubai, UAE from AED 3,838 with Emirates Business Center & ESS. Free Zone & Mainland packages, 60-min setup, visas & medical support.',
     keywords: 'Business Setup in Dubai, Business Setup UAE, Dubai Company Formation, Free Zone License Dubai, Dubai Mainland License, Emirates Business Center, Emirates Secretarial Services',
   },
+  '/tawajood-mobile-medical': {
+    title: 'TAWAJOOD Mobile Medical Truck Dubai | Blood Test & X-Ray',
+    desc: 'TAWAJOOD by Karama Medical Fitness Center & ESS brings Reception, Blood Test & Chest X-Ray on board anywhere in Dubai 24/7. 30–70 staff per 3-hour slot.',
+    keywords: 'TAWAJOOD mobile medical truck Dubai, door to door visa medical Dubai, mobile chest X-ray blood test UAE, on-site corporate visa medical Dubai, Karama Medical Fitness Center, Emirates Secretarial Services',
+  },
 };
 
 // Specific metadata for 14 authorized departments (55-60 chars title, 120-160 chars desc)
@@ -1418,6 +1423,124 @@ export function getSchemaForRoute(
     };
   }
 
+  // TAWAJOOD Mobile Medical Services Page (/tawajood-mobile-medical)
+  if (cleanRoute.toLowerCase() === '/tawajood-mobile-medical') {
+    const tawajoodCanonical = `${CANONICAL_BASE}/tawajood-mobile-medical`;
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${tawajoodCanonical}#breadcrumb`,
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: 'https://ess.ae',
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'Karama Medical Fitness Center',
+              item: `${CANONICAL_BASE}/salem-medical-fitness-karama`,
+            },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: 'TAWAJOOD Door to Door Medical Services',
+              item: tawajoodCanonical,
+            },
+          ],
+        },
+        {
+          '@type': 'Service',
+          '@id': `${tawajoodCanonical}#service`,
+          name: 'TAWAJOOD — Door to Door Mobile Medical Truck Services in Dubai',
+          serviceType: 'Mobile Visa Medical Fitness Testing (Reception, Blood Test & Chest X-Ray On Board)',
+          description:
+            'The first fully functional mobile medical truck in the UAE by Karama Medical Fitness Center in association with Emirates Secretarial Services. Complete first-time and renewal visa medical testing with reception, blood test, and chest X-ray on board, available 24/7 anywhere in Dubai.',
+          image: `${CANONICAL_BASE}/assets/images/knowledge-hub/truck-cutout%20(1).webp`,
+          provider: {
+            '@id': 'https://ess.ae/#organization',
+          },
+          areaServed: {
+            '@type': 'City',
+            name: 'Dubai, United Arab Emirates',
+          },
+          hoursAvailable: {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+            opens: '00:00',
+            closes: '23:59',
+          },
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${tawajoodCanonical}#faq`,
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'What is TAWAJOOD?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'TAWAJOOD is the first fully functional mobile medical truck in the UAE, with reception, blood test and X-ray facilities on board, providing door-to-door visa medical testing in Dubai.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Who can book TAWAJOOD?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Companies, corporate organisations, labour camps and individuals in Dubai — including elderly or injured people who cannot travel — provided their typing services are done with Emirates Secretarial Services.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How many employees can be tested?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'One three-hour slot covers 30 to 70 employees. Companies with 50, 100 or more staff can book two or more slots according to their needs.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Is X-ray included?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes. First-time visa applicants complete both blood test and chest X-ray inside the truck. Renewal cases need the blood test only, as X-ray is not required for renewal.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Where does the truck park, and does it need power?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'The truck can park anywhere suitable at your premises or location; only parking space is needed. It has an inbuilt power generator, so no external power supply is required.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What are the working hours?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'TAWAJOOD is available 24/7, including night shifts and weekends, anywhere in Dubai.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How do we book, and what is the price?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Booking will be through our online application, link shared soon, for customers whose typing is done with us. Pricing is shared directly through consultation based on group size and slots.',
+              },
+            },
+          ],
+        },
+      ],
+    };
+  }
+
   const pageName = cleanRoute.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
   return {
     '@context': 'https://schema.org',
@@ -1467,6 +1590,16 @@ export function getSeoForRoute(route: string): RouteSeoData {
   // Normalize case-insensitive landing page URL to exact canonical /Business-setup-dubai
   if (cleanRoute.toLowerCase() === '/business-setup-dubai') {
     cleanRoute = '/Business-setup-dubai';
+  }
+
+  // Normalize TAWAJOOD aliases to exact canonical /tawajood-mobile-medical
+  if (
+    cleanRoute.toLowerCase() === '/tawajood' ||
+    cleanRoute.toLowerCase() === '/tawajood-mobile-medical' ||
+    cleanRoute.toLowerCase() === '/mobile-medical-truck' ||
+    cleanRoute.toLowerCase() === '/salem-medical-fitness-karama/tawajood-mobile-medical'
+  ) {
+    cleanRoute = '/tawajood-mobile-medical';
   }
 
   const canonicalUrl = cleanRoute === '/' ? `${CANONICAL_BASE}/` : `${CANONICAL_BASE}${cleanRoute}`;

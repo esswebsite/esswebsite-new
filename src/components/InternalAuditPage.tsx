@@ -140,6 +140,7 @@ const CORE_PAGE_DEFINITIONS: { path: string; name: string; nameAr: string; pageV
   { path: '/events', name: 'Community Events & Delegations', nameAr: 'الفعاليات والوفود', pageView: { type: 'events' }, ogType: 'website' },
   { path: '/gallery', name: 'Center Photo Gallery', nameAr: 'معرض الصور', pageView: { type: 'gallery' }, ogType: 'website' },
   { path: '/Business-setup-dubai', name: 'Business Setup Dubai Landing Page', nameAr: 'صفحة تأسيس الشركات في دبي', pageView: { type: 'business_setup_lp' }, ogType: 'website' },
+  { path: '/tawajood-mobile-medical', name: 'TAWAJOOD Mobile Medical Truck Service Page', nameAr: 'صفحة خدمة تواجد للفحص الطبي المتنقل', pageView: { type: 'tawajood' }, ogType: 'website' },
 ];
 
 export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
@@ -486,6 +487,8 @@ export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
         '/clients': 'clients',
         '/events': 'events',
         '/gallery': 'gallery',
+        '/Business-setup-dubai': 'business-setup-dubai',
+        '/tawajood-mobile-medical': 'tawajood-mobile-medical',
       };
       onNavigatePage(pageMap[record.path] || 'home');
     }

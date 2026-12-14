@@ -29,6 +29,7 @@ import { ClientsPage } from './components/ClientsPage';
 import { EventsPage } from './components/EventsPage';
 import { InternalAuditPage } from './components/InternalAuditPage';
 import { BusinessSetupLandingPage } from './components/BusinessSetupLandingPage';
+import { TawajoodServicePage } from './components/TawajoodServicePage';
 import { SERVICES } from './data/departmentsData';
 import { applyRouteSeo } from './utils/routeSeo';
 import { resolveRoute, getDepartmentPath, getServicePath } from './utils/router';
@@ -168,7 +169,13 @@ export default function App() {
     const path = getDepartmentPath(deptId, language);
     navigateTo(path, { type: 'department', deptId });
   };
+  const navigateToTawajood = () =>
+    navigateTo(language === 'ar' ? '/ar/tawajood-mobile-medical' : '/tawajood-mobile-medical', { type: 'tawajood' });
   const navigateToService = (serviceId: string) => {
+    if (serviceId === 'salem-tawajood-mobile-medical' || serviceId === 'tawajood-mobile-medical') {
+      navigateToTawajood();
+      return;
+    }
     const path = getServicePath(serviceId, undefined, language);
     const service = SERVICES.find((s) => s.id === serviceId);
     navigateTo(path, { type: 'service', serviceId, deptId: service?.departmentId });
@@ -201,6 +208,8 @@ export default function App() {
       navigateToEvents();
     } else if (page === 'business-setup-dubai' || page === 'Business-setup-dubai') {
       navigateTo('/Business-setup-dubai', { type: 'business_setup_lp' });
+    } else if (page === 'tawajood' || page === 'tawajood-mobile-medical') {
+      navigateToTawajood();
     } else if (page === 'pricelist' || page === 'prices' || page === 'pricing' || page === 'calculator') {
       navigateToDepartments();
     } else if (page.startsWith('department/')) {
@@ -333,10 +342,11 @@ export default function App() {
               onOpenBooking={() => handleOpenBooking()}
             />
 
-            {/* 2026 Executive Experience: VIP Majlis */}
+            {/* 2026 Executive Experience: VIP Majlis & TAWAJOOD Mobile Medical Truck */}
             <VipExperience
               language={language}
               onBookMajlis={handleBookMajlis}
+              onExploreTawajood={navigateToTawajood}
             />
 
             {/* Official Help & Frequently Asked Questions */}
@@ -494,6 +504,15 @@ export default function App() {
             onNavigateToDepartment={navigateToDepartment}
             onNavigateToService={navigateToService}
             onOpenBooking={handleOpenBooking}
+          />
+        )}
+
+        {pageView.type === 'tawajood' && (
+          <TawajoodServicePage
+            language={language}
+            onNavigateToHome={navigateToHome}
+            onNavigateToDepartment={navigateToDepartment}
+            onNavigateToContact={navigateToContact}
           />
         )}
 

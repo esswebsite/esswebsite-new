@@ -185,3 +185,43 @@ export const formatBusinessSetupWhatsAppMessage = (lead: BusinessSetupLeadPayloa
 
   return lines.join('\n');
 };
+
+export interface TawajoodConsultationPayload {
+  name: string;
+  phone: string;
+  companyName?: string;
+  employeeCount: string;
+  recommendedSlots: string;
+  dubaiLocation: string;
+  preferredDate?: string;
+  shiftTiming: string;
+  applicantMix: string;
+  typingStatus: string;
+  notes?: string;
+}
+
+/**
+ * Formats TAWAJOOD Door to Door Mobile Medical Truck consultation request for direct WhatsApp
+ */
+export const formatTawajoodWhatsAppMessage = (req: TawajoodConsultationPayload): string => {
+  const lines = [
+    '🚑 *TAWAJOOD MOBILE MEDICAL TRUCK — SLOT & PRICING CONSULTATION*',
+    'Karama Medical Fitness Center · Emirates Secretarial Services',
+    '--------------------------------------',
+    `👤 *Contact Name:* ${req.name}`,
+    `📞 *Phone / WhatsApp:* ${req.phone}`,
+    req.companyName ? `🏢 *Company / Site:* ${req.companyName}` : '',
+    `👥 *Group Size:* ${req.employeeCount} (${req.recommendedSlots})`,
+    `📍 *Dubai Location:* ${req.dubaiLocation}`,
+    req.preferredDate ? `📅 *Preferred Date:* ${req.preferredDate}` : '',
+    `⏰ *Preferred Shift / Timing:* ${req.shiftTiming}`,
+    `🩺 *First-Time vs Renewal Mix:* ${req.applicantMix}`,
+    `📝 *Typing Status (ESS):* ${req.typingStatus}`,
+    req.notes ? `💬 *Notes:* ${req.notes}` : '',
+    '--------------------------------------',
+    'Please confirm TAWAJOOD slot availability, parking coordination, and consultation pricing. Thank you!',
+  ].filter(Boolean);
+
+  return lines.join('\n');
+};
+

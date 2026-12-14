@@ -158,6 +158,17 @@ export function resolveRoute(
       canonicalPath: `${lang === 'ar' ? '/ar' : ''}/Business-setup-dubai`,
     };
   }
+  if (
+    primary.toLowerCase() === 'tawajood' ||
+    primary.toLowerCase() === 'tawajood-mobile-medical' ||
+    primary.toLowerCase() === 'mobile-medical-truck'
+  ) {
+    return {
+      pageView: { type: 'tawajood' },
+      language: lang,
+      canonicalPath: `${lang === 'ar' ? '/ar' : ''}/tawajood-mobile-medical`,
+    };
+  }
   if (primary === 'blog' || primary === 'knowledge-hub') {
     const slug = segments[1];
     return {
@@ -223,6 +234,13 @@ export function resolveRoute(
     if (segments.length >= 2) {
       // It is a Service page under this department
       const serviceSlug = segments[1];
+      if (serviceSlug === 'tawajood-mobile-medical' || serviceSlug === 'salem-tawajood-mobile-medical') {
+        return {
+          pageView: { type: 'tawajood' },
+          language: lang,
+          canonicalPath: `${lang === 'ar' ? '/ar' : ''}/tawajood-mobile-medical`,
+        };
+      }
       const matchedService = matchServiceBySlug(matchedDept.id, serviceSlug);
       if (matchedService) {
         return {
@@ -310,6 +328,8 @@ export function buildPath(pageView: PageView, lang: Language): string {
       return `${prefix}/internal`;
     case 'business_setup_lp':
       return `${prefix}/Business-setup-dubai`;
+    case 'tawajood':
+      return `${prefix}/tawajood-mobile-medical`;
     case 'not_found':
       return pageView.requestedPath || (prefix || '/');
     default:

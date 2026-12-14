@@ -163,5 +163,6 @@ export type PageView =
   | { type: 'pricelist' }
   | { type: 'internal' }
   | { type: 'business_setup_lp' }
+  | { type: 'tawajood' }
   | { type: 'not_found'; requestedPath?: string };
 

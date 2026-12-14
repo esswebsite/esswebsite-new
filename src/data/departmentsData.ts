@@ -3186,6 +3186,47 @@ const RAW_SERVICES: ServiceItem[] = [
     ]
   },
   {
+    id: 'salem-tawajood-mobile-medical',
+    departmentId: 'salem',
+    titleEn: 'TAWAJOOD — Door to Door Mobile Medical Truck (Blood Test & X-Ray On Board)',
+    titleAr: 'تواجد — شاحنة الفحص الطبي المتنقل (استقبال وفحص دم وأشعة سينية على متنها)',
+    category: 'medical',
+    shortDescEn: 'The first fully functional mobile medical truck in the UAE by Karama Medical Fitness Center & Emirates Secretarial Services — carrying Reception, Blood Test, and Chest X-Ray all on board, available 24/7 anywhere in Dubai (30–70 staff per 3-hour slot).',
+    shortDescAr: 'أول شاحنة فحص طبي متنقلة متكاملة في دولة الإمارات من مركز الكرامة للياقة الطبية والإمارات لخدمات السكرتارية — تضم الاستقبال وفحص الدم والأشعة السينية على متنها، متاحة 24/7 في جميع أنحاء دبي (30–70 موظفاً لكل فترة 3 ساعات).',
+    govFee: 0,
+    serviceFee: 0,
+    vipFastTrackFee: 0,
+    isPriceUponConsultation: true,
+    processingTimeEn: '24/7 Dubai · 3-Hour Slots (30–70 Staff)',
+    processingTimeAr: '24/7 في دبي · فترات 3 ساعات (30–70 موظفاً)',
+    authorityEn: 'Karama Medical Fitness Center (KMFC) & Emirates Secretarial Services',
+    authorityAr: 'مركز الكرامة للياقة الطبية والإمارات لخدمات السكرتارية',
+    requiredDocumentsEn: [
+      'Typing services completed with Emirates Secretarial Services',
+      'Original identification & documents as instructed by our typing team',
+      'Suitable accessible parking space in Dubai (no external power needed — inbuilt generator)'
+    ],
+    requiredDocumentsAr: [
+      'إنجاز خدمات الطباعة الحكومية لدى الإمارات لخدمات السكرتارية',
+      'الهوية الأصلية والمستندات المطلوبة وفق توجيهات فريق الطباعة',
+      'مساحة موقف مناسبة وآمنة في دبي (لا حاجة لكهرباء خارجية — مولد مدمج)'
+    ],
+    keyBenefitsEn: [
+      'Reception, Blood Test, and Chest X-Ray all on board — first-time & renewal visa medicals in one visit',
+      'Available 24/7 across Dubai including night shifts and weekends (30–70 employees per 3-hour slot)',
+      'Ideal for large corporates (50–200+ staff), labour camps, and elderly or injured home visits',
+      'Self-powered with inbuilt generator; pricing shared transparently through consultation'
+    ],
+    keyBenefitsAr: [
+      'الاستقبال وفحص الدم والأشعة السينية للصدر على متن الشاحنة — للفحص الأول والتجديد في زيارة واحدة',
+      'متاحة 24/7 في جميع أنحاء دبي بما يشمل الورديات الليلية وعطلات الأسبوع (30–70 موظفاً لكل فترة 3 ساعات)',
+      'مثالية للشركات الكبرى ومساكن العمال والزيارات المنزلية لكبار السن والمصابين',
+      'مولد كهربائي مدمج بالكامل؛ والتسعير عبر الاستشارة المباشرة بدون أي رسوم خفية'
+    ],
+    isPopular: true,
+    isVipEligible: true
+  },
+  {
     id: 'salem-home-office-screening',
     departmentId: 'salem',
     titleEn: 'Mobile Home & Corporate Office Medical Fitness Screening',

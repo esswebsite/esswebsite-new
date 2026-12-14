@@ -311,6 +311,11 @@ const CORE_PAGES_META = {
     desc: 'Start your business in Dubai, UAE from AED 3,838 with Emirates Business Center & ESS. Free Zone & Mainland packages, 60-min setup, visas & medical support.',
     keywords: 'Business Setup in Dubai, Business Setup UAE, Dubai Company Formation, Free Zone License Dubai, Dubai Mainland License, Emirates Business Center, Emirates Secretarial Services',
   },
+  '/tawajood-mobile-medical': {
+    title: 'TAWAJOOD Mobile Medical Truck Dubai | Blood Test & X-Ray',
+    desc: 'TAWAJOOD by Karama Medical Fitness Center & ESS brings Reception, Blood Test & Chest X-Ray on board anywhere in Dubai 24/7. 30–70 staff per 3-hour slot.',
+    keywords: 'TAWAJOOD mobile medical truck Dubai, door to door visa medical Dubai, mobile chest X-ray blood test UAE, on-site corporate visa medical Dubai, Karama Medical Fitness Center, Emirates Secretarial Services',
+  },
 };
 
 // Specific metadata for 14 authorized departments (50-60 chars title, 120-160 chars desc)
@@ -1241,6 +1246,54 @@ function getSchemaForRoute(route, canonicalUrl, options) {
   }
 
   // 8. General Core Pages (/about, /departments, /pricelist, /faq, etc.)
+  if (cleanRoute.toLowerCase() === '/tawajood-mobile-medical') {
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${canonicalUrl}#breadcrumb`,
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: 'https://ess.ae',
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'Karama Medical Fitness Center',
+              item: 'https://ess.ae/salem-medical-fitness-karama',
+            },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: 'TAWAJOOD Door to Door Medical Services',
+              item: canonicalUrl,
+            },
+          ],
+        },
+        {
+          '@type': 'Service',
+          '@id': `${canonicalUrl}#service`,
+          name: 'TAWAJOOD — Door to Door Mobile Medical Truck Services in Dubai',
+          serviceType: 'Mobile Visa Medical Fitness Testing (Reception, Blood Test & Chest X-Ray On Board)',
+          description:
+            'The first fully functional mobile medical truck in the UAE by Karama Medical Fitness Center in association with Emirates Secretarial Services. Complete first-time and renewal visa medical testing with reception, blood test, and chest X-ray on board, available 24/7 anywhere in Dubai.',
+          image: 'https://ess.ae/assets/images/knowledge-hub/truck-cutout%20(1).webp',
+          provider: {
+            '@id': 'https://ess.ae/#organization',
+          },
+          areaServed: {
+            '@type': 'City',
+            name: 'Dubai, United Arab Emirates',
+          },
+        },
+      ],
+    };
+  }
+
   const pageName = cleanRoute.replace(/^\//, '').replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
   return {
     '@context': 'https://schema.org',
