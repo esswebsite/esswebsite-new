@@ -316,6 +316,31 @@ const CORE_PAGES_META = {
     desc: 'TAWAJOOD by Karama Medical Fitness Center & ESS brings Reception, Blood Test & Chest X-Ray on board anywhere in Dubai 24/7. 30–70 staff per 3-hour slot.',
     keywords: 'TAWAJOOD mobile medical truck Dubai, door to door visa medical Dubai, mobile chest X-ray blood test UAE, on-site corporate visa medical Dubai, Karama Medical Fitness Center, Emirates Secretarial Services',
   },
+  '/privacy-policy': {
+    title: 'Privacy Policy | Karama Medical & Emirates Secretarial',
+    desc: 'Read the Privacy Policy of Emirates Secretarial Services & Karama Medical Fitness Center detailing data collection, security, retention, and user rights.',
+    keywords: 'Privacy Policy, Karama Medical Fitness Center, Emirates Secretarial Services, Emirates Business Center, ess.ae data protection Dubai',
+  },
+  '/return-policy': {
+    title: 'Return & Refund Policy | Karama Medical & ESS Dubai UAE',
+    desc: 'Review the service cancellation and refund terms for Emirates Secretarial Services and Karama Medical Fitness Center in Dubai, including 24-hour notice rules.',
+    keywords: 'Return Policy, Refund Policy, Cancellation Terms, Karama Medical Fitness Center, Emirates Secretarial Services, Emirates Business Center',
+  },
+  '/terms-and-conditions': {
+    title: 'Terms & Conditions | Emirates Secretarial & Medical Hub',
+    desc: 'Official Terms and Conditions governing website use, service appointments, intellectual property, and liability at ess.ae and Karama Medical Fitness Center.',
+    keywords: 'Terms and Conditions, Website Terms of Use, Emirates Secretarial Services, Emirates Business Center, Karama Medical Fitness Center',
+  },
+  '/cookie-policy': {
+    title: 'Cookie Policy | Emirates Secretarial Services ess.ae',
+    desc: 'Learn how Emirates Secretarial Services & Karama Medical Fitness Center use necessary, functional, performance, and analytics cookies on ess.ae.',
+    keywords: 'Cookie Policy, Cookie Usage Policy, ess.ae cookies, Emirates Secretarial Services, Karama Medical Fitness Center',
+  },
+  '/disclaimer': {
+    title: 'Website Disclaimer | Karama Medical & ESS Dubai UAE',
+    desc: 'Read the official disclaimer regarding general information, accuracy, and service updates on ess.ae for Emirates Secretarial Services & Karama Medical Center.',
+    keywords: 'Disclaimer, Legal Notice, ess.ae, Emirates Secretarial Services, Emirates Business Center, Karama Medical Center',
+  },
 };
 
 // Specific metadata for 14 authorized departments (50-60 chars title, 120-160 chars desc)

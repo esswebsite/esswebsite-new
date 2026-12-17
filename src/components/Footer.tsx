@@ -252,8 +252,70 @@ export const Footer: React.FC<FooterProps> = ({
           </div>
         </div>
 
+        {/* Legal & Compliance Pages Bar */}
+        <div className="mt-10 pt-6 border-t border-slate-800/80 flex flex-wrap items-center justify-center sm:justify-between gap-x-6 gap-y-2.5">
+          <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">
+            {isAr ? 'السياسات واللوائح القانونية' : 'Legal & Compliance'}
+          </span>
+          <nav
+            aria-label={isAr ? 'روابط السياسات القانونية' : 'Legal Policies Links'}
+            className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-slate-300"
+          >
+            <a
+              href={isAr ? '/ar/privacy-policy' : '/privacy-policy'}
+              onClick={(e) => {
+                e.preventDefault();
+                handlePageClick('privacy-policy');
+              }}
+              className="hover:text-[#14B8A6] transition-colors whitespace-nowrap"
+            >
+              {isAr ? 'سياسة الخصوصية' : 'Privacy Policy'}
+            </a>
+            <a
+              href={isAr ? '/ar/return-policy' : '/return-policy'}
+              onClick={(e) => {
+                e.preventDefault();
+                handlePageClick('return-policy');
+              }}
+              className="hover:text-[#14B8A6] transition-colors whitespace-nowrap"
+            >
+              {isAr ? 'سياسة الإرجاع' : 'Return Policy'}
+            </a>
+            <a
+              href={isAr ? '/ar/terms-and-conditions' : '/terms-and-conditions'}
+              onClick={(e) => {
+                e.preventDefault();
+                handlePageClick('terms-and-conditions');
+              }}
+              className="hover:text-[#14B8A6] transition-colors whitespace-nowrap"
+            >
+              {isAr ? 'الشروط والأحكام' : 'Terms & Conditions'}
+            </a>
+            <a
+              href={isAr ? '/ar/cookie-policy' : '/cookie-policy'}
+              onClick={(e) => {
+                e.preventDefault();
+                handlePageClick('cookie-policy');
+              }}
+              className="hover:text-[#14B8A6] transition-colors whitespace-nowrap"
+            >
+              {isAr ? 'سياسة ملفات الارتباط' : 'Cookie Policy'}
+            </a>
+            <a
+              href={isAr ? '/ar/disclaimer' : '/disclaimer'}
+              onClick={(e) => {
+                e.preventDefault();
+                handlePageClick('disclaimer');
+              }}
+              className="hover:text-[#14B8A6] transition-colors whitespace-nowrap"
+            >
+              {isAr ? 'إخلاء المسؤولية' : 'Disclaimer'}
+            </a>
+          </nav>
+        </div>
+
         {/* Bottom Legal Notice */}
-        <div className="mt-8 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-400 text-[11px]">
+        <div className="mt-5 pt-5 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-400 text-[11px]">
           <p>{t.footerCopyright}</p>
           <div className="flex items-center gap-4 flex-wrap">
             <a

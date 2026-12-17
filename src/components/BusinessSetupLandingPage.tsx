@@ -39,6 +39,7 @@ interface BusinessSetupLandingPageProps {
   language: Language;
   onLanguageToggle: () => void;
   onNavigateToHome: () => void;
+  onNavigatePage?: (page: string) => void;
 }
 
 interface PackageTier {
@@ -292,6 +293,7 @@ export const BusinessSetupLandingPage: React.FC<BusinessSetupLandingPageProps> =
   language,
   onLanguageToggle,
   onNavigateToHome,
+  onNavigatePage,
 }) => {
   const isAr = language === 'ar';
 
@@ -1411,13 +1413,38 @@ export const BusinessSetupLandingPage: React.FC<BusinessSetupLandingPageProps> =
             </div>
           </div>
 
-          <div className="pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-teal-100/65">
+          <div className="pt-5 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-teal-100/65">
             <span>
               {isAr
                 ? '© 2026 جميع الحقوق محفوظة — الإمارات لخدمات السكرتارية ومركز الإمارات للأعمال (ESS).'
                 : '© 2026 Copyright, All Rights Reserved by Emirates Secretarial Services & Emirates Business Center (ESS).'}
             </span>
-            <span>ess.ae/Business-setup-dubai</span>
+            <nav
+              aria-label={isAr ? 'السياسات القانونية' : 'Legal Policies'}
+              className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-teal-100/80"
+            >
+              {[
+                { slug: 'privacy-policy', en: 'Privacy Policy', ar: 'سياسة الخصوصية' },
+                { slug: 'return-policy', en: 'Return Policy', ar: 'سياسة الإرجاع' },
+                { slug: 'terms-and-conditions', en: 'Terms & Conditions', ar: 'الشروط والأحكام' },
+                { slug: 'cookie-policy', en: 'Cookie Policy', ar: 'سياسة ملفات الارتباط' },
+                { slug: 'disclaimer', en: 'Disclaimer', ar: 'إخلاء المسؤولية' },
+              ].map((item) => (
+                <a
+                  key={item.slug}
+                  href={isAr ? `/ar/${item.slug}` : `/${item.slug}`}
+                  onClick={(e) => {
+                    if (onNavigatePage) {
+                      e.preventDefault();
+                      onNavigatePage(item.slug);
+                    }
+                  }}
+                  className="hover:text-white transition-colors whitespace-nowrap"
+                >
+                  {isAr ? item.ar : item.en}
+                </a>
+              ))}
+            </nav>
           </div>
         </div>
       </footer>

@@ -164,5 +164,10 @@ export type PageView =
   | { type: 'internal' }
   | { type: 'business_setup_lp' }
   | { type: 'tawajood' }
+  | { type: 'privacy' }
+  | { type: 'return_policy' }
+  | { type: 'terms' }
+  | { type: 'cookie' }
+  | { type: 'disclaimer' }
   | { type: 'not_found'; requestedPath?: string };
 

@@ -169,6 +169,21 @@ export function resolveRoute(
       canonicalPath: `${lang === 'ar' ? '/ar' : ''}/tawajood-mobile-medical`,
     };
   }
+  if (primary === 'privacy-policy' || primary === 'privacy') {
+    return { pageView: { type: 'privacy' }, language: lang, canonicalPath: `${lang === 'ar' ? '/ar' : ''}/privacy-policy` };
+  }
+  if (primary === 'return-policy' || primary === 'refund-policy' || primary === 'return-refund-policy') {
+    return { pageView: { type: 'return_policy' }, language: lang, canonicalPath: `${lang === 'ar' ? '/ar' : ''}/return-policy` };
+  }
+  if (primary === 'terms-and-conditions' || primary === 'terms' || primary === 'terms-of-use') {
+    return { pageView: { type: 'terms' }, language: lang, canonicalPath: `${lang === 'ar' ? '/ar' : ''}/terms-and-conditions` };
+  }
+  if (primary === 'cookie-policy' || primary === 'cookies') {
+    return { pageView: { type: 'cookie' }, language: lang, canonicalPath: `${lang === 'ar' ? '/ar' : ''}/cookie-policy` };
+  }
+  if (primary === 'disclaimer') {
+    return { pageView: { type: 'disclaimer' }, language: lang, canonicalPath: `${lang === 'ar' ? '/ar' : ''}/disclaimer` };
+  }
   if (primary === 'blog' || primary === 'knowledge-hub') {
     const slug = segments[1];
     return {
@@ -330,6 +345,16 @@ export function buildPath(pageView: PageView, lang: Language): string {
       return `${prefix}/Business-setup-dubai`;
     case 'tawajood':
       return `${prefix}/tawajood-mobile-medical`;
+    case 'privacy':
+      return `${prefix}/privacy-policy`;
+    case 'return_policy':
+      return `${prefix}/return-policy`;
+    case 'terms':
+      return `${prefix}/terms-and-conditions`;
+    case 'cookie':
+      return `${prefix}/cookie-policy`;
+    case 'disclaimer':
+      return `${prefix}/disclaimer`;
     case 'not_found':
       return pageView.requestedPath || (prefix || '/');
     default:

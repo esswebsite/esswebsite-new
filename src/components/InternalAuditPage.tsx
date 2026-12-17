@@ -141,6 +141,11 @@ const CORE_PAGE_DEFINITIONS: { path: string; name: string; nameAr: string; pageV
   { path: '/gallery', name: 'Center Photo Gallery', nameAr: 'معرض الصور', pageView: { type: 'gallery' }, ogType: 'website' },
   { path: '/Business-setup-dubai', name: 'Business Setup Dubai Landing Page', nameAr: 'صفحة تأسيس الشركات في دبي', pageView: { type: 'business_setup_lp' }, ogType: 'website' },
   { path: '/tawajood-mobile-medical', name: 'TAWAJOOD Mobile Medical Truck Service Page', nameAr: 'صفحة خدمة تواجد للفحص الطبي المتنقل', pageView: { type: 'tawajood' }, ogType: 'website' },
+  { path: '/privacy-policy', name: 'Privacy Policy', nameAr: 'سياسة الخصوصية', pageView: { type: 'privacy' }, ogType: 'website' },
+  { path: '/return-policy', name: 'Return & Refund Policy', nameAr: 'سياسة الإرجاع والاسترداد', pageView: { type: 'return_policy' }, ogType: 'website' },
+  { path: '/terms-and-conditions', name: 'Terms & Conditions', nameAr: 'الشروط والأحكام', pageView: { type: 'terms' }, ogType: 'website' },
+  { path: '/cookie-policy', name: 'Cookie Policy', nameAr: 'سياسة ملفات الارتباط', pageView: { type: 'cookie' }, ogType: 'website' },
+  { path: '/disclaimer', name: 'Disclaimer', nameAr: 'إخلاء المسؤولية', pageView: { type: 'disclaimer' }, ogType: 'website' },
 ];
 
 export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
@@ -489,6 +494,11 @@ export const InternalAuditPage: React.FC<InternalAuditPageProps> = ({
         '/gallery': 'gallery',
         '/Business-setup-dubai': 'business-setup-dubai',
         '/tawajood-mobile-medical': 'tawajood-mobile-medical',
+        '/privacy-policy': 'privacy-policy',
+        '/return-policy': 'return-policy',
+        '/terms-and-conditions': 'terms-and-conditions',
+        '/cookie-policy': 'cookie-policy',
+        '/disclaimer': 'disclaimer',
       };
       onNavigatePage(pageMap[record.path] || 'home');
     }

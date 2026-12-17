@@ -30,6 +30,7 @@ import { EventsPage } from './components/EventsPage';
 import { InternalAuditPage } from './components/InternalAuditPage';
 import { BusinessSetupLandingPage } from './components/BusinessSetupLandingPage';
 import { TawajoodServicePage } from './components/TawajoodServicePage';
+import { LegalPolicyPage } from './components/LegalPolicyPage';
 import { SERVICES } from './data/departmentsData';
 import { applyRouteSeo } from './utils/routeSeo';
 import { resolveRoute, getDepartmentPath, getServicePath } from './utils/router';
@@ -171,6 +172,17 @@ export default function App() {
   };
   const navigateToTawajood = () =>
     navigateTo(language === 'ar' ? '/ar/tawajood-mobile-medical' : '/tawajood-mobile-medical', { type: 'tawajood' });
+  const navigateToPolicy = (policy: 'privacy' | 'return_policy' | 'terms' | 'cookie' | 'disclaimer') => {
+    const slugMap: Record<typeof policy, string> = {
+      privacy: '/privacy-policy',
+      return_policy: '/return-policy',
+      terms: '/terms-and-conditions',
+      cookie: '/cookie-policy',
+      disclaimer: '/disclaimer',
+    };
+    const prefix = language === 'ar' ? '/ar' : '';
+    navigateTo(`${prefix}${slugMap[policy]}`, { type: policy });
+  };
   const navigateToService = (serviceId: string) => {
     if (serviceId === 'salem-tawajood-mobile-medical' || serviceId === 'tawajood-mobile-medical') {
       navigateToTawajood();
@@ -210,6 +222,16 @@ export default function App() {
       navigateTo('/Business-setup-dubai', { type: 'business_setup_lp' });
     } else if (page === 'tawajood' || page === 'tawajood-mobile-medical') {
       navigateToTawajood();
+    } else if (page === 'privacy-policy' || page === 'privacy') {
+      navigateToPolicy('privacy');
+    } else if (page === 'return-policy' || page === 'refund-policy') {
+      navigateToPolicy('return_policy');
+    } else if (page === 'terms-and-conditions' || page === 'terms') {
+      navigateToPolicy('terms');
+    } else if (page === 'cookie-policy' || page === 'cookies') {
+      navigateToPolicy('cookie');
+    } else if (page === 'disclaimer') {
+      navigateToPolicy('disclaimer');
     } else if (page === 'pricelist' || page === 'prices' || page === 'pricing' || page === 'calculator') {
       navigateToDepartments();
     } else if (page.startsWith('department/')) {
@@ -275,6 +297,7 @@ export default function App() {
           language={language}
           onLanguageToggle={toggleLanguage}
           onNavigateToHome={navigateToHome}
+          onNavigatePage={handleNavigatePage}
         />
       </div>
     );
@@ -513,6 +536,20 @@ export default function App() {
             onNavigateToHome={navigateToHome}
             onNavigateToDepartment={navigateToDepartment}
             onNavigateToContact={navigateToContact}
+          />
+        )}
+
+        {(pageView.type === 'privacy' ||
+          pageView.type === 'return_policy' ||
+          pageView.type === 'terms' ||
+          pageView.type === 'cookie' ||
+          pageView.type === 'disclaimer') && (
+          <LegalPolicyPage
+            policyType={pageView.type}
+            language={language}
+            onNavigateToHome={navigateToHome}
+            onNavigateToContact={navigateToContact}
+            onSelectPolicy={navigateToPolicy}
           />
         )}
 
